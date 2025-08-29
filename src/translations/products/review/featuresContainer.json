@@ -1,0 +1,32 @@
+{
+  "en": {
+    "sectionLabel": "The Review Engine",
+    "title": "Systematic Analysis. Instant Insights.",
+    "description": "LegalWeave replaces the slow, error-prone process of manual reading with powerful AI analysis. This ensures a faster, more consistent review process, saving your team critical hours on every document."
+  },
+  "uk": {
+    "sectionLabel": "Механізм аналізу",
+    "title": "Системний аналіз. Миттєві результати.",
+    "description": "LegalWeave замінює повільний та схильний до помилок процес ручного читання на потужний аналіз зі ШІ. Це забезпечує швидший та більш послідовний процес аналізу, заощаджуючи вашій команді критичні години на кожному документі."
+  },
+  "de": {
+    "sectionLabel": "Die Review-Engine",
+    "title": "Systematische Analyse. Sofortige Einblicke.",
+    "description": "LegalWeave ersetzt den langsamen, fehleranfälligen Prozess des manuellen Lesens durch eine leistungsstarke KI-Analyse. Dies gewährleistet einen schnelleren, konsistenteren Überprüfungsprozess und spart Ihrem Team wertvolle Stunden bei jedem Dokument."
+  },
+  "fr": {
+    "sectionLabel": "Le moteur d'analyse",
+    "title": "Analyse systématique. Aperçus instantanés.",
+    "description": "LegalWeave remplace le processus de lecture manuelle, lent et sujet aux erreurs, par une puissante analyse IA. Cela garantit un processus d'analyse plus rapide et plus cohérent, faisant gagner à votre équipe des heures précieuses sur chaque document."
+  },
+  "it": {
+    "sectionLabel": "Il motore di revisione",
+    "title": "Analisi sistematica. Approfondimenti immediati.",
+    "description": "LegalWeave sostituisce il processo di lettura manuale, lento e soggetto a errori, con una potente analisi AI. Ciò garantisce un processo di revisione più rapido e coerente, risparmiando al tuo team ore critiche su ogni documento."
+  },
+  "pt": {
+    "sectionLabel": "O motor de revisão",
+    "title": "Análise sistemática. Insights instantâneos.",
+    "description": "O LegalWeave substitui o processo lento e propenso a erros da leitura manual por uma poderosa análise de IA. Isso garante um processo de revisão mais rápido e consistente, poupando horas críticas à sua equipa em cada documento."
+  }
+}

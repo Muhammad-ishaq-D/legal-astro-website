@@ -1,0 +1,320 @@
+{
+  "en": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: December 2024",
+    "introduction": "Welcome to LegalWeave. These Terms of Service ('Terms') govern your use of our AI-powered legal services platform. By accessing or using our services, you agree to be bound by these Terms.",
+    "acceptance": {
+      "title": "Acceptance of Terms",
+      "content": "By creating an account or using our services, you acknowledge that you have read, understood, and agree to be bound by these Terms and our Privacy Policy. If you do not agree to these Terms, you may not use our services."
+    },
+    "serviceDescription": {
+      "title": "Service Description",
+      "content": "LegalWeave provides AI-powered legal tools and services designed to assist legal professionals with document analysis, contract drafting, legal research, and other legal tasks. Our services are intended to supplement, not replace, professional legal judgment."
+    },
+    "userAccounts": {
+      "title": "User Accounts",
+      "content": "You must create an account to use certain features of our services. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. You agree to notify us immediately of any unauthorized use of your account."
+    },
+    "acceptableUse": {
+      "title": "Acceptable Use",
+      "content": "You agree to use our services only for lawful purposes and in accordance with these Terms. You may not use our services to engage in any illegal activities, violate intellectual property rights, transmit harmful content, or interfere with the operation of our platform."
+    },
+    "intellectualProperty": {
+      "title": "Intellectual Property",
+      "content": "Our services and all content, features, and functionality are owned by LegalWeave and are protected by intellectual property laws. You retain ownership of your content but grant us a license to use it to provide our services."
+    },
+    "dataAndPrivacy": {
+      "title": "Data and Privacy",
+      "content": "Your privacy is important to us. Our collection and use of your information is governed by our Privacy Policy. You acknowledge that AI processing may be used to analyze your content to provide our services."
+    },
+    "paymentTerms": {
+      "title": "Payment Terms",
+      "content": "Our paid services are billed in advance on a subscription basis. You agree to pay all fees associated with your use of our services. Fees are non-refundable except as required by law or as otherwise specified in these Terms."
+    },
+    "termination": {
+      "title": "Termination",
+      "content": "Either party may terminate this agreement at any time. Upon termination, your right to use our services will cease immediately. We may delete or retain your data in accordance with our Privacy Policy and applicable law."
+    },
+    "disclaimers": {
+      "title": "Disclaimers",
+      "content": "Our services are provided 'as is' without warranties of any kind. We do not guarantee that our services will be error-free, secure, or continuously available. You use our services at your own risk."
+    },
+    "limitationOfLiability": {
+      "title": "Limitation of Liability",
+      "content": "To the maximum extent permitted by law, LegalWeave shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our services."
+    },
+    "governingLaw": {
+      "title": "Governing Law",
+      "content": "These Terms are governed by and construed in accordance with the laws of [Jurisdiction]. Any disputes will be resolved in the courts of [Jurisdiction]."
+    },
+    "contact": {
+      "title": "Contact Information",
+      "content": "If you have any questions about these Terms, please contact us at legal@legalweave.com or through our support channels."
+    }
+  },
+  "uk": {
+    "title": "Умови надання послуг",
+    "lastUpdated": "Останнє оновлення: грудень 2024",
+    "introduction": "Ласкаво просимо до LegalWeave. Ці Умови надання послуг ('Умови') регулюють ваше використання нашої платформи юридичних послуг на базі ШІ. Отримуючи доступ або використовуючи наші послуги, ви погоджуєтеся дотримуватися цих Умов.",
+    "acceptance": {
+      "title": "Прийняття умов",
+      "content": "Створюючи акаунт або використовуючи наші послуги, ви підтверджуєте, що прочитали, зрозуміли та погоджуєтеся дотримуватися цих Умов і нашої Політики конфіденційності. Якщо ви не погоджуєтеся з цими Умовами, ви не можете використовувати наші послуги."
+    },
+    "serviceDescription": {
+      "title": "Опис послуг",
+      "content": "LegalWeave надає юридичні інструменти та послуги на базі ШІ, призначені для допомоги юридичним професіоналам у аналізі документів, складанні контрактів, юридичних дослідженнях та інших юридичних завданнях. Наші послуги призначені для доповнення, а не заміни професійного юридичного судження."
+    },
+    "userAccounts": {
+      "title": "Облікові записи користувачів",
+      "content": "Ви повинні створити акаунт, щоб використовувати певні функції наших послуг. Ви несете відповідальність за збереження конфіденційності ваших облікових даних і за всі дії, що відбуваються під вашим акаунтом. Ви погоджуєтеся негайно повідомити нас про будь-яке несанкціоноване використання вашого акаунта."
+    },
+    "acceptableUse": {
+      "title": "Прийнятне використання",
+      "content": "Ви погоджуєтеся використовувати наші послуги лише для законних цілей і відповідно до цих Умов. Ви не можете використовувати наші послуги для участі в будь-якій незаконній діяльності, порушення прав інтелектуальної власності, передачі шкідливого контенту або втручання в роботу нашої платформи."
+    },
+    "intellectualProperty": {
+      "title": "Інтелектуальна власність",
+      "content": "Наші послуги та весь контент, функції та функціональність належать LegalWeave і захищені законами про інтелектуальну власність. Ви зберігаєте право власності на свій контент, але надаєте нам ліцензію на його використання для надання наших послуг."
+    },
+    "dataAndPrivacy": {
+      "title": "Дані та конфіденційність",
+      "content": "Ваша конфіденційність важлива для нас. Наше збирання та використання вашої інформації регулюється нашою Політикою конфіденційності. Ви визнаєте, що обробка ШІ може використовуватися для аналізу вашого контенту для надання наших послуг."
+    },
+    "paymentTerms": {
+      "title": "Умови оплати",
+      "content": "Наші платні послуги оплачуються заздалегідь на основі підписки. Ви погоджуєтеся сплачувати всі збори, пов'язані з вашим використанням наших послуг. Збори не підлягають поверненню, за винятком випадків, передбачених законом або іншим чином зазначених у цих Умовах."
+    },
+    "termination": {
+      "title": "Припинення",
+      "content": "Будь-яка сторона може припинити цю угоду в будь-який час. Після припинення ваше право на використання наших послуг припиняється негайно. Ми можемо видалити або зберегти ваші дані відповідно до нашої Політики конфіденційності та застосовного права."
+    },
+    "disclaimers": {
+      "title": "Відмова від гарантій",
+      "content": "Наші послуги надаються 'як є' без будь-яких гарантій. Ми не гарантуємо, що наші послуги будуть без помилок, безпечними або постійно доступними. Ви використовуєте наші послуги на свій власний ризик."
+    },
+    "limitationOfLiability": {
+      "title": "Обмеження відповідальності",
+      "content": "У максимально дозволених законом межах LegalWeave не несе відповідальності за будь-які непрямі, випадкові, спеціальні або наслідкові збитки, що виникають від використання вами наших послуг."
+    },
+    "governingLaw": {
+      "title": "Застосовне право",
+      "content": "Ці Умови регулюються та тлумачаться відповідно до законів [Юрисдикція]. Будь-які спори будуть вирішуватися в судах [Юрисдикція]."
+    },
+    "contact": {
+      "title": "Контактна інформація",
+      "content": "Якщо у вас є питання щодо цих Умов, будь ласка, зв'яжіться з нами за адресою legal@legalweave.com або через наші канали підтримки."
+    }
+  },
+  "de": {
+    "title": "Nutzungsbedingungen",
+    "lastUpdated": "Zuletzt aktualisiert: Dezember 2024",
+    "introduction": "Willkommen bei LegalWeave. Diese Nutzungsbedingungen ('Bedingungen') regeln Ihre Nutzung unserer KI-gestützten Rechtsdienstleistungsplattform. Durch den Zugriff auf oder die Nutzung unserer Dienste stimmen Sie zu, an diese Bedingungen gebunden zu sein.",
+    "acceptance": {
+      "title": "Annahme der Bedingungen",
+      "content": "Durch das Erstellen eines Kontos oder die Nutzung unserer Dienste bestätigen Sie, dass Sie diese Bedingungen und unsere Datenschutzrichtlinie gelesen, verstanden und zugestimmt haben, daran gebunden zu sein. Wenn Sie diesen Bedingungen nicht zustimmen, dürfen Sie unsere Dienste nicht nutzen."
+    },
+    "serviceDescription": {
+      "title": "Servicebeschreibung",
+      "content": "LegalWeave bietet KI-gestützte Rechtstools und -dienste, die darauf ausgelegt sind, Rechtsexperten bei der Dokumentenanalyse, Vertragserstellung, Rechtsrecherche und anderen rechtlichen Aufgaben zu unterstützen. Unsere Dienste sollen das professionelle rechtliche Urteilsvermögen ergänzen, nicht ersetzen."
+    },
+    "userAccounts": {
+      "title": "Benutzerkonten",
+      "content": "Sie müssen ein Konto erstellen, um bestimmte Funktionen unserer Dienste zu nutzen. Sie sind verantwortlich für die Wahrung der Vertraulichkeit Ihrer Kontodaten und für alle Aktivitäten, die unter Ihrem Konto auftreten. Sie stimmen zu, uns sofort über jede unbefugte Nutzung Ihres Kontos zu benachrichtigen."
+    },
+    "acceptableUse": {
+      "title": "Akzeptable Nutzung",
+      "content": "Sie stimmen zu, unsere Dienste nur für rechtmäßige Zwecke und in Übereinstimmung mit diesen Bedingungen zu nutzen. Sie dürfen unsere Dienste nicht für illegale Aktivitäten, Verletzung von Urheberrechten, Übertragung schädlicher Inhalte oder Störung des Betriebs unserer Plattform verwenden."
+    },
+    "intellectualProperty": {
+      "title": "Geistiges Eigentum",
+      "content": "Unsere Dienste und alle Inhalte, Funktionen und Funktionalitäten gehören LegalWeave und sind durch Gesetze zum geistigen Eigentum geschützt. Sie behalten das Eigentum an Ihren Inhalten, gewähren uns aber eine Lizenz zur Nutzung, um unsere Dienste bereitzustellen."
+    },
+    "dataAndPrivacy": {
+      "title": "Daten und Datenschutz",
+      "content": "Ihre Privatsphäre ist uns wichtig. Unsere Sammlung und Nutzung Ihrer Informationen unterliegt unserer Datenschutzrichtlinie. Sie erkennen an, dass KI-Verarbeitung zur Analyse Ihrer Inhalte verwendet werden kann, um unsere Dienste bereitzustellen."
+    },
+    "paymentTerms": {
+      "title": "Zahlungsbedingungen",
+      "content": "Unsere kostenpflichtigen Dienste werden im Voraus auf Abonnementbasis abgerechnet. Sie stimmen zu, alle Gebühren im Zusammenhang mit Ihrer Nutzung unserer Dienste zu zahlen. Gebühren sind nicht erstattungsfähig, außer wie gesetzlich vorgeschrieben oder anderweitig in diesen Bedingungen angegeben."
+    },
+    "termination": {
+      "title": "Kündigung",
+      "content": "Jede Partei kann diese Vereinbarung jederzeit kündigen. Nach der Kündigung erlischt Ihr Recht zur Nutzung unserer Dienste sofort. Wir können Ihre Daten gemäß unserer Datenschutzrichtlinie und geltendem Recht löschen oder aufbewahren."
+    },
+    "disclaimers": {
+      "title": "Haftungsausschlüsse",
+      "content": "Unsere Dienste werden 'wie besehen' ohne Gewährleistungen jeglicher Art bereitgestellt. Wir garantieren nicht, dass unsere Dienste fehlerfrei, sicher oder kontinuierlich verfügbar sind. Sie nutzen unsere Dienste auf eigenes Risiko."
+    },
+    "limitationOfLiability": {
+      "title": "Haftungsbeschränkung",
+      "content": "Soweit gesetzlich maximal zulässig, haftet LegalWeave nicht für indirekte, zufällige, besondere oder Folgeschäden, die sich aus Ihrer Nutzung unserer Dienste ergeben."
+    },
+    "governingLaw": {
+      "title": "Anwendbares Recht",
+      "content": "Diese Bedingungen unterliegen den Gesetzen von [Gerichtsbarkeit] und werden entsprechend ausgelegt. Streitigkeiten werden vor den Gerichten von [Gerichtsbarkeit] beigelegt."
+    },
+    "contact": {
+      "title": "Kontaktinformationen",
+      "content": "Wenn Sie Fragen zu diesen Bedingungen haben, kontaktieren Sie uns bitte unter legal@legalweave.com oder über unsere Support-Kanäle."
+    }
+  },
+  "fr": {
+    "title": "Conditions d'utilisation",
+    "lastUpdated": "Dernière mise à jour : décembre 2024",
+    "introduction": "Bienvenue chez LegalWeave. Ces Conditions d'utilisation ('Conditions') régissent votre utilisation de notre plateforme de services juridiques alimentée par l'IA. En accédant à nos services ou en les utilisant, vous acceptez d'être lié par ces Conditions.",
+    "acceptance": {
+      "title": "Acceptation des conditions",
+      "content": "En créant un compte ou en utilisant nos services, vous reconnaissez avoir lu, compris et accepté d'être lié par ces Conditions et notre Politique de confidentialité. Si vous n'acceptez pas ces Conditions, vous ne pouvez pas utiliser nos services."
+    },
+    "serviceDescription": {
+      "title": "Description du service",
+      "content": "LegalWeave fournit des outils et services juridiques alimentés par l'IA conçus pour aider les professionnels du droit dans l'analyse de documents, la rédaction de contrats, la recherche juridique et autres tâches légales. Nos services sont destinés à compléter, non remplacer, le jugement juridique professionnel."
+    },
+    "userAccounts": {
+      "title": "Comptes utilisateur",
+      "content": "Vous devez créer un compte pour utiliser certaines fonctionnalités de nos services. Vous êtes responsable du maintien de la confidentialité de vos identifiants de compte et de toutes les activités qui se produisent sous votre compte. Vous acceptez de nous notifier immédiatement de toute utilisation non autorisée de votre compte."
+    },
+    "acceptableUse": {
+      "title": "Utilisation acceptable",
+      "content": "Vous acceptez d'utiliser nos services uniquement à des fins légales et conformément à ces Conditions. Vous ne pouvez pas utiliser nos services pour des activités illégales, violer les droits de propriété intellectuelle, transmettre du contenu nuisible ou interférer avec le fonctionnement de notre plateforme."
+    },
+    "intellectualProperty": {
+      "title": "Propriété intellectuelle",
+      "content": "Nos services et tout le contenu, fonctionnalités et fonctionnalités appartiennent à LegalWeave et sont protégés par les lois sur la propriété intellectuelle. Vous conservez la propriété de votre contenu mais nous accordez une licence pour l'utiliser afin de fournir nos services."
+    },
+    "dataAndPrivacy": {
+      "title": "Données et confidentialité",
+      "content": "Votre confidentialité nous tient à cœur. Notre collecte et utilisation de vos informations sont régies par notre Politique de confidentialité. Vous reconnaissez que le traitement par IA peut être utilisé pour analyser votre contenu afin de fournir nos services."
+    },
+    "paymentTerms": {
+      "title": "Conditions de paiement",
+      "content": "Nos services payants sont facturés à l'avance sur une base d'abonnement. Vous acceptez de payer tous les frais associés à votre utilisation de nos services. Les frais ne sont pas remboursables sauf si requis par la loi ou autrement spécifié dans ces Conditions."
+    },
+    "termination": {
+      "title": "Résiliation",
+      "content": "Chaque partie peut résilier cet accord à tout moment. Lors de la résiliation, votre droit d'utiliser nos services cessera immédiatement. Nous pouvons supprimer ou conserver vos données conformément à notre Politique de confidentialité et à la loi applicable."
+    },
+    "disclaimers": {
+      "title": "Avis de non-responsabilité",
+      "content": "Nos services sont fournis 'en l'état' sans garanties d'aucune sorte. Nous ne garantissons pas que nos services seront exempts d'erreurs, sécurisés ou continuellement disponibles. Vous utilisez nos services à vos propres risques."
+    },
+    "limitationOfLiability": {
+      "title": "Limitation de responsabilité",
+      "content": "Dans la mesure maximale permise par la loi, LegalWeave ne sera pas responsable des dommages indirects, accessoires, spéciaux ou consécutifs découlant de votre utilisation de nos services."
+    },
+    "governingLaw": {
+      "title": "Droit applicable",
+      "content": "Ces Conditions sont régies et interprétées conformément aux lois de [Juridiction]. Tout litige sera résolu devant les tribunaux de [Juridiction]."
+    },
+    "contact": {
+      "title": "Informations de contact",
+      "content": "Si vous avez des questions concernant ces Conditions, veuillez nous contacter à legal@legalweave.com ou via nos canaux de support."
+    }
+  },
+  "it": {
+    "title": "Termini di servizio",
+    "lastUpdated": "Ultimo aggiornamento: dicembre 2024",
+    "introduction": "Benvenuti in LegalWeave. Questi Termini di servizio ('Termini') regolano l'uso della nostra piattaforma di servizi legali alimentata dall'IA. Accedendo o utilizzando i nostri servizi, accettate di essere vincolati da questi Termini.",
+    "acceptance": {
+      "title": "Accettazione dei termini",
+      "content": "Creando un account o utilizzando i nostri servizi, riconoscete di aver letto, compreso e accettato di essere vincolati da questi Termini e dalla nostra Informativa sulla privacy. Se non accettate questi Termini, non potete utilizzare i nostri servizi."
+    },
+    "serviceDescription": {
+      "title": "Descrizione del servizio",
+      "content": "LegalWeave fornisce strumenti e servizi legali alimentati dall'IA progettati per assistere i professionisti legali nell'analisi di documenti, redazione di contratti, ricerca legale e altri compiti legali. I nostri servizi sono destinati a integrare, non sostituire, il giudizio legale professionale."
+    },
+    "userAccounts": {
+      "title": "Account utente",
+      "content": "Dovete creare un account per utilizzare certe funzionalità dei nostri servizi. Siete responsabili del mantenimento della riservatezza delle vostre credenziali di account e di tutte le attività che si verificano sotto il vostro account. Accettate di notificarci immediatamente qualsiasi uso non autorizzato del vostro account."
+    },
+    "acceptableUse": {
+      "title": "Uso accettabile",
+      "content": "Accettate di utilizzare i nostri servizi solo per scopi legali e in conformità con questi Termini. Non potete utilizzare i nostri servizi per impegnarvi in attività illegali, violare diritti di proprietà intellettuale, trasmettere contenuti dannosi o interferire con il funzionamento della nostra piattaforma."
+    },
+    "intellectualProperty": {
+      "title": "Proprietà intellettuale",
+      "content": "I nostri servizi e tutti i contenuti, caratteristiche e funzionalità appartengono a LegalWeave e sono protetti dalle leggi sulla proprietà intellettuale. Mantenete la proprietà del vostro contenuto ma ci concedete una licenza per utilizzarlo per fornire i nostri servizi."
+    },
+    "dataAndPrivacy": {
+      "title": "Dati e privacy",
+      "content": "La vostra privacy è importante per noi. La nostra raccolta e uso delle vostre informazioni è regolata dalla nostra Informativa sulla privacy. Riconoscete che l'elaborazione AI può essere utilizzata per analizzare il vostro contenuto per fornire i nostri servizi."
+    },
+    "paymentTerms": {
+      "title": "Termini di pagamento",
+      "content": "I nostri servizi a pagamento sono fatturati in anticipo su base di abbonamento. Accettate di pagare tutte le tariffe associate al vostro uso dei nostri servizi. Le tariffe non sono rimborsabili tranne come richiesto dalla legge o altrimenti specificato in questi Termini."
+    },
+    "termination": {
+      "title": "Risoluzione",
+      "content": "Entrambe le parti possono terminare questo accordo in qualsiasi momento. Alla risoluzione, il vostro diritto di utilizzare i nostri servizi cesserà immediatamente. Possiamo eliminare o conservare i vostri dati in conformità con la nostra Informativa sulla privacy e la legge applicabile."
+    },
+    "disclaimers": {
+      "title": "Esclusioni di responsabilità",
+      "content": "I nostri servizi sono forniti 'così come sono' senza garanzie di alcun tipo. Non garantiamo che i nostri servizi saranno privi di errori, sicuri o continuamente disponibili. Utilizzate i nostri servizi a vostro rischio."
+    },
+    "limitationOfLiability": {
+      "title": "Limitazione di responsabilità",
+      "content": "Nella massima misura consentita dalla legge, LegalWeave non sarà responsabile per danni indiretti, incidentali, speciali o consequenziali derivanti dal vostro uso dei nostri servizi."
+    },
+    "governingLaw": {
+      "title": "Legge applicabile",
+      "content": "Questi Termini sono regolati e interpretati in conformità con le leggi di [Giurisdizione]. Qualsiasi controversia sarà risolta nei tribunali di [Giurisdizione]."
+    },
+    "contact": {
+      "title": "Informazioni di contatto",
+      "content": "Se avete domande su questi Termini, contattateci a legal@legalweave.com o attraverso i nostri canali di supporto."
+    }
+  },
+  "pt": {
+    "title": "Termos de Serviço",
+    "lastUpdated": "Última atualização: dezembro de 2024",
+    "introduction": "Bem-vindos ao LegalWeave. Estes Termos de Serviço ('Termos') regem o seu uso da nossa plataforma de serviços jurídicos alimentada por IA. Ao aceder ou usar os nossos serviços, concorda em estar vinculado por estes Termos.",
+    "acceptance": {
+      "title": "Aceitação dos termos",
+      "content": "Ao criar uma conta ou usar os nossos serviços, reconhece que leu, compreendeu e concorda em estar vinculado por estes Termos e pela nossa Política de Privacidade. Se não concorda com estes Termos, não pode usar os nossos serviços."
+    },
+    "serviceDescription": {
+      "title": "Descrição do serviço",
+      "content": "O LegalWeave fornece ferramentas e serviços jurídicos alimentados por IA projetados para auxiliar profissionais jurídicos na análise de documentos, redação de contratos, pesquisa jurídica e outras tarefas legais. Os nossos serviços destinam-se a complementar, não substituir, o julgamento jurídico profissional."
+    },
+    "userAccounts": {
+      "title": "Contas de utilizador",
+      "content": "Deve criar uma conta para usar certas funcionalidades dos nossos serviços. É responsável por manter a confidencialidade das suas credenciais de conta e por todas as atividades que ocorrem sob a sua conta. Concorda em notificar-nos imediatamente de qualquer uso não autorizado da sua conta."
+    },
+    "acceptableUse": {
+      "title": "Uso aceitável",
+      "content": "Concorda em usar os nossos serviços apenas para fins legais e de acordo com estes Termos. Não pode usar os nossos serviços para se envolver em atividades ilegais, violar direitos de propriedade intelectual, transmitir conteúdo prejudicial ou interferir com o funcionamento da nossa plataforma."
+    },
+    "intellectualProperty": {
+      "title": "Propriedade intelectual",
+      "content": "Os nossos serviços e todo o conteúdo, funcionalidades e recursos pertencem ao LegalWeave e são protegidos pelas leis de propriedade intelectual. Mantém a propriedade do seu conteúdo mas concede-nos uma licença para usá-lo para fornecer os nossos serviços."
+    },
+    "dataAndPrivacy": {
+      "title": "Dados e privacidade",
+      "content": "A sua privacidade é importante para nós. A nossa recolha e uso das suas informações é regida pela nossa Política de Privacidade. Reconhece que o processamento de IA pode ser usado para analisar o seu conteúdo para fornecer os nossos serviços."
+    },
+    "paymentTerms": {
+      "title": "Termos de pagamento",
+      "content": "Os nossos serviços pagos são cobrados antecipadamente numa base de subscrição. Concorda em pagar todas as taxas associadas ao seu uso dos nossos serviços. As taxas não são reembolsáveis exceto conforme exigido por lei ou especificado nestes Termos."
+    },
+    "termination": {
+      "title": "Rescisão",
+      "content": "Qualquer parte pode rescindir este acordo a qualquer momento. Após a rescisão, o seu direito de usar os nossos serviços cessará imediatamente. Podemos eliminar ou reter os seus dados de acordo com a nossa Política de Privacidade e lei aplicável."
+    },
+    "disclaimers": {
+      "title": "Isenções de responsabilidade",
+      "content": "Os nossos serviços são fornecidos 'como estão' sem garantias de qualquer tipo. Não garantimos que os nossos serviços serão livres de erros, seguros ou continuamente disponíveis. Usa os nossos serviços por sua conta e risco."
+    },
+    "limitationOfLiability": {
+      "title": "Limitação de responsabilidade",
+      "content": "Na extensão máxima permitida por lei, o LegalWeave não será responsável por quaisquer danos indiretos, incidentais, especiais ou consequenciais decorrentes do seu uso dos nossos serviços."
+    },
+    "governingLaw": {
+      "title": "Lei aplicável",
+      "content": "Estes Termos são regidos e interpretados de acordo com as leis de [Jurisdição]. Quaisquer disputas serão resolvidas nos tribunais de [Jurisdição]."
+    },
+    "contact": {
+      "title": "Informações de contato",
+      "content": "Se tem questões sobre estes Termos, contacte-nos em legal@legalweave.com ou através dos nossos canais de suporte."
+    }
+  }
+}

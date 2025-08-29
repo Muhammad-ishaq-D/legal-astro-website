@@ -1,0 +1,374 @@
+[
+  {
+    "en": {
+      "id": "1",
+      "slug": "the-ai-playbook-for-faster-due-diligence",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/en/avatars/4.webp",
+      "category": "Technology",
+      "title": "The AI Playbook for Faster Due Diligence",
+      "author": "Michael Johnson",
+      "date": "Jul 25, 2025"
+    },
+    "uk": {
+      "id": "1",
+      "slug": "shi-pleibuk-dlia-shvydshoi-yurydychnoi-perevirky",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/uk/avatars/4.webp",
+      "category": "Технології",
+      "title": "ШІ-плейбук для швидшої юридичної перевірки",
+      "author": "Олександр Коваленко",
+      "date": "25 липня 2025"
+    },
+    "de": {
+      "id": "1",
+      "slug": "das-ki-playbook-fuer-eine-schnellere-due-diligence",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/de/avatars/4.webp",
+      "category": "Technologie",
+      "title": "Das KI-Playbook für eine schnellere Due Diligence",
+      "author": "Klaus Weber",
+      "date": "25. Juli 2025"
+    },
+    "fr": {
+      "id": "1",
+      "slug": "le-playbook-ia-pour-audit-juridique-plus-rapide",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/fr/avatars/4.webp",
+      "category": "Technologie",
+      "title": "Le playbook de l'IA pour un audit juridique plus rapide",
+      "author": "Pierre Dubois",
+      "date": "25 juillet 2025"
+    },
+    "it": {
+      "id": "1",
+      "slug": "il-playbook-ai-per-una-due-diligence-piu-rapida",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/it/avatars/4.webp",
+      "category": "Tecnologia",
+      "title": "Il playbook AI per una due diligence più rapida",
+      "author": "Giulia Ricci",
+      "date": "25 luglio 2025"
+    },
+    "pt": {
+      "id": "1",
+      "slug": "o-playbook-de-ia-para-auditoria-juridica-rapida",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/pt/avatars/4.webp",
+      "category": "Tecnologia",
+      "title": "O playbook de IA para uma auditoria jurídica mais rápida",
+      "author": "Carlos Almeida",
+      "date": "25 de julho de 2025"
+    }
+  },
+  {
+    "en": {
+      "id": "2",
+      "slug": "writing-ai-prompts-that-get-results",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/lawyers-guide-ai-prompts.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/en/avatars/5.webp",
+      "category": "AI",
+      "title": "A Lawyer's Guide to Writing AI Prompts That Get Results",
+      "author": "David Smith",
+      "date": "June 12, 2025"
+    },
+    "uk": {
+      "id": "2",
+      "slug": "posibnyk-dlia-yurysta-z-napysannia-efektyvnykh-shi-zapytiv",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/lawyers-guide-ai-prompts.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/uk/avatars/5.webp",
+      "category": "ШІ",
+      "title": "Посібник для юриста: як писати ШІ-запити, що дають результат",
+      "author": "Іван Петренко",
+      "date": "12 червня 2025"
+    },
+    "de": {
+      "id": "2",
+      "slug": "leitfaden-fuer-anwaelte-ki-prompts-die-ergebnisse-liefern",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/lawyers-guide-ai-prompts.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/de/avatars/5.webp",
+      "category": "KI",
+      "title": "Ein Leitfaden für Anwälte: KI-Prompts, die Ergebnisse liefern",
+      "author": "Thomas Schmidt",
+      "date": "12. Juni 2025"
+    },
+    "fr": {
+      "id": "2",
+      "slug": "guide-pour-avocats-rediger-des-prompts-ia-efficaces",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/lawyers-guide-ai-prompts.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/fr/avatars/5.webp",
+      "category": "IA",
+      "title": "Guide de l'avocat : Rédiger des prompts IA qui donnent des résultats",
+      "author": "Jean Martin",
+      "date": "12 juin 2025"
+    },
+    "it": {
+      "id": "2",
+      "slug": "guida-per-avvocati-scrivere-prompt-ai-che-portano-risultati",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/lawyers-guide-ai-prompts.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/it/avatars/5.webp",
+      "category": "AI",
+      "title": "Guida per avvocati: scrivere prompt per l'AI che ottengono risultati",
+      "author": "Marco Bruno",
+      "date": "12 giugno 2025"
+    },
+    "pt": {
+      "id": "2",
+      "slug": "guia-do-advogado-para-escrever-prompts-de-ia-com-resultados",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/lawyers-guide-ai-prompts.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/pt/avatars/5.webp",
+      "category": "IA",
+      "title": "Guia do Advogado: Escrever Prompts de IA que Geram Resultados",
+      "author": "António Pereira",
+      "date": "12 de junho de 2025"
+    }
+  },
+  {
+    "en": {
+      "id": "3",
+      "slug": "beyond-storage-your-intelligent-knowledge-base",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/beyond-storage-knowledge-base.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/en/avatars/6.webp",
+      "category": "Knowledge Management",
+      "title": "Beyond Storage: Your Intelligent Knowledge Base",
+      "author": "Robert Anderson",
+      "date": "May 10, 2025"
+    },
+    "uk": {
+      "id": "3",
+      "slug": "bilshe-nizh-skhovyshche-vasha-intelektualna-baza-znan",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/beyond-storage-knowledge-base.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/uk/avatars/6.webp",
+      "category": "Управління знаннями",
+      "title": "Більше, ніж сховище: ваша інтелектуальна база знань",
+      "author": "Анна Пономаренко",
+      "date": "10 травня 2025"
+    },
+    "de": {
+      "id": "3",
+      "slug": "mehr-als-speicher-ihre-intelligente-wissensdatenbank",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/beyond-storage-knowledge-base.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/de/avatars/6.webp",
+      "category": "Wissensmanagement",
+      "title": "Mehr als nur Speicher: Ihre intelligente Wissensdatenbank",
+      "author": "Hans Becker",
+      "date": "10. Mai 2025"
+    },
+    "fr": {
+      "id": "3",
+      "slug": "au-dela-du-stockage-votre-base-de-connaissances-intelligente",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/beyond-storage-knowledge-base.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/fr/avatars/6.webp",
+      "category": "Gestion des connaissances",
+      "title": "Au-delà du stockage : votre base de connaissances intelligente",
+      "author": "Alain Lefevre",
+      "date": "10 mai 2025"
+    },
+    "it": {
+      "id": "3",
+      "slug": "oltre-l-archiviazione-la-tua-base-di-conoscenza-intelligente",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/beyond-storage-knowledge-base.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/it/avatars/6.webp",
+      "category": "Gestione della conoscenza",
+      "title": "Oltre l'archiviazione: la tua base di conoscenza intelligente",
+      "author": "Alessandro Colombo",
+      "date": "10 maggio 2025"
+    },
+    "pt": {
+      "id": "3",
+      "slug": "alem-do-armazenamento-sua-base-de-conhecimento-inteligente",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/beyond-storage-knowledge-base.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/pt/avatars/6.webp",
+      "category": "Gestão de Conhecimento",
+      "title": "Além do Armazenamento: A sua Base de Conhecimento Inteligente",
+      "author": "Miguel Marques",
+      "date": "10 de maio de 2025"
+    }
+  },
+  {
+    "en": {
+      "id": "4",
+      "slug": "is-ai-safe-for-client-data",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-client-data-security.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/en/avatars/4.webp",
+      "category": "Security",
+      "title": "Is AI Safe for Client Data? A Security Breakdown",
+      "author": "Michael Johnson",
+      "date": "Apr 8, 2025"
+    },
+    "uk": {
+      "id": "4",
+      "slug": "chy-bezpechnyi-shi-dlia-klientskykh-danykh-analiz-bezpeky",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-client-data-security.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/uk/avatars/4.webp",
+      "category": "Безпека",
+      "title": "Чи безпечний ШІ для даних клієнтів? Аналіз безпеки",
+      "author": "Олександр Коваленко",
+      "date": "8 квітня 2025"
+    },
+    "de": {
+      "id": "4",
+      "slug": "ist-ki-sicher-fuer-mandantendaten-eine-sicherheitsanalyse",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-client-data-security.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/de/avatars/4.webp",
+      "category": "Sicherheit",
+      "title": "Ist KI sicher für Mandantendaten? Eine Sicherheitsanalyse",
+      "author": "Klaus Weber",
+      "date": "8. April 2025"
+    },
+    "fr": {
+      "id": "4",
+      "slug": "l-ia-est-elle-sure-pour-les-donnees-clients-analyse-securite",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-client-data-security.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/fr/avatars/4.webp",
+      "category": "Sécurité",
+      "title": "L'IA est-elle sûre pour les données clients ? Une analyse de sécurité",
+      "author": "Pierre Dubois",
+      "date": "8 avril 2025"
+    },
+    "it": {
+      "id": "4",
+      "slug": "l-ai-e-sicura-per-i-dati-dei-clienti-un-analisi-della-sicurezza",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-client-data-security.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/it/avatars/4.webp",
+      "category": "Sicurezza",
+      "title": "L'AI è sicura per i dati dei clienti? Un'analisi della sicurezza",
+      "author": "Giulia Ricci",
+      "date": "8 aprile 2025"
+    },
+    "pt": {
+      "id": "4",
+      "slug": "a-ia-e-segura-para-dados-de-clientes-uma-analise-de-seguranca",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/ai-client-data-security.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/pt/avatars/4.webp",
+      "category": "Segurança",
+      "title": "A IA é segura para os dados dos clientes? Uma análise de segurança",
+      "author": "Carlos Almeida",
+      "date": "8 de abril de 2025"
+    }
+  },
+  {
+    "en": {
+      "id": "5",
+      "slug": "the-roi-of-a-unified-ai-platform",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/roi-unified-ai-platform.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/en/avatars/5.webp",
+      "category": "Legal Ops",
+      "title": "The ROI of a Unified AI Platform",
+      "author": "David Smith",
+      "date": "Mar 4, 2025"
+    },
+    "uk": {
+      "id": "5",
+      "slug": "roi-yedynoi-shi-platformy",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/roi-unified-ai-platform.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/uk/avatars/5.webp",
+      "category": "Legal Ops",
+      "title": "ROI єдиної ШІ-платформи",
+      "author": "Іван Петренко",
+      "date": "4 березня 2025"
+    },
+    "de": {
+      "id": "5",
+      "slug": "der-roi-einer-vereinheitlichten-ki-plattform",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/roi-unified-ai-platform.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/de/avatars/5.webp",
+      "category": "Legal Ops",
+      "title": "Der ROI einer einheitlichen KI-Plattform",
+      "author": "Thomas Schmidt",
+      "date": "4. März 2025"
+    },
+    "fr": {
+      "id": "5",
+      "slug": "le-roi-d-une-plateforme-ia-unifiee",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/roi-unified-ai-platform.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/fr/avatars/5.webp",
+      "category": "Opérations juridiques",
+      "title": "Le ROI d'une plateforme d'IA unifiée",
+      "author": "Jean Martin",
+      "date": "4 mars 2025"
+    },
+    "it": {
+      "id": "5",
+      "slug": "il-roi-di-una-piattaforma-ai-unificata",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/roi-unified-ai-platform.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/it/avatars/5.webp",
+      "category": "Legal Ops",
+      "title": "Il ROI di una piattaforma AI unificata",
+      "author": "Marco Bruno",
+      "date": "4 marzo 2025"
+    },
+    "pt": {
+      "id": "5",
+      "slug": "o-roi-de-uma-plataforma-de-ia-unificada",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/roi-unified-ai-platform.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/pt/avatars/5.webp",
+      "category": "Legal Ops",
+      "title": "O ROI de uma plataforma de IA unificada",
+      "author": "António Pereira",
+      "date": "4 de março de 2025"
+    }
+  },
+  {
+    "en": {
+      "id": "6",
+      "slug": "5-ai-use-cases-to-boost-productivity",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/5-ai-use-cases-productivity.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/en/avatars/6.webp",
+      "category": "Productivity",
+      "title": "5 AI Use Cases to Immediately Boost Your Legal Productivity",
+      "author": "Robert Anderson",
+      "date": "Feb 3, 2025"
+    },
+    "uk": {
+      "id": "6",
+      "slug": "5-prykladiv-vykorystannia-shi-dlia-pidvyshchennia-produktyvnosti",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/5-ai-use-cases-productivity.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/uk/avatars/6.webp",
+      "category": "Продуктивність",
+      "title": "5 прикладів використання ШІ для миттєвого підвищення продуктивності",
+      "author": "Анна Пономаренко",
+      "date": "3 лютого 2025"
+    },
+    "de": {
+      "id": "6",
+      "slug": "5-ki-anwendungsfaelle-zur-produktivitaetssteigerung",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/5-ai-use-cases-productivity.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/de/avatars/6.webp",
+      "category": "Produktivität",
+      "title": "5 KI-Anwendungsfälle zur sofortigen Steigerung Ihrer juristischen Produktivität",
+      "author": "Hans Becker",
+      "date": "3. Februar 2025"
+    },
+    "fr": {
+      "id": "6",
+      "slug": "5-cas-d-usage-ia-pour-booster-votre-productivite",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/5-ai-use-cases-productivity.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/fr/avatars/6.webp",
+      "category": "Productivité",
+      "title": "5 cas d'usage de l'IA pour booster immédiatement votre productivité juridique",
+      "author": "Alain Lefevre",
+      "date": "3 février 2025"
+    },
+    "it": {
+      "id": "6",
+      "slug": "5-casi-d-uso-dell-ai-per-aumentare-la-produttivita",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/5-ai-use-cases-productivity.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/it/avatars/6.webp",
+      "category": "Produttività",
+      "title": "5 casi d'uso dell'AI per aumentare immediatamente la tua produttività legale",
+      "author": "Alessandro Colombo",
+      "date": "3 febbraio 2025"
+    },
+    "pt": {
+      "id": "6",
+      "slug": "5-casos-de-uso-de-ia-para-aumentar-a-produtividade",
+      "image": "https://siteimages.b-cdn.net/ai/images/blog/5-ai-use-cases-productivity.webp",
+      "avatar": "https://siteimages.b-cdn.net/ai/images/pt/avatars/6.webp",
+      "category": "Produtividade",
+      "title": "5 casos de uso de IA para aumentar imediatamente a sua produtividade jurídica",
+      "author": "Miguel Marques",
+      "date": "3 de fevereiro de 2025"
+    }
+  }
+]

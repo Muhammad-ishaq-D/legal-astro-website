@@ -1,0 +1,44 @@
+{
+  "en": {
+    "title": "Resources",
+    "blog": "Blog",
+    "aiForDueDiligence": "AI for Due Diligence",
+    "aiSecurityGuide": "AI Security Guide",
+    "fiveAiUseCases": "5 AI Use Cases"
+  },
+  "uk": {
+    "title": "Ресурси",
+    "blog": "Блог",
+    "aiForDueDiligence": "ШІ для юридичної перевірки",
+    "aiSecurityGuide": "Посібник з безпеки ШІ",
+    "fiveAiUseCases": "5 прикладів використання ШІ"
+  },
+  "de": {
+    "title": "Ressourcen",
+    "blog": "Blog",
+    "aiForDueDiligence": "KI für die Due Diligence",
+    "aiSecurityGuide": "KI-Sicherheitsleitfaden",
+    "fiveAiUseCases": "5 KI-Anwendungsfälle"
+  },
+  "fr": {
+    "title": "Ressources",
+    "blog": "Blog",
+    "aiForDueDiligence": "L'IA pour l'audit juridique",
+    "aiSecurityGuide": "Guide de sécurité de l'IA",
+    "fiveAiUseCases": "5 cas d'usage de l'IA"
+  },
+  "it": {
+    "title": "Risorse",
+    "blog": "Blog",
+    "aiForDueDiligence": "AI per la Due Diligence",
+    "aiSecurityGuide": "Guida alla sicurezza AI",
+    "fiveAiUseCases": "5 casi d'uso dell'IA"
+  },
+  "pt": {
+    "title": "Recursos",
+    "blog": "Blog",
+    "aiForDueDiligence": "IA para Auditoria Jurídica",
+    "aiSecurityGuide": "Guia de Segurança de IA",
+    "fiveAiUseCases": "5 casos de uso de IA"
+  }
+}

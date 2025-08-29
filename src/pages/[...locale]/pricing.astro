@@ -1,0 +1,41 @@
+---
+import Layout from "@layouts/Layout.astro";
+
+import PricingChart from "@components/pricing/PricingChart.astro";
+import Brands from "@components/shared/Brands.astro";
+import TestimonialsContainer from "@components/shared/TestimonialsContainer.astro";
+import FAQ from "@components/shared/FAQ.astro";
+
+import getTranslation from "@utils/getTranslation";
+import headTranslations from "@translations/pricing/head";
+
+export function getStaticPaths() {
+  // Define the non-default locales you want to support
+  return [undefined, "uk", "fr", "it", "de", "pt"].map((locale) => ({
+    params: { locale },
+  }));
+}
+
+const metadata = getTranslation(
+    headTranslations.metadata,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  ),
+  opengraph = getTranslation(
+    headTranslations.opengraph,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  ),
+  twitter = getTranslation(
+    headTranslations.twitter,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  );
+---
+
+<Layout {...metadata} opengraph={{ ...opengraph }} twitter={{ ...twitter }}>
+  <PricingChart />
+  <Brands />
+  <TestimonialsContainer />
+  <FAQ />
+</Layout>

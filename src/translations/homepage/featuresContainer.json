@@ -1,0 +1,17 @@
+{
+  "en": {
+    "sectionLabel": "Main features",
+    "title": "A CRM tools help you keep track of leads",
+    "description": "Join the thousands of satisfied users and take your business to the next level. Trusted by over 2,500 startups."
+  },
+  "ar": {
+    "sectionLabel": "الميزات الرئيسية",
+    "title": "أدوات إدارة علاقات العملاء تساعدك على تتبع العملاء المحتملين",
+    "description": "انضم إلى آلاف المستخدمين الراضين وارتق بعملك إلى المستوى التالي. موثوق به من قبل أكثر من 2500 شركة ناشئة."
+  },
+  "zh": {
+    "sectionLabel": "主要功能",
+    "title": "CRM工具帮助您跟踪潜在客户",
+    "description": "加入数千名满意用户的行列，将您的业务提升到新的水平。受到超过2500家初创公司的信赖。"
+  }
+}

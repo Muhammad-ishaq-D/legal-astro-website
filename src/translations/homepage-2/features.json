@@ -1,0 +1,282 @@
+[
+  {
+    "en": {
+      "title": "Review documents 10x faster",
+      "description": "Upload a document, apply a predefined list of questions, and instantly identify key risks and data gaps. Ask follow-up questions with the built-in copilot and review everything in minutes - without switching tools.",
+      "linkText": "Explore Document Review",
+      "link": "/products/review",
+      "imageAlt": "Review documents 10x faster",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/ai-document-review-feature.webp",
+      "icon": "unicon-cloud-download"
+    },
+    "uk": {
+      "title": "Аналізуйте документи в 10 разів швидше",
+      "description": "Завантажте документ, застосуйте список питань та миттєво виявляйте ризики. Ставте додаткові запитання вбудованому асистенту та аналізуйте все за хвилини, не змінюючи інструменти.",
+      "linkText": "Дізнатись більше про аналіз",
+      "link": "/products/review",
+      "imageAlt": "Аналізуйте документи в 10 разів швидше",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/funktsiya-ohlyadu-dokumentiv-shi.webp",
+      "icon": "unicon-cloud-download"
+    },
+    "de": {
+      "title": "Dokumente 10x schneller prüfen",
+      "description": "Laden Sie ein Dokument hoch, wenden Sie eine Liste von Fragen an und identifizieren Sie sofort Risiken. Stellen Sie Folgefragen mit dem integrierten Copilot und prüfen Sie alles in Minuten – ohne Tool-Wechsel.",
+      "linkText": "Dokumentenprüfung entdecken",
+      "link": "/products/review",
+      "imageAlt": "Dokumente 10x schneller prüfen",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/ki-dokumentenpruefung-funktion.webp",
+      "icon": "unicon-cloud-download"
+    },
+    "fr": {
+      "title": "Analysez les documents 10x plus vite",
+      "description": "Téléchargez un document, appliquez une liste de questions et identifiez instantanément les risques. Posez des questions de suivi au copilote intégré et analysez tout en quelques minutes, sans changer d'outil.",
+      "linkText": "Découvrir l'analyse de documents",
+      "link": "/products/review",
+      "imageAlt": "Analysez les documents 10x plus vite",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/fonctionnalite-revision-document-ia.webp",
+      "icon": "unicon-cloud-download"
+    },
+    "it": {
+      "title": "Revisiona i documenti 10 volte più velocemente",
+      "description": "Carica un documento, applica una lista di domande e identifica istantaneamente i rischi. Fai domande di approfondimento con il copilota integrato e revisiona tutto in pochi minuti, senza cambiare strumento.",
+      "linkText": "Esplora la revisione documenti",
+      "link": "/products/review",
+      "imageAlt": "Revisiona i documenti 10 volte più velocemente",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/funzionalita-revisione-documenti-ai.webp",
+      "icon": "unicon-cloud-download"
+    },
+    "pt": {
+      "title": "Reveja documentos 10x mais rápido",
+      "description": "Carregue um documento, aplique uma lista de perguntas e identifique instantaneamente os riscos. Faça perguntas de seguimento com o copiloto integrado e reveja tudo em minutos, sem mudar de ferramenta.",
+      "linkText": "Explorar a revisão de documentos",
+      "link": "/products/review",
+      "imageAlt": "Reveja documentos 10x mais rápido",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/recurso-de-revisao-de-documentos-com-ia.webp",
+      "icon": "unicon-cloud-download"
+    }
+  },
+  {
+    "en": {
+      "title": "Bulk Document Review, Instantly",
+      "description": "Upload your entire document set, apply your checklist, and watch as LegalWeave instantly organizes it all into a single, interactive table. Compare clauses, extract data, and spot risks at scale — without opening a single file one-by-one.",
+      "linkText": "Explore Bulk Review",
+      "link": "/products/review",
+      "imageAlt": "Bulk Document Review, Instantly",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/bulk-document-review-ai-platform.webp",
+      "icon": "unicon-course"
+    },
+    "uk": {
+      "title": "Миттєвий аналіз групи документів",
+      "description": "Завантажте всі ваші документи, застосуйте чек-лист, і LegalWeave миттєво організує їх у таблицю. Порівнюйте пункти, вилучайте дані та виявляйте ризики, не відкриваючи кожен файл окремо.",
+      "linkText": "Дізнатись про груповий аналіз",
+      "link": "/products/review",
+      "imageAlt": "Миттєвий аналіз групи документів",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/masovyy-analiz-dokumentiv-platforma-shi.webp",
+      "icon": "unicon-course"
+    },
+    "de": {
+      "title": "Massenprüfung von Dokumenten, sofort",
+      "description": "Laden Sie alle Ihre Dokumente hoch, wenden Sie Ihre Checkliste an und LegalWeave organisiert alles sofort in einer interaktiven Tabelle. Vergleichen Sie Klauseln und erkennen Sie Risiken im großen Stil.",
+      "linkText": "Massenprüfung entdecken",
+      "link": "/products/review",
+      "imageAlt": "Massenprüfung von Dokumenten, sofort",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/massen-dokumentenpruefung-ki-plattform.webp",
+      "icon": "unicon-course"
+    },
+    "fr": {
+      "title": "Analyse de documents en masse, instantanément",
+      "description": "Téléchargez vos documents, appliquez votre checklist et LegalWeave les organise instantanément dans un tableau interactif. Comparez les clauses, extrayez les données et repérez les risques à grande échelle.",
+      "linkText": "Découvrir l'analyse en masse",
+      "link": "/products/review",
+      "imageAlt": "Analyse de documents en masse, instantanément",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/analyse-en-masse-documents-plateforme-ia.webp",
+      "icon": "unicon-course"
+    },
+    "it": {
+      "title": "Revisione massiva di documenti, all'istante",
+      "description": "Carica i tuoi documenti, applica la tua checklist e LegalWeave li organizza istantaneamente in una tabella interattiva. Confronta clausole, estrai dati e individua rischi su vasta scala.",
+      "linkText": "Esplora la revisione massiva",
+      "link": "/products/review",
+      "imageAlt": "Revisione massiva di documenti, all'istante",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/revisione-massiva-documenti-piattaforma-ai.webp",
+      "icon": "unicon-course"
+    },
+    "pt": {
+      "title": "Revisão de documentos em massa, instantaneamente",
+      "description": "Carregue os seus documentos, aplique a sua checklist e o LegalWeave organiza tudo instantaneamente numa tabela interattiva. Compare cláusulas, extraia dados e identifique riscos em grande escala.",
+      "linkText": "Explorar a revisão em massa",
+      "link": "/products/review",
+      "imageAlt": "Revisão de documentos em massa, instantaneamente",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/revisao-em-massa-de-documentos-plataforma-ia.webp",
+      "icon": "unicon-course"
+    }
+  },
+  {
+    "en": {
+      "title": "Drafting, Supercharged by AI Agents",
+      "description": "Go from a blank page to a client-ready contract faster than ever. Generate clauses, rephrase paragraphs, or command AI agents to instantly format, analyze, or even translate your document — all without leaving your editor.",
+      "linkText": "Discover Smart Drafting",
+      "link": "/products/drafting",
+      "imageAlt": "Drafting, Supercharged by AI Agents",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/drafting-supercharged-by-ai-agents.webp",
+      "icon": "unicon-volume-block-storage"
+    },
+    "uk": {
+      "title": "Створення документів за допомогою ШІ-агентів",
+      "description": "Створюйте готові для клієнта договори швидше, ніж будь-коли. Генеруйте пункти, перефразовуйте, форматуйте та аналізуйте текст за допомогою ШІ-агентів, не виходячи з редактора.",
+      "linkText": "Дізнатись про створення документів",
+      "link": "/products/drafting",
+      "imageAlt": "Створення документів за допомогою ШІ-агентів",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/skladannia-posylene-shi-ahentamy.webp",
+      "icon": "unicon-volume-block-storage"
+    },
+    "de": {
+      "title": "Entwerfen, unterstützt durch KI-Agenten",
+      "description": "Erstellen Sie Verträge schneller als je zuvor. Generieren, formatieren oder analysieren Sie Klauseln mit KI-Agenten – alles, ohne Ihren Editor zu verlassen.",
+      "linkText": "Intelligentes Entwerfen entdecken",
+      "link": "/products/drafting",
+      "imageAlt": "Entwerfen, unterstützt durch KI-Agenten",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/entwerfen-unterstuetzt-durch-ki-agenten.webp",
+      "icon": "unicon-volume-block-storage"
+    },
+    "fr": {
+      "title": "Rédaction, suralimentée par des agents IA",
+      "description": "Passez d'une page blanche à un contrat prêt pour le client plus rapidement que jamais. Générez, reformulez ou analysez des clauses avec des agents IA, sans quitter votre éditeur.",
+      "linkText": "Découvrir la rédaction intelligente",
+      "link": "/products/drafting",
+      "imageAlt": "Rédaction, suralimentée par des agents IA",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/redaction-suralimentee-par-agents-ia.webp",
+      "icon": "unicon-volume-block-storage"
+    },
+    "it": {
+      "title": "Redazione potenziata da agenti AI",
+      "description": "Passa da una pagina bianca a un contratto pronto per il cliente più velocemente che mai. Genera, riformula o analizza clausole con agenti AI, senza lasciare il tuo editor.",
+      "linkText": "Scopri la redazione intelligente",
+      "link": "/products/drafting",
+      "imageAlt": "Redazione potenziata da agenti AI",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/redazione-potenziata-da-agenti-ai.webp",
+      "icon": "unicon-volume-block-storage"
+    },
+    "pt": {
+      "title": "Redação, impulsionada por agentes de IA",
+      "description": "Passe de uma página em branco para um contrato pronto para o cliente mais rápido do que nunca. Gere, reformule ou analise cláusulas com agentes de IA, sem sair do seu editor.",
+      "linkText": "Descobrir a redação inteligente",
+      "link": "/products/drafting",
+      "imageAlt": "Redação, impulsionada por agentes de IA",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/redacao-impulsionada-por-agentes-de-ia.webp",
+      "icon": "unicon-volume-block-storage"
+    }
+  },
+  {
+    "en": {
+      "title": "Work faster - right inside Microsoft Word",
+      "description": "Stay in your flow. Review, redline, and draft as our AI suggests edits, flags risks, and updates clauses right inside Microsoft Word — cutting your weekly review time by up to 60%.",
+      "linkText": "Explore the Word Integration",
+      "link": "/products/drafting",
+      "imageAlt": "Work faster - right inside Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/work-faster-right-inside-microsoft-word.webp",
+      "icon": "unicon-model"
+    },
+    "uk": {
+      "title": "Працюйте швидше – прямо в Microsoft Word",
+      "description": "Не переривайте робочий процес. Аналізуйте, редагуйте та створюйте документи, поки ШІ пропонує правки та виявляє ризики прямо в Microsoft Word, заощаджуючи до 60% вашого часу.",
+      "linkText": "Дізнатись про інтеграцію з Word",
+      "link": "/products/drafting",
+      "imageAlt": "Працюйте швидше – прямо в Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/pratsiuyte-shvydshe-priamo-v-microsoft-word.webp",
+      "icon": "unicon-model"
+    },
+    "de": {
+      "title": "Schneller arbeiten – direkt in Microsoft Word",
+      "description": "Bleiben Sie in Ihrem Workflow. Prüfen und entwerfen Sie, während unsere KI Änderungen vorschlägt und Risiken direkt in Microsoft Word kennzeichnet – und sparen Sie bis zu 60% Ihrer Zeit.",
+      "linkText": "Word-Integration entdecken",
+      "link": "/products/drafting",
+      "imageAlt": "Schneller arbeiten – direkt in Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/schneller-arbeiten-direkt-in-microsoft-word.webp",
+      "icon": "unicon-model"
+    },
+    "fr": {
+      "title": "Travaillez plus vite, directement dans Microsoft Word",
+      "description": "Restez concentré. Révisez, rédigez et annotez pendant que notre IA suggère des modifications et signale les risques directement dans Microsoft Word, réduisant votre temps de révision jusqu'à 60%.",
+      "linkText": "Explorer l'intégration Word",
+      "link": "/products/drafting",
+      "imageAlt": "Travaillez plus vite, directement dans Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/travaillez-plus-vite-directement-dans-microsoft-word.webp",
+      "icon": "unicon-model"
+    },
+    "it": {
+      "title": "Lavora più velocemente, dentro Microsoft Word",
+      "description": "Rimani nel tuo flusso. Revisiona e redigi mentre la nostra AI suggerisce modifiche e segnala rischi direttamente in Microsoft Word, riducendo i tempi di revisione fino al 60%.",
+      "linkText": "Esplora l'integrazione con Word",
+      "link": "/products/drafting",
+      "imageAlt": "Lavora più velocemente, dentro Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/lavora-piu-velocemente-dentro-microsoft-word.webp",
+      "icon": "unicon-model"
+    },
+    "pt": {
+      "title": "Trabalhe mais rápido, dentro do Microsoft Word",
+      "description": "Mantenha o seu fluxo. Reveja e redija enquanto a nossa IA sugere edições e assinala riscos diretamente no Microsoft Word, reduzindo o seu tempo de revisão em até 60%.",
+      "linkText": "Explorar a integração com o Word",
+      "link": "/products/drafting",
+      "imageAlt": "Trabalhe mais rápido, dentro do Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/trabalhe-mais-rapido-dentro-do-microsoft-word.webp",
+      "icon": "unicon-model"
+    }
+  },
+  {
+    "en": {
+      "title": "The AI Assistant, Rebuilt for Legal Work",
+      "description": "Go beyond a simple chat interface. Step into a structured AI environment, built to support your team's specific legal workflows. Summarize documents, translate with accuracy, cite sources, and clarify legal terms — instantly.",
+      "linkText": "Meet the AI Assistant",
+      "link": "/products/assistant",
+      "imageAlt": "The AI Assistant, Rebuilt for Legal Work",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/the-ai-assistant-rebuilt-for-legal-work.webp",
+      "icon": "unicon-analytics"
+    },
+    "uk": {
+      "title": "ШІ-асистент, створений для юристів",
+      "description": "Це більше, ніж просто чат. Це структуроване ШІ-середовище для підтримки ваших юридичних процесів. Миттєво узагальнюйте, перекладайте та роз'яснюйте юридичні терміни.",
+      "linkText": "Знайомство з ШІ-асистентом",
+      "link": "/products/assistant",
+      "imageAlt": "ШІ-асистент, створений для юристів",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/shi-asystent-stvorenyi-dlia-yurystiv.webp",
+      "icon": "unicon-analytics"
+    },
+    "de": {
+      "title": "Der KI-Assistent, für juristische Arbeit entwickelt",
+      "description": "Mehr als nur eine Chat-Oberfläche. Eine strukturierte KI-Umgebung zur Unterstützung Ihrer juristischen Arbeitsabläufe. Fassen Sie zusammen, übersetzen Sie und klären Sie Begriffe – sofort.",
+      "linkText": "Lernen Sie den KI-Assistenten kennen",
+      "link": "/products/assistant",
+      "imageAlt": "Der KI-Assistent, für juristische Arbeit entwickelt",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/der-ki-assistent-fuer-juristische-arbeit-entwickelt.webp",
+      "icon": "unicon-analytics"
+    },
+    "fr": {
+      "title": "L'assistant IA, réinventé pour le travail juridique",
+      "description": "Allez au-delà d'un simple chat. Entrez dans un environnement IA structuré, conçu pour soutenir vos processus juridiques. Résumez, traduisez et clarifiez les termes juridiques – instantanément.",
+      "linkText": "Rencontrer l'assistant IA",
+      "link": "/products/assistant",
+      "imageAlt": "L'assistant IA, réinventé pour le travail juridique",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/l-assistant-ia-reinvente-pour-le-travail-juridique.webp",
+      "icon": "unicon-analytics"
+    },
+    "it": {
+      "title": "L'assistente AI, ripensato per il lavoro legale",
+      "description": "Vai oltre una semplice interfaccia di chat. Entra in un ambiente AI strutturato, costruito per supportare i tuoi flussi di lavoro legali. Riassumi, traduci e chiarisci i termini legali – all'istante.",
+      "linkText": "Incontra l'assistente AI",
+      "link": "/products/assistant",
+      "imageAlt": "L'assistente AI, ripensato per il lavoro legale",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/l-assistente-ai-ripensato-per-il-lavoro-legale.webp",
+      "icon": "unicon-analytics"
+    },
+    "pt": {
+      "title": "O Assistente de IA, refeito para o trabalho jurídico",
+      "description": "Vá além de uma simples interface de chat. Entre num ambiente de IA estruturado, construído para apoiar os seus fluxos de trabalho jurídicos. Resuma, traduza e esclareça termos jurídicos – instantaneamente.",
+      "linkText": "Conheça o Assistente de IA",
+      "link": "/products/assistant",
+      "imageAlt": "O Assistente de IA, refeito para o trabalho jurídico",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/o-assistente-de-ia-refeito-para-o-trabalho-juridico.webp",
+      "icon": "unicon-analytics"
+    }
+  }
+]

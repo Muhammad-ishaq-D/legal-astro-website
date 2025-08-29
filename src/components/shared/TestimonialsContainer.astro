@@ -1,0 +1,46 @@
+---
+import Testimonials from "./Testimonials.astro";
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/homepage/testimonialsContainer.json";
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+---
+
+<div
+  id="clients_feedbacks"
+  class="clients-feedbacks section panel mt-8 overflow-hidden"
+>
+  <div class="section-outer panel pb-6 xl:pb-9">
+    <div class="container max-w-lg">
+      <div class="section-inner panel">
+        <div
+          class="panel vstack justify-center items-center gap-4 sm:gap-6 xl:gap-8"
+          data-anime="onview: -100; targets: > *; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: anime.stagger(100, {start: 200});"
+        >
+          <h2
+            class="h4 sm:h3 lg:h2 m-0 text-center"
+            set:html={translation.title}
+          />
+
+          <Testimonials />
+
+          <a
+            href={Astro.url.pathname.endsWith("/customers")
+              ? "#"
+              : Astro.currentLocale === "en"
+                ? "/customers"
+                : `/${Astro.currentLocale}/customers`}
+            class="uc-link fw-bold d-inline-flex items-center gap-narrow"
+          >
+            <span set:html={translation.linkText} />
+            <i class="icon icon-1 unicon-arrow-right rtl:rotate-180"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

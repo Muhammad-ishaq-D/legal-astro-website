@@ -1,0 +1,50 @@
+{
+  "en": {
+    "title": "Products",
+    "aiDrafting": "AI Drafting",
+    "documentReview": "Document Review",
+    "msWordPlugin": "MS Word Plugin",
+    "documentVault": "Document Vault",
+    "legalAssistant": "Legal Assistant"
+  },
+  "uk": {
+    "title": "Продукти",
+    "aiDrafting": "Створення документів зі ШІ",
+    "documentReview": "Аналіз документів",
+    "msWordPlugin": "Плагін для MS Word",
+    "documentVault": "Сховище документів",
+    "legalAssistant": "Юридичний асистент"
+  },
+  "de": {
+    "title": "Produkte",
+    "aiDrafting": "KI-Entwurf",
+    "documentReview": "Dokumentenprüfung",
+    "msWordPlugin": "MS Word Plugin",
+    "documentVault": "Dokumententresor",
+    "legalAssistant": "Rechtsassistent"
+  },
+  "fr": {
+    "title": "Produits",
+    "aiDrafting": "Rédaction IA",
+    "documentReview": "Analyse de documents",
+    "msWordPlugin": "Plugin MS Word",
+    "documentVault": "Coffre-fort de documents",
+    "legalAssistant": "Assistant juridique"
+  },
+  "it": {
+    "title": "Prodotti",
+    "aiDrafting": "Redazione AI",
+    "documentReview": "Revisione documenti",
+    "msWordPlugin": "Plugin MS Word",
+    "documentVault": "Archivio documenti",
+    "legalAssistant": "Assistente legale"
+  },
+  "pt": {
+    "title": "Produtos",
+    "aiDrafting": "Redação com IA",
+    "documentReview": "Revisão de documentos",
+    "msWordPlugin": "Plugin MS Word",
+    "documentVault": "Cofre de documentos",
+    "legalAssistant": "Assistente Jurídico"
+  }
+}

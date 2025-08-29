@@ -1,0 +1,80 @@
+[
+  {
+    "en": {
+      "number": "85%",
+      "label": "Faster contract turnaround"
+    },
+    "uk": {
+      "number": "85%",
+      "label": "Швидше узгодження договорів"
+    },
+    "de": {
+      "number": "85%",
+      "label": "Schnellere Vertragsabwicklung"
+    },
+    "fr": {
+      "number": "85%",
+      "label": "Délai de traitement des contrats réduit"
+    },
+    "it": {
+      "number": "85%",
+      "label": "Elaborazione dei contratti più rapida"
+    },
+    "pt": {
+      "number": "85%",
+      "label": "Processamento de contratos mais rápido"
+    }
+  },
+  {
+    "en": {
+      "number": "10x",
+      "label": "Document review speed"
+    },
+    "uk": {
+      "number": "10x",
+      "label": "Швидкість аналізу документів"
+    },
+    "de": {
+      "number": "10x",
+      "label": "Geschwindigkeit der Dokumentenprüfung"
+    },
+    "fr": {
+      "number": "10x",
+      "label": "Vitesse d'analyse des documents"
+    },
+    "it": {
+      "number": "10x",
+      "label": "Velocità di revisione dei documenti"
+    },
+    "pt": {
+      "number": "10x",
+      "label": "Velocidade de revisão de documentos"
+    }
+  },
+  {
+    "en": {
+      "number": "<24h",
+      "label": "Onboarding & training time"
+    },
+    "uk": {
+      "number": "<24 год",
+      "label": "Час на адаптацію та навчання"
+    },
+    "de": {
+      "number": "<24h",
+      "label": "Einarbeitungs- & Schulungszeit"
+    },
+    "fr": {
+      "number": "<24h",
+      "label": "Temps d'intégration et de formation"
+    },
+    "it": {
+      "number": "<24h",
+      "label": "Tempo di onboarding e formazione"
+    },
+    "pt": {
+      "number": "<24h",
+      "label": "Tempo de integração e formação"
+    }
+  }
+]

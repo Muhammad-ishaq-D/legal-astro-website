@@ -1,0 +1,104 @@
+{
+  "en": {
+    "title": "Your Single Source of Truth for Legal Work",
+    "description": "LegalWeave's Vault is more than storage—it's your team's active knowledge base. It automatically structures your documents, extracts critical information, and makes your collective work instantly reusable across our full suite of AI tools, all managed with granular, team-based permissions.",
+    "emailPlaceholder": "Your email..",
+    "buttonText": "Try it out for free",
+    "buttonTextMobile": "Sign up",
+    "privacyPolicy": "We care about your data in our <a href='/privacy' class='uc-link text-underline dark:text-secondary'>privacy policy</a>.",
+    "emailError": "Please enter a valid email address",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/template/your-single-source-of-truth-for-legal-work.webp",
+      "alt": "LegalWeave Vault Interface"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/template/hero-mockup-rtl.png",
+      "alt": "LegalWeave Vault Interface RTL"
+    }
+  },
+  "uk": {
+    "title": "Єдине джерело правди для вашої юридичної роботи",
+    "description": "Сховище LegalWeave — це більше, ніж просто зберігання; це активна база знань вашої команди. Воно автоматично структурує ваші документи, вилучає важливу інформацію та робить вашу колективну роботу миттєво доступною для всіх інструментів ШІ, з гнучким налаштуванням доступу.",
+    "emailPlaceholder": "Ваш email..",
+    "buttonText": "Спробувати безкоштовно",
+    "buttonTextMobile": "Реєстрація",
+    "privacyPolicy": "Ми дбаємо про ваші дані згідно з нашою <a href='/uk/privacy' class='uc-link text-underline dark:text-secondary'>політикою конфіденційності</a>.",
+    "emailError": "Будь ласка, введіть дійсну електронну адресу",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/uk/template/yedyne-dzherelo-pravdy-dlya-vashoi-yurydychnoi-roboty.webp",
+      "alt": "Інтерфейс Сховища LegalWeave"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/uk/template/hero-mockup-rtl.png",
+      "alt": "Інтерфейс Сховища LegalWeave RTL"
+    }
+  },
+  "de": {
+    "title": "Ihre zentrale Informationsquelle für die juristische Arbeit",
+    "description": "Der Vault von LegalWeave ist mehr als nur Speicher – es ist die aktive Wissensdatenbank Ihres Teams. Er strukturiert automatisch Ihre Dokumente, extrahiert wichtige Informationen und macht Ihre Arbeit sofort für alle KI-Tools wiederverwendbar, verwaltet mit granularen Berechtigungen.",
+    "emailPlaceholder": "Ihre E-Mail..",
+    "buttonText": "Kostenlos ausprobieren",
+    "buttonTextMobile": "Anmelden",
+    "privacyPolicy": "Wir kümmern uns um Ihre Daten gemäß unserer <a href='/de/privacy' class='uc-link text-underline dark:text-secondary'>Datenschutzrichtlinie</a>.",
+    "emailError": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/de/template/ihre-zentrale-informationsquelle-fur-die-juristische-arbeit.webp",
+      "alt": "LegalWeave Vault Oberfläche"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/de/template/hero-mockup-rtl.png",
+      "alt": "LegalWeave Vault Oberfläche RTL"
+    }
+  },
+  "fr": {
+    "title": "Votre source unique de vérité pour le travail juridique",
+    "description": "Le coffre-fort de LegalWeave est plus qu'un simple stockage, c'est la base de connaissances active de votre équipe. Il structure automatiquement vos documents, extrait les informations critiques et rend votre travail collectif instantanément réutilisable par tous nos outils d'IA, le tout géré avec des autorisations granulaires.",
+    "emailPlaceholder": "Votre e-mail..",
+    "buttonText": "Essayez-le gratuitement",
+    "buttonTextMobile": "S'inscrire",
+    "privacyPolicy": "Nous protégeons vos données conformément à notre <a href='/fr/privacy' class='uc-link text-underline dark:text-secondary'>politique de confidentialité</a>.",
+    "emailError": "Veuillez entrer une adresse e-mail valide",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/fr/template/votre-source-unique-de-verite-pour-le-travail-juridique.webp",
+      "alt": "Interface du coffre-fort LegalWeave"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/fr/template/hero-mockup-rtl.png",
+      "alt": "Interface du coffre-fort LegalWeave RTL"
+    }
+  },
+  "it": {
+    "title": "La tua unica fonte di verità per il lavoro legale",
+    "description": "Il Vault di LegalWeave è più di un archivio: è la base di conoscenza attiva del tuo team. Struttura automaticamente i tuoi documenti, estrae informazioni critiche e rende il lavoro collettivo immediatamente riutilizzabile da tutti i nostri strumenti di AI, gestito con permessi granulari.",
+    "emailPlaceholder": "La tua email..",
+    "buttonText": "Provalo gratuitamente",
+    "buttonTextMobile": "Registrati",
+    "privacyPolicy": "Ci prendiamo cura dei tuoi dati secondo la nostra <a href='/it/privacy' class='uc-link text-underline dark:text-secondary'>informativa sulla privacy</a>.",
+    "emailError": "Inserisci un indirizzo email valido",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/it/template/la-tua-unica-fonte-di-verita-per-il-lavoro-legale.webp",
+      "alt": "Interfaccia del Vault LegalWeave"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/it/template/hero-mockup-rtl.png",
+      "alt": "Interfaccia del Vault LegalWeave RTL"
+    }
+  },
+  "pt": {
+    "title": "A sua única fonte de verdade para o trabalho jurídico",
+    "description": "O Vault da LegalWeave é mais do que armazenamento — é a base de conhecimento ativa da sua equipa. Estrutura automaticamente os seus documentos, extrai informações críticas e torna o seu trabalho coletivo instantaneamente reutilizável em todas as nossas ferramentas de IA, tudo gerido com permissões granulares.",
+    "emailPlaceholder": "O seu e-mail..",
+    "buttonText": "Experimente de graça",
+    "buttonTextMobile": "Inscrever-se",
+    "privacyPolicy": "Cuidamos dos seus dados na nossa <a href='/pt/privacy' class='uc-link text-underline dark:text-secondary'>política de privacidade</a>.",
+    "emailError": "Por favor, insira um endereço de e-mail válido",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/pt/template/a-sua-unica-fonte-de-verdade-para-o-trabalho-juridico.webp",
+      "alt": "Interface do Vault LegalWeave"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/pt/template/hero-mockup-rtl.png",
+      "alt": "Interface do Vault LegalWeave RTL"
+    }
+  }
+}

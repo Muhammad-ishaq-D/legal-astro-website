@@ -1,0 +1,51 @@
+---
+import Layout from "@layouts/Layout.astro";
+
+import Hero from "@components/homepage-2/Hero.astro";
+import Brands from "@components/homepage-2/Brands.astro";
+import FeaturesContainer from "@components/homepage-2/FeaturesContainer.astro";
+import ReviewFeaturesContainer from "@components/homepage-2/ReviewFeaturesContainer.astro";
+import Stats from "@components/homepage-2/Stats.astro";
+import TryItToday from "@components/homepage-2/TryItToday.astro";
+import FooterCTA from "@components/homepage-2/FooterCTA.astro";
+import PricingContainer from "@components/homepage-2/PricingContainer.astro";
+import TestimonialsContainer from "@components/shared/TestimonialsContainer.astro";
+import ContactModal from "@components/ContactModal.astro";
+
+import getTranslation from "@utils/getTranslation";
+import headTranslations from "@translations/homepage-2/head";
+import features from "@translations/homepage-2/features.json";
+
+export function getStaticPaths() {
+  // Define the non-default locales you want to support
+  return [undefined, "uk", "fr", "it", "de", "pt"].map((locale) => ({
+    params: { locale },
+  }));
+}
+
+const metadata = getTranslation(
+    headTranslations.metadata,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  ),
+  opengraph = getTranslation(
+    headTranslations.opengraph,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  ),
+  twitter = getTranslation(
+    headTranslations.twitter,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  );
+---
+
+<Layout
+  isHomepage={true}
+  {...metadata}
+  opengraph={{ ...opengraph }}
+  twitter={{ ...twitter }}
+>
+  <Hero />
+
+</Layout>

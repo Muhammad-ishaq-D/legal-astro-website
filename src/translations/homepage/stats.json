@@ -1,0 +1,44 @@
+[
+  {
+    "en": {
+      "number": "280+",
+      "label": "Track of leads"
+    },
+    "ar": {
+      "number": "280+",
+      "label": "تتبع العملاء المحتملين"
+    },
+    "zh": {
+      "number": "280+",
+      "label": "潜在客户跟踪"
+    }
+  },
+  {
+    "en": {
+      "number": "90%",
+      "label": "Satisfied users"
+    },
+    "ar": {
+      "number": "90%",
+      "label": "المستخدمون الراضون"
+    },
+    "zh": {
+      "number": "90%",
+      "label": "满意用户"
+    }
+  },
+  {
+    "en": {
+      "number": "10.2k",
+      "label": "Team collaborations"
+    },
+    "ar": {
+      "number": "10.2k",
+      "label": "تعاونات الفريق"
+    },
+    "zh": {
+      "number": "10.2k",
+      "label": "团队协作"
+    }
+  }
+]

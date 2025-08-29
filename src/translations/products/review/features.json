@@ -1,0 +1,226 @@
+[
+  {
+    "en": {
+      "title": "Extract Intelligence. Resolve Issues. Fast.",
+      "description": "Deploy custom playbooks to systematically audit documents for risks and extract key data points—like dates, parties, and obligations—into a structured format. For every issue identified, our AI Copilot provides clear explanations and actionable suggestions that you can apply directly to the text with a single click.",
+      "linkText": "Start Analyzing Now",
+      "imageAlt": "Extract Intelligence. Resolve Issues. Fast.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/extract-intelligence-resolve-issues-fast.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Аналіз даних. Вирішення проблем. Швидко.",
+      "description": "Використовуйте плейбуки для аудиту ризиків та вилучення ключових даних у структурований формат. Для кожної проблеми наш ШІ-асистент надає пояснення та пропозиції, які можна застосувати до тексту в один клік.",
+      "linkText": "Почати аналіз",
+      "imageAlt": "Аналіз даних. Вирішення проблем. Швидко.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/analiz-danykh-vyrishennia-problem-shvydko.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Daten extrahieren. Probleme lösen. Schnell.",
+      "description": "Nutzen Sie Playbooks, um Dokumente systematisch auf Risiken zu prüfen und wichtige Daten zu extrahieren. Bei jedem Problem bietet unser KI-Copilot Erklärungen und Vorschläge, die Sie mit einem Klick anwenden können.",
+      "linkText": "Jetzt analysieren",
+      "imageAlt": "Daten extrahieren. Probleme lösen. Schnell.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/daten-extrahieren-probleme-loesen-schnell.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Extrayez les données. Résolvez les problèmes. Vite.",
+      "description": "Déployez des playbooks pour auditer les risques et extraire les données clés. Pour chaque problème, notre copilote IA fournit des explications claires et des suggestions que vous pouvez appliquer en un seul clic.",
+      "linkText": "Commencer l'analyse",
+      "imageAlt": "Extrayez les données. Résolvez les problèmes. Vite.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/extrayez-les-donnees-resolvez-les-problemes-vite.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Estrai dati. Risolvi problemi. Velocemente.",
+      "description": "Utilizza playbook per verificare i rischi ed estrarre dati chiave. Per ogni problema, il nostro AI Copilot fornisce spiegazioni e suggerimenti applicabili al testo con un solo clic.",
+      "linkText": "Inizia ad analizzare",
+      "imageAlt": "Estrai dati. Risolvi problemi. Velocemente.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/estrai-dati-risolvi-problemi-velocemente.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Extraia dados. Resolva problemas. Rápido.",
+      "description": "Use playbooks para auditar riscos e extrair dados importantes. Para cada problema, o nosso Copiloto de IA oferece explicações e sugestões que pode aplicar diretamente no texto com um clique.",
+      "linkText": "Começar a analisar",
+      "imageAlt": "Extraia dados. Resolva problemas. Rápido.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/extraia-dados-resolva-problemas-rapido.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "Analyze a Hundred Documents as Easily as One",
+      "description": "Stop reviewing documents one by one. Upload your entire deal room, litigation file, or contract stack, and apply a playbook. LegalWeave instantly transforms your documents into a powerful comparison table—each row a document, each column an answer. Compare clauses, spot outliers, and command our AI to analyze the results, all from a single, unified view.",
+      "linkText": "Try Bulk Review",
+      "imageAlt": "Analyze a Hundred Documents as Easily as One",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/bulk-document-review-ai-platform.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Аналізуйте сотні документів так само легко, як один",
+      "description": "Припиніть переглядати документи по одному. Завантажте всі файли справи та застосуйте плейбук. LegalWeave миттєво перетворить їх на порівняльну таблицю. Порівнюйте пункти та знаходьте відхилення в єдиному вікні.",
+      "linkText": "Спробувати груповий аналіз",
+      "imageAlt": "Аналізуйте сотні документів так само легко, як один",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/masovyy-analiz-dokumentiv-platforma-shi.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Hunderte Dokumente so einfach wie eines analysieren",
+      "description": "Hören Sie auf, Dokumente einzeln zu prüfen. Laden Sie Ihren gesamten Datenraum hoch und wenden Sie ein Playbook an. LegalWeave verwandelt Ihre Dokumente sofort in eine leistungsstarke Vergleichstabelle, um Klauseln zu vergleichen.",
+      "linkText": "Massenprüfung testen",
+      "imageAlt": "Hunderte Dokumente so einfach wie eines analysieren",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/massen-dokumentenpruefung-ki-plattform.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Analysez cent documents aussi facilement qu'un seul",
+      "description": "Ne révisez plus les documents un par un. Téléchargez vos fichiers et appliquez un playbook. LegalWeave les transforme en un tableau de comparaison puissant pour comparer les clauses et repérer les anomalies.",
+      "linkText": "Essayer l'analyse en masse",
+      "imageAlt": "Analysez cent documents aussi facilement qu'un seul",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/analyse-en-masse-documents-plateforme-ia.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Analizza cento documenti con la stessa facilità di uno",
+      "description": "Smetti di revisionare i documenti uno per uno. Carica i tuoi file e applica un playbook. LegalWeave trasforma i tuoi documenti in una potente tabella di confronto per analizzare clausole e individuare anomalie.",
+      "linkText": "Prova la revisione massiva",
+      "imageAlt": "Analizza cento documenti con la stessa facilità di uno",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/revisione-massiva-documenti-piattaforma-ai.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Analise cem documentos com a mesma facilidade que um",
+      "description": "Pare de rever documentos um por um. Carregue os seus ficheiros e aplique um playbook. O LegalWeave transforma os seus documentos numa poderosa tabela de comparação para comparar cláusulas e detetar anomalias.",
+      "linkText": "Experimentar a revisão em massa",
+      "imageAlt": "Analise cem documentos com a mesma facilidade que um",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/revisao-em-massa-de-documentos-plataforma-ia.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "Your Review Playbooks. Your Standards.",
+      "description": "Enforce your firm's unique standards by building custom playbooks, or get started instantly with our library of templates crafted by industry experts. Either way, you can systematically benchmark documents, measure compliance in seconds, and ensure every review is executed with unparalleled consistency.",
+      "linkText": "Build Your First Playbook",
+      "imageAlt": "Your Review Playbooks. Your Standards.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/your-review-playbooks-your-standards.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Ваші плейбуки. Ваші стандарти.",
+      "description": "Впроваджуйте стандарти вашої фірми, створюючи власні плейбуки, або почніть роботу з нашою бібліотекою шаблонів від експертів. Ви зможете систематично аналізувати документи та вимірювати відповідність за лічені секунди.",
+      "linkText": "Створити перший плейбук",
+      "imageAlt": "Ваші плейбуки. Ваші стандарти.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/vashi-pleibuki-vashi-standarty.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Ihre Review-Playbooks. Ihre Standards.",
+      "description": "Setzen Sie die Standards Ihrer Kanzlei durch, indem Sie benutzerdefinierte Playbooks erstellen, oder starten Sie sofort mit unserer Bibliothek von Expertenvorlagen. So können Sie Dokumente systematisch bewerten und die Compliance in Sekunden messen.",
+      "linkText": "Ihr erstes Playbook erstellen",
+      "imageAlt": "Ihre Review-Playbooks. Ihre Standards.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/ihre-review-playbooks-ihre-standards.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Vos playbooks de révision. Vos standards.",
+      "description": "Appliquez les standards de votre cabinet en créant des playbooks personnalisés, ou commencez avec notre bibliothèque de modèles conçus par des experts. Évaluez systématiquement les documents et mesurez la conformité en secondes.",
+      "linkText": "Créer votre premier playbook",
+      "imageAlt": "Vos playbooks de révision. Vos standards.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/vos-playbooks-de-revision-vos-standards.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "I tuoi playbook di revisione. I tuoi standard.",
+      "description": "Applica gli standard del tuo studio creando playbook personalizzati o inizia subito con la nostra libreria di modelli creati da esperti. Puoi valutare sistematicamente i documenti e misurare la conformità in pochi secondi.",
+      "linkText": "Crea il tuo primo playbook",
+      "imageAlt": "I tuoi playbook di revisione. I tuoi standard.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/i-tuoi-playbook-di-revisione-i-tuoi-standard.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Os seus playbooks de revisão. Os seus padrões.",
+      "description": "Aplique os padrões da sua firma criando playbooks personalizados ou comece com a nossa biblioteca de modelos de especialistas. Avalie sistematicamente documentos e meça a conformidade em segundos.",
+      "linkText": "Criar o seu primeiro playbook",
+      "imageAlt": "Os seus playbooks de revisão. Os seus padrões.",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/os-seus-playbooks-de-revisao-os-seus-padroes.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "Run Your Review Playbooks Inside Microsoft Word",
+      "description": "There's no need to switch contexts. Install our plugin to apply any playbook—custom or pre-built—directly to the document you're editing. Get the same powerful risk analysis and structured data extraction, seamlessly embedded in your workflow.",
+      "linkText": "Try the Word Plugin",
+      "imageAlt": "Run Your Review Playbooks Inside Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/run-your-review-playbooks-inside-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Використовуйте плейбуки прямо в Microsoft Word",
+      "description": "Не потрібно перемикати вікна. Встановіть наш плагін, щоб застосовувати будь-який плейбук безпосередньо до документа, який ви редагуєте. Отримайте той самий потужний аналіз ризиків, інтегрований у ваш робочий процес.",
+      "linkText": "Спробувати плагін для Word",
+      "imageAlt": "Використовуйте плейбуки прямо в Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/vykorystovuite-pleibuki-priamo-v-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Führen Sie Ihre Review-Playbooks in Microsoft Word aus",
+      "description": "Kein Kontextwechsel nötig. Installieren Sie unser Plugin, um jedes Playbook direkt auf Ihr Dokument anzuwenden. Erhalten Sie die gleiche leistungsstarke Risikoanalyse, nahtlos in Ihren Workflow integriert.",
+      "linkText": "Das Word-Plugin testen",
+      "imageAlt": "Führen Sie Ihre Review-Playbooks in Microsoft Word aus",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/fuehren-sie-ihre-review-playbooks-in-microsoft-word-aus.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Exécutez vos playbooks de révision dans Microsoft Word",
+      "description": "Pas besoin de changer de contexte. Installez notre plugin pour appliquer n'importe quel playbook directement au document que vous modifiez. Obtenez la même analyse de risque puissante, intégrée à votre flux de travail.",
+      "linkText": "Essayer le plugin Word",
+      "imageAlt": "Exécutez vos playbooks de révision dans Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/executez-vos-playbooks-de-revision-dans-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Esegui i tuoi playbook di revisione in Microsoft Word",
+      "description": "Non c'è bisogno di cambiare contesto. Installa il nostro plugin per applicare qualsiasi playbook direttamente al documento. Ottieni la stessa potente analisi dei rischi, integrata nel tuo flusso di lavoro.",
+      "linkText": "Prova il plugin per Word",
+      "imageAlt": "Esegui i tuoi playbook di revisione in Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/esegui-i-tuoi-playbook-di-revisione-in-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Execute os seus playbooks de revisão no Microsoft Word",
+      "description": "Não há necessidade de mudar de contexto. Instale o nosso plugin para aplicar qualquer playbook diretamente no documento. Obtenha a mesma análise de risco poderosa, integrada no seu fluxo de trabalho.",
+      "linkText": "Experimentar o plugin do Word",
+      "imageAlt": "Execute os seus playbooks de revisão no Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/execute-os-seus-playbooks-de-revisao-no-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  }
+]

@@ -1,0 +1,68 @@
+---
+import getTranslation from "@utils/getTranslation";
+import pricing from "@translations/homepage/pricing.json";
+---
+
+<div
+  class="row child-cols-12 sm:child-cols-6 xl:child-cols-4 col-match justify-center g-2 lg:g-4"
+  data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 400});"
+>
+  {
+    pricing.map((pricingTranslations) => {
+      const tier = getTranslation(
+        // @ts-ignore
+        pricingTranslations, // The type error is correct, non-primitive values (in this case the features array) are not supported. But to avoid complexity, we assume this is a valid translation object. Ideally the features should have a separate translation file of their own.
+        Astro.currentLocale,
+        Astro.locals.defaultLocale
+      );
+
+      return (
+        <div>
+          <div class="tier panel vstack justify-between rounded-1-5 lg:rounded-2 bg-secondary text-dark text-center">
+            {tier.isPopular && (
+              <span class="fs-7 position-absolute top-0 end-0 fw-bold text-uppercase text-primary my-2 mx-3">
+                Popular
+              </span>
+            )}
+            <header class="tier-header vstack gap-2 items-center p-3 md:p-4 pb-0 md:pb-0 pt-4 md:pt-6">
+              <span class="icon-box cstack w-48px h-48px rounded-circle bg-white text-primary shadow-xs">
+                <i class={`icon-1 ${tier.icon} fw-bold`} />
+              </span>
+              <h5 class="h5 lg:h4 m-0 text-primary" set:html={tier.name} />
+              <div class="d-flex gap-narrow items-end mt-1">
+                <h3
+                  class="h1 lg:display-6 price m-0 text-dark"
+                  set:html={tier.price}
+                />
+                <span
+                  class="h6 lg:h3 m-0 pb-narrow text-dark"
+                  set:html={tier.period}
+                />
+              </div>
+              <p class="desc" set:html={tier.billing} />
+            </header>
+            <div class="tier-body p-3 md:p-4">
+              <ul class="nav-y gap-2 text-start">
+                {/* @ts-ignore, check the reason why above */}
+                {tier.features.map((feature) => (
+                  <li class="hstack items-start gap-1">
+                    <i class="cstack w-24px h-24px bg-primary-100 text-primary rounded-circle unicon-checkmark fw-bold" />
+                    <span class="d-inline" set:html={feature} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <footer class="tier-footer p-3 md:p-4 border-top">
+              <a
+                class="btn btn-md btn-primary text-white rounded-default w-100"
+                href={tier.buttonLink as string}
+              >
+                <span set:html={tier.buttonText} />
+              </a>
+            </footer>
+          </div>
+        </div>
+      );
+    })
+  }
+</div>

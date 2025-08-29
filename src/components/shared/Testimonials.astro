@@ -1,0 +1,57 @@
+---
+import getTranslation from "@utils/getTranslation";
+import testimonials from "@translations/homepage/testimonials.json";
+import type { TestimonialTranslation } from "../../types/translations";
+---
+
+<div
+  class="row child-cols-12 sm:child-cols-6 xl:child-cols-4 justify-center col-match g-2 lg:g-3"
+  data-uc-grid
+>
+  {
+    testimonials.map((testimonialTranslations) => {
+      const testimonial = getTranslation(
+        testimonialTranslations,
+        Astro.currentLocale,
+        Astro.locals.defaultLocale
+      ) as TestimonialTranslation;
+
+      return (
+        <div>
+          <div class="px-3 sm:px-4 py-4 panel vstack justify-between gap-3 rounded-2 border">
+            <div class="panel vstack items-start gap-2">
+              <div class="panel">
+                <div class="hstack h-48px">
+                  <img
+                    class="w-128px text-gray-900 dark:text-white"
+                    style="max-height: 40px;"
+                    src={testimonial.brandImage.src}
+                    alt={testimonial.brandImage.alt}
+                    loading="lazy"
+                    data-uc-svg
+                  />
+                </div>
+              </div>
+              <p
+                class="fs-6 lg:fs-5 text-dark dark:text-white text-opacity-70"
+                set:html={testimonial.quote}
+              />
+            </div>
+            <div class="panel hstack gap-2 mt-2 lg:mt-4">
+              <img
+                class="w-40px rounded-circle"
+                src={testimonial.avatar.src}
+                alt={testimonial.avatar.alt}
+                loading="lazy"
+              />
+              <div class="panel vstack items-start gap-0">
+                <h6 class="h6 m-0" set:html={testimonial.name} />
+                <span class="fs-7 opacity-70" set:html={testimonial.position} />
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    })
+  }
+</div>

@@ -1,0 +1,50 @@
+---
+import getTranslation from "@utils/getTranslation";
+import valuesTranslations from "@translations/security/values.json";
+---
+
+<div id="about_values" class="about-values section panel overflow-hidden">
+  <div class="section-outer panel py-6 xl:py-9">
+    <div class="container max-w-lg">
+      <div class="section-inner panel">
+        <div class="panel vstack gap-4 sm:gap-6 xl:gap-8">
+          <div
+            class="row child-cols-12 sm:child-cols-6 g-2 lg:g-4 justify-between"
+            data-anime="onview: -100; targets: > *; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: anime.stagger(100, {start: 200});"
+          >
+            {
+              valuesTranslations.map((valueTranslations) => {
+                const value = getTranslation(
+                  valueTranslations,
+                  Astro.currentLocale,
+                  Astro.locals.defaultLocale
+                );
+
+                return (
+                  <div>
+                    <div class="panel vstack gap-2 p-4 lg:py-6 rounded-2 bg-secondary dark:bg-gray-800">
+                      <img
+                        class="w-64px lg:w-80px d-block dark:d-none"
+                        src={value.icon}
+                        alt={value.title}
+                      />
+                      <img
+                        class="w-64px lg:w-80px d-none dark:d-block"
+                        src={value.iconDark}
+                        alt={value.title}
+                      />
+                      <h5 class="h5 lg:h4 m-0">{value.title}</h5>
+                      <p class="fs-6 opacity-70 dark:opacity-80">
+                        {value.description}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

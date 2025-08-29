@@ -1,0 +1,310 @@
+---
+// PricingCompare.astro (or whatever your filename is)
+// No need to import PricingTiers here as it's not used in this specific file's logic
+import getTranslation from "@utils/getTranslation";
+// This should point to the NEW pricingCompare.json file you have
+import translations from "@translations/pricing/pricingCompare.json";
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+
+// Mapping for plan display names in the header
+const planDisplayKeys = {
+  freePlan: "columnHeaderFreePlanName",
+  proPlan: "columnHeaderProPlanName",
+  businessPlan: "columnHeaderBusinessPlanName",
+};
+
+const sections = [
+  {
+    titleKey: "categoryCoreAccountName",
+    features: [
+      {
+        displayNameKey: "usersName",
+        tooltipKey: "usersTooltip",
+        type: "text",
+        valueKeys: ["usersFree", "usersPro", "usersBusiness"],
+      },
+      {
+        displayNameKey: "fileStorageName",
+        tooltipKey: "fileStorageTooltip",
+        type: "text",
+        valueKeys: ["fileStorageFree", "fileStoragePro", "fileStorageBusiness"],
+      },
+      {
+        displayNameKey: "trackingNotificationsName",
+        tooltipKey: "trackingNotificationsTooltip",
+        type: "checkmark",
+        valueKeys: [
+          "trackingNotificationsFree",
+          "trackingNotificationsPro",
+          "trackingNotificationsBusiness",
+        ],
+      },
+      {
+        displayNameKey: "realtimeAnalyticsName",
+        tooltipKey: "realtimeAnalyticsTooltip",
+        type: "checkmark", // Values in JSON: false, true, "Advanced Reports" (string is truthy)
+        valueKeys: [
+          "realtimeAnalyticsFree",
+          "realtimeAnalyticsPro",
+          "realtimeAnalyticsBusiness",
+        ],
+      },
+      {
+        displayNameKey: "ssoSupportName",
+        tooltipKey: "ssoSupportTooltip",
+        type: "checkmark",
+        valueKeys: ["ssoSupportFree", "ssoSupportPro", "ssoSupportBusiness"],
+      },
+    ],
+  },
+  {
+    titleKey: "categoryDocumentManagementName",
+    features: [
+      {
+        displayNameKey: "trackedDocumentsName",
+        tooltipKey: "trackedDocumentsTooltip",
+        type: "text",
+        valueKeys: [
+          "trackedDocumentsFree",
+          "trackedDocumentsPro",
+          "trackedDocumentsBusiness",
+        ],
+      },
+      {
+        displayNameKey: "documentArchiveName",
+        tooltipKey: "documentArchiveTooltip",
+        type: "checkmark", // Values in JSON: false, true, "Unlimited Archive" (string is truthy)
+        valueKeys: [
+          "documentArchiveFree",
+          "documentArchivePro",
+          "documentArchiveBusiness",
+        ],
+      },
+      {
+        displayNameKey: "documentTemplatesName",
+        tooltipKey: "documentTemplatesTooltip",
+        type: "text",
+        valueKeys: [
+          "documentTemplatesFree",
+          "documentTemplatesPro",
+          "documentTemplatesBusiness",
+        ],
+      },
+      {
+        displayNameKey: "documentEditorName",
+        tooltipKey: "documentEditorTooltip",
+        type: "text",
+        valueKeys: [
+          "documentEditorFree",
+          "documentEditorPro",
+          "documentEditorBusiness",
+        ],
+      },
+      {
+        displayNameKey: "documentAssemblyName",
+        tooltipKey: "documentAssemblyTooltip",
+        type: "checkmark", // Values in JSON: false, true, "Advanced Workflows" (string is truthy)
+        valueKeys: [
+          "documentAssemblyFree",
+          "documentAssemblyPro",
+          "documentAssemblyBusiness",
+        ],
+      },
+    ],
+  },
+  {
+    titleKey: "categoryAiCapabilitiesName",
+    features: [
+      {
+        displayNameKey: "aiAnalysisName",
+        tooltipKey: "aiAnalysisTooltip",
+        type: "text", // Values in JSON: "Limited", "Standard", "Unlimited & Advanced"
+        valueKeys: ["aiAnalysisFree", "aiAnalysisPro", "aiAnalysisBusiness"],
+      },
+      {
+        displayNameKey: "aiSummaryName",
+        tooltipKey: "aiSummaryTooltip",
+        type: "checkmark", // Values in JSON: false, "Standard", "Unlimited" (strings are truthy)
+        valueKeys: ["aiSummaryFree", "aiSummaryPro", "aiSummaryBusiness"],
+      },
+      {
+        displayNameKey: "aiContractReviewName",
+        tooltipKey: "aiContractReviewTooltip",
+        type: "checkmark", // Values in JSON: false, "Basic", "Advanced + Custom Playbooks" (strings are truthy)
+        valueKeys: [
+          "aiContractReviewFree",
+          "aiContractReviewPro",
+          "aiContractReviewBusiness",
+        ],
+      },
+    ],
+  },
+  {
+    titleKey: "categoryCollaborationIntegrationsName",
+    features: [
+      {
+        displayNameKey: "teamWorkspacesName",
+        tooltipKey: "teamWorkspacesTooltip",
+        type: "checkmark", // Values in JSON: false, "Standard", "Unlimited & Granular Permissions" (strings are truthy)
+        valueKeys: [
+          "teamWorkspacesFree",
+          "teamWorkspacesPro",
+          "teamWorkspacesBusiness",
+        ],
+      },
+      {
+        displayNameKey: "crmZapierIntegrationsName",
+        tooltipKey: "crmZapierIntegrationsTooltip",
+        type: "checkmark", // Values in JSON: false, "Zapier", "Direct CRM & Zapier" (strings are truthy)
+        valueKeys: [
+          "crmZapierIntegrationsFree",
+          "crmZapierIntegrationsPro",
+          "crmZapierIntegrationsBusiness",
+        ],
+      },
+    ],
+  },
+  {
+    titleKey: "categorySupportName",
+    features: [
+      {
+        displayNameKey: "supportLevelName",
+        tooltipKey: "supportLevelTooltip",
+        type: "text",
+        valueKeys: [
+          "supportLevelFree",
+          "supportLevelPro",
+          "supportLevelBusiness",
+        ],
+      },
+    ],
+  },
+];
+---
+
+<div id="pricing_compare" class="pricing-compare section panel">
+  <div class="section-outer panel pb-4 md:pb-6 xl:pb-10">
+    <div class="container">
+      <div
+        class="section-inner panel vstack gap-4 lg:gap-6 xl:gap-8"
+        data-anime="onview: -200; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 200});"
+      >
+        <div
+          class="heading vstack gap-2 items-center panel text-center max-w-600px mx-auto"
+        >
+          <h2 class="title h3 m-0" set:html={translation.comparePlansTitle} />
+        </div>
+        <div
+          class="panel p-2 border rounded-1-5 lg:rounded-2 dark:border-gray-600 dark:bg-black"
+        >
+          <table class="uc-table uc-table-divider">
+            <thead
+              class="table-head sticky-top z-1 bg-white text-dark dark:bg-gray-900 dark:text-white"
+            >
+              <tr class="table-row border-white dark:border-gray-900">
+                <th class="table-header-cell" scope="row">
+                  <div class="text-transparent">
+                    <span set:html={translation.columnHeaderFeatureName} />
+                  </div>
+                </th>
+                {
+                  ["freePlan", "proPlan", "businessPlan"].map(
+                    (planKey, index) => (
+                      <th
+                        class="table-header-cell w-1/5"
+                        scope="col"
+                        id={`plan-${index + 1}`}
+                      >
+                        <div
+                          class="title"
+                          style={
+                            Astro.currentLocale === "ar" // Kept for potential future re-addition of AR
+                              ? "text-align: right;"
+                              : ""
+                          }
+                        >
+                          <div class="h6 lg:h5 mt-4 mb-2">
+                            <span
+                              set:html={translation[planDisplayKeys[planKey]]}
+                            />
+                          </div>
+                        </div>
+                      </th>
+                    )
+                  )
+                }
+              </tr>
+            </thead>
+            {
+              sections.map((section) => (
+                <tbody class="table-body">
+                  <tr class="table-row table-heading bg-primary-25 dark:bg-gray-700 border-white dark:border-gray-900">
+                    <th colspan="4" scope="colgroup">
+                      <div
+                        class="h6 m-0 text-dark dark:text-white"
+                        style={
+                          Astro.currentLocale === "ar" // Kept for potential future re-addition of AR
+                            ? "text-align: right;"
+                            : ""
+                        }
+                      >
+                        <span set:html={translation[section.titleKey]} />
+                      </div>
+                    </th>
+                  </tr>
+                  {section.features.map((feature) => (
+                    <tr class="table-row border-white dark:border-gray-900">
+                      <th scope="row">
+                        <div class="hstack gap-1 justify-start">
+                          <span
+                            class="fs-5 fw-bold text-dark dark:text-white"
+                            set:html={translation[feature.displayNameKey]}
+                          />
+                          <div
+                            data-uc-tooltip={translation[feature.tooltipKey]}
+                            tabindex="0"
+                            aria-expanded="false"
+                            role="tooltip"
+                          >
+                            <i class="icon icon-narrow unicon-information-filled mt-px" />
+                          </div>
+                        </div>
+                      </th>
+                      {feature.valueKeys.map((valueKey) => {
+                        const planValue = translation[valueKey];
+                        return (
+                          <td>
+                            <div>
+                              {feature.type === "checkmark" ? (
+                                <span
+                                  class={`cstack w-24px h-24px rounded-circle ${
+                                    planValue // This will be true for booleans or truthy strings
+                                      ? "bg-primary text-white dark:bg-tertiary dark:text-dark"
+                                      : "bg-dark dark:bg-white bg-opacity-10"
+                                  }`}
+                                >
+                                  <i class="icon-narrow unicon-checkmark fw-bold" />
+                                </span>
+                              ) : (
+                                <span set:html={planValue} /> // Display the direct translated value for text types
+                              )}
+                            </div>
+                          </td>
+                        );
+                      })}
+                    </tr>
+                  ))}
+                </tbody>
+              ))
+            }
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

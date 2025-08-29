@@ -1,0 +1,52 @@
+[
+  {
+    "en": {
+      "title": "Ensuring timely delivery and maximum efficiency",
+      "description": "We offers advanced project management features such as Gantt charts, task dependencies, and resource allocation",
+      "linkText": "Let's find out",
+      "imageAlt": "Ensuring timely delivery and maximum efficiency",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/template/home-four-feature-01.png",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "ar": {
+      "title": "ضمان التسليم في الوقت المحدد والكفاءة القصوى",
+      "description": "نحن نقدم ميزات إدارة المشاريع المتقدمة مثل مخططات جانت وتبعيات المهام وتخصيص الموارد",
+      "linkText": "دعنا نكتشف",
+      "imageAlt": "ضمان التسليم في الوقت المحدد والكفاءة القصوى",
+      "link": "https://app.legalweave.com/ar/signup"
+    },
+    "zh": {
+      "title": "确保及时交付和最高效率",
+      "description": "我们提供先进的项目管理功能，如甘特图、任务依赖关系和资源分配",
+      "linkText": "让我们了解一下",
+      "imageAlt": "确保及时交付和最高效率",
+      "link": "https://app.legalweave.com/zh/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "No more digging endless reports and spreadsheets",
+      "description": "An all-in-one customer service platform that helps you balance everything your customers need to be happy.",
+      "linkText": "See all spreadsheets",
+      "imageAlt": "No more digging endless reports and spreadsheets",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/template/home-four-feature-02.png",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "ar": {
+      "title": "لا مزيد من البحث في التقارير وجداول البيانات اللا نهائية",
+      "description": "منصة خدمة العملاء الشاملة التي تساعدك على توازن كل ما يحتاجه عملاؤك ليكونوا سعداء.",
+      "linkText": "عرض جميع جداول البيانات",
+      "imageAlt": "لا مزيد من البحث في التقارير وجداول البيانات اللا نهائية",
+      "link": "https://app.legalweave.com/ar/signup"
+    },
+    "zh": {
+      "title": "不再挖掘无穷无尽的报告和电子表格",
+      "description": "一个全能的客户服务平台，帮助您平衡客户快乐所需的一切。",
+      "linkText": "查看所有电子表格",
+      "imageAlt": "不再挖掘无穷无尽的报告和电子表格",
+      "link": "https://app.legalweave.com/zh/signup"
+    }
+  }
+]

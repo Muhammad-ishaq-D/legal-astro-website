@@ -1,0 +1,59 @@
+[
+  {
+    "en": {
+      "title": "How can marketing help your business?",
+      "date": "Apr 12, 2024",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/blog/img-07.jpg",
+      "imageAlt": "How can marketing help your business?",
+      "link": "blog-details.html"
+    },
+    "ar": {
+      "title": "كيف يمكن أن تساعدك التسويق في عملك؟",
+      "date": "12 أبريل 2024",
+      "imageAlt": "كيف يمكن أن تساعدك التسويق في عملك؟"
+    },
+    "zh": {
+      "title": "营销如何帮助您的业务？",
+      "date": "2024年4月12日",
+      "imageAlt": "营销如何帮助您的业务？"
+    }
+  },
+  {
+    "en": {
+      "title": "The ultimate guide to marketing success",
+      "date": "Apr 10, 2024",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/blog/img-08.jpg",
+      "imageAlt": "The ultimate guide to marketing success",
+      "link": "blog-details.html"
+    },
+    "ar": {
+      "title": "الدليل النهائي لنجاح التسويق",
+      "date": "10 أبريل 2024",
+      "imageAlt": "الدليل النهائي لنجاح التسويق"
+    },
+    "zh": {
+      "title": "营销成功的终极指南",
+      "date": "2024年4月10日",
+      "imageAlt": "营销成功的终极指南"
+    }
+  },
+  {
+    "en": {
+      "title": "A comprehensive guide to marketing",
+      "date": "Apr 8, 2024",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/blog/img-09.jpg",
+      "imageAlt": "A comprehensive guide to marketing",
+      "link": "blog-details.html"
+    },
+    "ar": {
+      "title": "دليل شامل للتسويق",
+      "date": "8 أبريل 2024",
+      "imageAlt": "دليل شامل للتسويق"
+    },
+    "zh": {
+      "title": "全面的营销指南",
+      "date": "2024年4月8日",
+      "imageAlt": "全面的营销指南"
+    }
+  }
+]

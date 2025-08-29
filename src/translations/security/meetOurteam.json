@@ -1,0 +1,32 @@
+{
+  "en": {
+    "label": "Security & Trust",
+    "title": "Security Isn't a Feature. It's Our Foundation.",
+    "description": "LegalWeave was built from the ground up with enterprise-grade security and privacy principles. We provide you with the full power of AI, while ensuring your confidential data remains just that: confidential."
+  },
+  "uk": {
+    "label": "Безпека та Довіра",
+    "title": "Безпека — не функція. Це наш фундамент.",
+    "description": "LegalWeave створено з нуля на принципах безпеки та конфіденційності корпоративного рівня. Ми надаємо вам всю потужність ШІ, гарантуючи, що ваші конфіденційні дані залишаються саме такими: конфіденційними."
+  },
+  "de": {
+    "label": "Sicherheit & Vertrauen",
+    "title": "Sicherheit ist kein Feature. Es ist unsere Grundlage.",
+    "description": "LegalWeave wurde von Grund auf mit Sicherheits- und Datenschutzprinzipien auf Unternehmensebene entwickelt. Wir bieten Ihnen die volle Leistung der KI und stellen sicher, dass Ihre vertraulichen Daten vertraulich bleiben."
+  },
+  "fr": {
+    "label": "Sécurité et Confiance",
+    "title": "La sécurité n'est pas une fonctionnalité. C'est notre fondation.",
+    "description": "LegalWeave a été conçu dès le départ avec des principes de sécurité et de confidentialité de niveau entreprise. Nous vous offrons toute la puissance de l'IA, tout en garantissant que vos données confidentielles restent confidentielles."
+  },
+  "it": {
+    "label": "Sicurezza e Fiducia",
+    "title": "La sicurezza non è una funzionalità. È il nostro fondamento.",
+    "description": "LegalWeave è stato costruito da zero con principi di sicurezza e privacy di livello aziendale. Ti forniamo tutta la potenza dell'AI, garantendo che i tuoi dati confidenziali rimangano tali: confidenziali."
+  },
+  "pt": {
+    "label": "Segurança e Confiança",
+    "title": "A segurança não é uma funcionalidade. É a nossa base.",
+    "description": "O LegalWeave foi construído de raiz com princípios de segurança e privacidade de nível empresarial. Fornecemos-lhe todo o poder da IA, garantindo que os seus dados confidenciais permanecem apenas isso: confidenciais."
+  }
+}

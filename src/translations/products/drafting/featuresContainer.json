@@ -1,0 +1,32 @@
+{
+  "en": {
+    "sectionLabel": "AI-Powered Drafting",
+    "title": "From First Draft to Final Version, Faster.",
+    "description": "Our drafting engine combines powerful AI tools with real-time collaboration in a single editor. This streamlines the entire process, from initial generation to final team-approved polish."
+  },
+  "uk": {
+    "sectionLabel": "Створення документів зі ШІ",
+    "title": "Від першої версії до фінальної — швидше.",
+    "description": "Наш механізм для створення документів поєднує потужні інструменти ШІ та спільну роботу в реальному часі в єдиному редакторі. Це оптимізує весь процес, від початкової генерації до фінального узгодження командою."
+  },
+  "de": {
+    "sectionLabel": "KI-gestütztes Entwerfen",
+    "title": "Vom ersten Entwurf zur Endversion, schneller.",
+    "description": "Unsere Entwurfs-Engine kombiniert leistungsstarke KI-Tools mit Echtzeit-Kollaboration in einem einzigen Editor. Dies optimiert den gesamten Prozess, von der ersten Erstellung bis zur endgültigen, vom Team genehmigten Fassung."
+  },
+  "fr": {
+    "sectionLabel": "Rédaction assistée par IA",
+    "title": "Du premier jet à la version finale, plus rapidement.",
+    "description": "Notre moteur de rédaction combine de puissants outils d'IA avec la collaboration en temps réel dans un seul éditeur. Cela rationalise l'ensemble du processus, de la génération initiale à la finition approuvée par l'équipe."
+  },
+  "it": {
+    "sectionLabel": "Redazione potenziata dall'AI",
+    "title": "Dalla prima bozza alla versione finale, più velocemente.",
+    "description": "Il nostro motore di redazione combina potenti strumenti di AI con la collaborazione in tempo reale in un unico editor. Ciò ottimizza l'intero processo, dalla generazione iniziale alla revisione finale approvata dal team."
+  },
+  "pt": {
+    "sectionLabel": "Redação com tecnologia de IA",
+    "title": "Do primeiro rascunho à versão final, mais rápido.",
+    "description": "O nosso motor de redação combina poderosas ferramentas de IA com colaboração em tempo real num único editor. Isto otimiza todo o processo, desde a geração inicial até ao polimento final aprovado pela equipa."
+  }
+}

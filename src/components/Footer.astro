@@ -1,0 +1,308 @@
+---
+import { getAbsoluteLocaleUrl } from "astro:i18n";
+import LocalesList from "@components/LocalesList.astro";
+import getTranslation from "@utils/getTranslation";
+import localizeLinks from "@utils/localizeLinks";
+
+import companyTranslations from "@translations/footer/company.json";
+import productsTranslations from "@translations/footer/products.json";
+import resourcesTranslations from "@translations/footer/resources.json";
+import securityLegalTranslations from "@translations/footer/security-and-legal.json";
+import pricingSupportTranslations from "@translations/footer/pricing-and-support.json";
+import generalTranslations from "@translations/footer/general.json";
+
+// Get translations for each section
+const [
+  companyTranslation,
+  productsTranslation,
+  resourcesTranslation,
+  securityLegalTranslation,
+  pricingSupportTranslation,
+  generalTranslation,
+] = [
+  companyTranslations,
+  productsTranslations,
+  resourcesTranslations,
+  securityLegalTranslations,
+  pricingSupportTranslations,
+  generalTranslations,
+].map((translations) =>
+  getTranslation(translations, Astro.currentLocale, Astro.locals.defaultLocale)
+);
+
+// This is our new, clean, and correct links object.
+const links = {
+  // Column 1: PRODUCT
+  product: {
+    documentReview: "/products/review",
+    aiDrafting: "/products/drafting",
+    documentVault: "/products/vault",
+    legalAssistant: "/products/assistant",
+  },
+
+  // Column 2: RESOURCES
+  resources: {
+    blog: "/blog",
+    aiForDueDiligence: "/blog/the-ai-playbook-for-faster-due-diligence",
+    aiSecurityGuide: "/blog/is-ai-safe-for-client-data",
+    fiveAiUseCases: "/blog/5-ai-use-cases-to-boost-productivity",
+  },
+
+  // Column 3: COMPANY
+  company: {
+    customers: "/customers",
+    security: "/security",
+    contactUs: "mailto:contact@legalweave.com", // Or your actual contact email
+  },
+
+  // Column 4: PRICING & LEGAL
+  legal: {
+    pricing: "/pricing",
+    startFreeTrial: `https://app.legalweave.com/${Astro.currentLocale || "en"}/signup`,
+    privacyPolicy: "/privacy",
+    termsOfService: "/terms",
+  },
+};
+
+// Localize Links (Note: this variable is not used in the template below, following the original file's pattern)
+const localizedLinks = localizeLinks(
+  links,
+  Astro.currentLocale,
+  getAbsoluteLocaleUrl
+);
+
+const currentLocaleData = Astro.locals.locales.find(
+  (locale) => locale.code === Astro.currentLocale
+);
+---
+
+<!-- Footer -->
+<footer
+  id="uc-footer"
+  class="uc-footer panel py-4 lg:py-6 xl:py-9 overflow-hidden"
+>
+  <div class="container max-w-xl">
+    <div
+      class="footer-inner vstack gap-4 lg:gap-6 xl:gap-8"
+      data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 200});"
+    >
+      <div class="uc-footer-nav panel">
+        <!-- CORRECTED GRID CONTAINER -->
+        <!-- <div class="row child-cols-2 sm:child-cols-4 col-match g-4"> -->
+        <div class="footer-grid">
+          <!-- Column 1: PRODUCT -->
+          <div>
+            <ul class="nav-y gap-1 fw-medium">
+              <li class="uc-nav-header opacity-60 lg:mb-2">
+                {productsTranslation.title}
+              </li>
+              <li>
+                <a href={links.product.documentReview}
+                  >{productsTranslation.documentReview}</a
+                >
+              </li>
+              <li>
+                <a href={links.product.aiDrafting}
+                  >{productsTranslation.aiDrafting}</a
+                >
+              </li>
+              <li>
+                <a href={links.product.documentVault}
+                  >{productsTranslation.documentVault}</a
+                >
+              </li>
+              <li>
+                <a href={links.product.legalAssistant}
+                  >{productsTranslation.legalAssistant}</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2: RESOURCES -->
+          <div>
+            <ul class="nav-y gap-1 fw-medium">
+              <li class="uc-nav-header opacity-60 lg:mb-2">
+                {resourcesTranslation.title}
+              </li>
+              <li>
+                <a href={links.resources.blog}>{resourcesTranslation.blog}</a>
+              </li>
+              <li>
+                <a href={links.resources.aiForDueDiligence}
+                  >{resourcesTranslation.aiForDueDiligence}</a
+                >
+              </li>
+              <li>
+                <a href={links.resources.aiSecurityGuide}
+                  >{resourcesTranslation.aiSecurityGuide}</a
+                >
+              </li>
+              <li>
+                <a href={links.resources.fiveAiUseCases}
+                  >{resourcesTranslation.fiveAiUseCases}</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3: COMPANY -->
+          <div>
+            <ul class="nav-y gap-1 fw-medium">
+              <li class="uc-nav-header opacity-60 lg:mb-2">
+                {companyTranslation.title}
+              </li>
+              <li>
+                <a href={links.company.customers}
+                  >{companyTranslation.customers}</a
+                >
+              </li>
+              <li>
+                <a href={links.company.security}
+                  >{securityLegalTranslation.securityOverview}</a
+                >
+              </li>
+              <li>
+                <a href={links.company.contactUs}
+                  >{pricingSupportTranslation.contactSales}</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 4: PRICING & LEGAL -->
+          <div>
+            <ul class="nav-y gap-1 fw-medium">
+              <li class="uc-nav-header opacity-60 lg:mb-2">
+                {pricingSupportTranslation.title}
+              </li>
+              <li>
+                <a href={links.legal.pricing}
+                  >{pricingSupportTranslation.pricingPlans}</a
+                >
+              </li>
+              <li>
+                <a href={links.legal.startFreeTrial}
+                  >{pricingSupportTranslation.startFreeTrial}</a
+                >
+              </li>
+              <li>
+                <a href={links.legal.privacyPolicy}
+                  >{securityLegalTranslation.privacyPolicy}</a
+                >
+              </li>
+              <li>
+                <a href={links.legal.termsOfService}
+                  >{securityLegalTranslation.termsOfService}</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div
+        class="uc-footer-bottom panel vstack gap-4 pt-4 lg:pt-6 border-top dark:text-white"
+      >
+        <div
+          class="vstack sm:hstack justify-center items-center gap-1 lg:gap-2"
+        >
+          <p class="opacity-60">{generalTranslation.copyright}</p>
+        </div>
+        <!-- <div class="hstack justify-center gap-2 lg:gap-3">
+          <ul class="nav-x gap-2">
+            <li>
+              <a href="#"><i class="icon icon-2 unicon-logo-linkedin"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="icon icon-2 unicon-logo-facebook"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="icon icon-2 unicon-logo-x-filled"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="icon icon-2 unicon-logo-instagram"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="icon icon-2 unicon-logo-youtube"></i></a>
+            </li>
+          </ul>
+        </div> -->
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+@charset "UTF-8";
+.uc-footer-nav .footer-grid {
+  display: grid;
+  width: 100%;
+  gap: 1.5rem; /* Расстояние между колонками, можете поменять на g-4, если это переменная */
+  grid-template-columns: repeat(2, 1fr); 
+}
+@media (min-width: 768px) {
+  .uc-footer-nav .footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+:root,
+[data-bs-theme=light] {
+  --bs-border-width: 1px;
+  --bs-border-style: solid;
+  --bs-border-color: rgba(131, 131, 131, 0.25);
+}
+.py-4 {
+  padding-top: 2rem !important;
+  padding-bottom: 2rem !important;
+}
+.pt-4 {
+  padding-top: 2rem !important;
+}
+.gap-4 {
+  gap: 2rem !important;
+}
+.fw-medium {
+  font-weight: 500 !important;
+}
+.opacity-60, .opacity-60-hover:hover, .hover\:opacity-60:hover {
+  opacity: 0.6 !important;
+}
+.nav-y a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 200ms ease;
+}
+.nav-y {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 992px) {
+  .lg\:mb-2 {
+    margin-bottom: 1rem !important;
+  }
+  .lg\:py-6 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+  .lg\:pt-6 {
+    padding-top: 3rem !important;
+  }
+  .lg\:gap-6 {
+    gap: 3rem !important;
+  }
+}
+@media (min-width: 1200px) {
+  .xl\:py-9 {
+    padding-top: 6rem !important;
+    padding-bottom: 6rem !important;
+  }
+  .xl\:gap-8 {
+    gap: 4rem !important;
+  }
+}
+</style>

@@ -1,0 +1,128 @@
+---
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/homepage-2/brands.json";
+import type { BrandsTranslation } from "../../types/translations";
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+) as BrandsTranslation;
+---
+
+<div id="trusted_brands" class="trusted-brands section panel">
+  <div class="section-outer panel pb-4 lg:pb-6">
+    <div class="container max-w-xl">
+      <div class="section-inner panel">
+        <div
+          class="review-brands panel vstack justify-center gap-2 px-3 py-4 sm:px-4 sm:py-6 lg:p-6 text-center rounded-3 bg-secondary dark:bg-gray-800 overflow-hidden"
+          data-anime="onview: -100; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: 250;"
+        >
+          <div
+            class="vstack sm:hstack justify-center gap-1 fs-6 text-gray-900 dark:text-white"
+          >
+            <span class="desc rtl:order-first">{translation.subtitle}</span>
+          </div>
+          <div class="panel mt-3 sm:mt-4">
+            <div
+              class="brands hstack gap-4 justify-between max-w-1000px mx-auto overflow-hidden"
+            >
+              {
+                translation.logos.map((logo) => (
+                  <img
+                    src={logo.src}
+                    loading="lazy"
+                    alt={logo.alt}
+                    style={`min-height: ${["de", "uk", "fr", "it", "pt"].includes(Astro.currentLocale) ? "30px" : "60px"};`}
+                  />
+                ))
+              }
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+
+@charset "UTF-8";
+
+
+/* Root CSS variables */
+:root {
+  /* Font families */
+  --font-family-primary: "Manrope", sans-serif;
+
+  /* Colors */
+  --color-secondary: #f5eee9;
+  --color-gray-800: #1c1c1e;
+  --color-gray-900: #45454c;
+  --color-white: #ffffff;
+
+  /* Breakpoints */
+  --breakpoints-sm: 576px;
+  --breakpoints-lg: 992px;
+  --breakpoints-xl: 1200px;
+
+  /* Sizes */
+  --sizes-text-sm-size: 1.125rem;
+}
+
+/* Utility classes */
+.panel { display: block; }
+.vstack { display: flex; flex-direction: column; }
+.hstack { display: flex; flex-direction: row; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.text-center { text-align: center; }
+.overflow-hidden { overflow: hidden; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+
+/* Spacing classes */
+.gap-1 { gap: 0.25rem; }
+.gap-2 { gap: 0.5rem; }
+.gap-4 { gap: 1rem; }
+.px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+.py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+.pb-4 { padding-bottom: 1rem; }
+.mt-3 { margin-top: 0.75rem; }
+.lg:p-6 { padding: 1.5rem; }
+.lg:pb-6 { padding-bottom: 1.5rem; }
+.sm:mt-4 { margin-top: 1rem; }
+.sm:px-4 { padding-left: 1rem; padding-right: 1rem; }
+.sm:py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+
+/* Width classes */
+.max-w-xl { max-width: 36rem; }
+.max-w-1000px { max-width: 62.5rem; }
+
+/* Font size */
+.fs-6 { font-size: var(--sizes-text-sm-size); }
+
+/* Colors */
+.bg-secondary { background-color: var(--color-secondary); }
+.text-gray-900 { color: var(--color-gray-900); }
+.text-white { color: var(--color-white); }
+
+/* Border radius */
+.rounded-3 { border-radius: 0.75rem; }
+
+/* Dark mode */
+.dark:bg-gray-800 { background-color: var(--color-gray-800); }
+.dark:text-white { color: var(--color-white); }
+
+/* RTL support */
+.rtl:order-first { order: 1; }
+
+/* Responsive classes */
+@media (min-width: var(--breakpoints-sm)) {
+  .sm:hstack { flex-direction: row; }
+}
+
+@media (min-width: var(--breakpoints-lg)) {
+  .lg:p-6 { padding: 1.5rem; }
+  .lg:pb-6 { padding-bottom: 1.5rem; }
+}
+</style>

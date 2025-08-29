@@ -1,0 +1,26 @@
+{
+  "en": {
+    "title": "Frequently asked questions",
+    "linkText": "Still have a question?"
+  },
+  "uk": {
+    "title": "Часті запитання",
+    "linkText": "Залишилися питання?"
+  },
+  "fr": {
+    "title": "Questions fréquemment posées",
+    "linkText": "Vous avez encore une question ?"
+  },
+  "it": {
+    "title": "Domande frequenti",
+    "linkText": "Hai ancora una domanda?"
+  },
+  "de": {
+    "title": "Häufig gestellte Fragen",
+    "linkText": "Haben Sie noch eine Frage?"
+  },
+  "pt": {
+    "title": "Perguntas frequentes",
+    "linkText": "Ainda tem uma pergunta?"
+  }
+}

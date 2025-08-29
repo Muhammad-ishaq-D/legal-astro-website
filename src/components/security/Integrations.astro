@@ -1,0 +1,48 @@
+---
+import getTranslation from "@utils/getTranslation";
+import integrationsTranslations from "@translations/security/integrations.json";
+
+const { textExploreButton } = Astro.props;
+---
+
+{
+  integrationsTranslations.map((translations) => {
+    const integration = getTranslation(
+      translations,
+      Astro.currentLocale,
+      Astro.locals.defaultLocale
+    );
+
+    return (
+      <div>
+        <div class="panel vstack justify-between gap-4 p-3 rounded lg:rounded-2 border">
+          <div class="vstack gap-3">
+            <div class="hstack justify-between items-center">
+              <div class="vstack">
+                <h5 class="h5 m-0">{integration.name}</h5>
+                {/* <span class="fs-7 opacity-70 dark:opacity-80">
+                  {integration.category}
+                </span> */}
+              </div>
+              <img
+                class="w-32px lg:w-40px"
+                src={integration.icon}
+                alt={integration.name}
+              />
+            </div>
+            <p class="fs-6 opacity-70 dark:opacity-80">
+              {integration.description}
+            </p>
+          </div>
+          <a
+            href="page-integrations.html"
+            class="uc-link fw-bold fs-7 d-inline-flex items-center gap-narrow"
+          >
+            <span>{textExploreButton}</span>
+            <i class="icon icon-narrow unicon-arrow-right rtl:rotate-180" />
+          </a>
+        </div>
+      </div>
+    );
+  })
+}

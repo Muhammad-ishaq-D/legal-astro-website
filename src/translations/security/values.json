@@ -1,0 +1,154 @@
+[
+  {
+    "en": {
+      "title": "We Don't Train on Your Data",
+      "description": "Your data is never used to train our AI models. We operate on a strict Zero Data Retention (ZDR) policy for all inputs and outputs. Your intellectual property and client data remain exclusively yours, always.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond-dark.svg"
+    },
+    "uk": {
+      "title": "Ми не навчаємось на ваших даних",
+      "description": "Ваші дані ніколи не використовуються для навчання наших моделей ШІ. Ми працюємо за суворою політикою нульового зберігання даних (ZDR). Ваша інтелектуальна власність та дані клієнтів завжди залишаються виключно вашими.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond-dark.svg"
+    },
+    "de": {
+      "title": "Wir trainieren nicht mit Ihren Daten",
+      "description": "Ihre Daten werden niemals zum Trainieren unserer KI-Modelle verwendet. Wir arbeiten nach einer strengen Zero-Data-Retention-Richtlinie (ZDR). Ihr geistiges Eigentum und Ihre Mandantendaten bleiben immer ausschließlich Ihnen.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond-dark.svg"
+    },
+    "fr": {
+      "title": "Nous n'utilisons pas vos données pour l'entraînement",
+      "description": "Vos données ne sont jamais utilisées pour entraîner nos modèles d'IA. Nous appliquons une politique stricte de conservation nulle des données (ZDR). Votre propriété intellectuelle et les données de vos clients restent exclusivement les vôtres, toujours.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond-dark.svg"
+    },
+    "it": {
+      "title": "Non usiamo i tuoi dati per l'addestramento",
+      "description": "I tuoi dati non vengono mai utilizzati per addestrare i nostri modelli di AI. Operiamo secondo una rigorosa politica di Zero Data Retention (ZDR). La tua proprietà intellettuale e i dati dei clienti rimangono sempre esclusivamente tuoi.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond-dark.svg"
+    },
+    "pt": {
+      "title": "Não treinamos com os seus dados",
+      "description": "Os seus dados nunca são usados para treinar os nossos modelos de IA. Operamos com uma política rigorosa de Retenção Zero de Dados (ZDR). A sua propriedade intelectual e os dados dos seus clientes permanecem exclusivamente seus, sempre.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-diamond-dark.svg"
+    }
+  },
+  {
+    "en": {
+      "title": "Complete User Control",
+      "description": "You are in full control of your information. Manage and organize your documents within your secure Vault, and permanently delete any file or project at any time. Your data, your rules.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy-dark.svg"
+    },
+    "uk": {
+      "title": "Повний контроль користувача",
+      "description": "Ви повністю контролюєте свою інформацію. Керуйте та впорядковуйте документи у вашому безпечному Сховищі та видаляйте будь-який файл чи проект у будь-який час. Ваші дані, ваші правила.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy-dark.svg"
+    },
+    "de": {
+      "title": "Vollständige Benutzerkontrolle",
+      "description": "Sie haben die volle Kontrolle über Ihre Informationen. Verwalten Sie Ihre Dokumente in Ihrem sicheren Vault und löschen Sie jederzeit endgültig Dateien oder Projekte. Ihre Daten, Ihre Regeln.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy-dark.svg"
+    },
+    "fr": {
+      "title": "Contrôle utilisateur complet",
+      "description": "Vous avez le contrôle total de vos informations. Gérez et organisez vos documents dans votre coffre-fort sécurisé et supprimez définitivement n'importe quel fichier ou projet à tout moment. Vos données, vos règles.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy-dark.svg"
+    },
+    "it": {
+      "title": "Controllo utente completo",
+      "description": "Hai il pieno controllo delle tue informazioni. Gestisci e organizza i tuoi documenti nel tuo Vault sicuro ed elimina permanentemente qualsiasi file o progetto in qualsiasi momento. I tuoi dati, le tue regole.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy-dark.svg"
+    },
+    "pt": {
+      "title": "Controlo total do utilizador",
+      "description": "Você tem controlo total sobre as suas informações. Gira e organize os seus documentos no seu Cofre seguro e elimine permanentemente qualquer ficheiro ou projeto a qualquer momento. Os seus dados, as suas regras.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-trophy-dark.svg"
+    }
+  },
+  {
+    "en": {
+      "title": "Enterprise-Grade Engineering",
+      "description": "Our platform is built on industry-leading infrastructure. All data is protected with end-to-end encryption (AES-256), both in transit and at rest. We also offer data residency options to meet your jurisdictional requirements.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-globe.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-globe-dark.svg"
+    },
+    "uk": {
+      "title": "Технології корпоративного рівня",
+      "description": "Наша платформа побудована на провідній інфраструктурі. Всі дані захищені наскрізним шифруванням (AES-256) як при передачі, так і в стані спокою. Ми також пропонуємо опції розміщення даних для відповідності вашим юрисдикційним вимогам.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-globe.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-globe-dark.svg"
+    },
+    "de": {
+      "title": "Enterprise-Grade Engineering",
+      "description": "Unsere Plattform basiert auf branchenführender Infrastruktur. Alle Daten sind mit Ende-zu-Ende-Verschlüsselung (AES-256) geschützt. Wir bieten auch Datenresidenzoptionen an, um Ihre jurisdictionalen Anforderungen zu erfüllen.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-globe.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-globe-dark.svg"
+    },
+    "fr": {
+      "title": "Ingénierie de niveau entreprise",
+      "description": "Notre plateforme est construite sur une infrastructure de pointe. Toutes les données sont protégées par un cryptage de bout en bout (AES-256). Nous proposons également des options de résidence des données pour répondre à vos exigences juridictionnelles.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-globe.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-globe-dark.svg"
+    },
+    "it": {
+      "title": "Ingegneria di livello enterprise",
+      "description": "La nostra piattaforma è costruita su un'infrastruttura leader del settore. Tutti i dati sono protetti con crittografia end-to-end (AES-256). Offriamo anche opzioni di residenza dei dati per soddisfare i tuoi requisiti giurisdizionali.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-globe.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-globe-dark.svg"
+    },
+    "pt": {
+      "title": "Engenharia de nível empresarial",
+      "description": "A nossa plataforma é construída sobre uma infraestrutura líder na indústria. Todos os dados são protegidos com encriptação de ponta a ponta (AES-256). Também oferecemos opções de residência de dados para cumprir os seus requisitos jurisdicionais.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-globe.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-globe-dark.svg"
+    }
+  },
+  {
+    "en": {
+      "title": "Radical Transparency",
+      "description": "We believe security requires absolute clarity. Our privacy policies and data handling practices are written in plain English, not complex legal jargon. We are committed to being upfront about how we protect your information.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-crown.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-crown-dark.svg"
+    },
+    "uk": {
+      "title": "Радикальна прозорість",
+      "description": "Ми вважаємо, що безпека вимагає абсолютної ясності. Наші політики конфіденційності та правила обробки даних написані простою мовою, а не складним юридичним жаргоном. Ми прагнемо бути відвертими щодо того, як ми захищаємо вашу інформацію.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-crown.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-crown-dark.svg"
+    },
+    "de": {
+      "title": "Radikale Transparenz",
+      "description": "Wir glauben, dass Sicherheit absolute Klarheit erfordert. Unsere Datenschutzrichtlinien und Datenverarbeitungspraktiken sind in einfachem Englisch verfasst, nicht in komplexem Juristendeutsch. Wir verpflichten uns, offen darüber zu informieren, wie wir Ihre Informationen schützen.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-crown.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-crown-dark.svg"
+    },
+    "fr": {
+      "title": "Transparence radicale",
+      "description": "Nous pensons que la sécurité exige une clarté absolue. Nos politiques de confidentialité sont rédigées en anglais simple, et non en jargon juridique complexe. Nous nous engageons à être transparents sur la manière dont nous protégeons vos informations.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-crown.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-crown-dark.svg"
+    },
+    "it": {
+      "title": "Trasparenza radicale",
+      "description": "Crediamo che la sicurezza richieda chiarezza assoluta. Le nostre politiche sulla privacy e le pratiche di gestione dei dati sono scritte in un linguaggio semplice, non in un complesso gergo legale. Ci impegniamo a essere trasparenti su come proteggiamo le tue informazioni.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-crown.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-crown-dark.svg"
+    },
+    "pt": {
+      "title": "Transparência radical",
+      "description": "Acreditamos que a segurança requer clareza absoluta. As nossas políticas de privacidade e práticas de tratamento de dados são escritas em linguagem simples, não em jargão jurídico complexo. Estamos empenhados em ser transparentes sobre como protegemos as suas informações.",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/icon-crown.svg",
+      "iconDark": "https://siteimages.b-cdn.net/ai/images/template/icon-crown-dark.svg"
+    }
+  }
+]

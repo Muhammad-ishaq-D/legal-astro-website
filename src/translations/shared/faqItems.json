@@ -1,0 +1,158 @@
+[
+  {
+    "en": {
+      "question": "How is my confidential data handled, and is it used for training?",
+      "answer": "Security is our top priority. All data is encrypted, and we operate on a Zero Data Retention policy. To be unequivocally clear: <b>Your data is never, under any circumstances, used to train our or any third-party AI models.</b> Your work remains exclusively yours."
+    },
+    "uk": {
+      "question": "Як обробляються мої конфіденційні дані та чи використовуються вони для навчання?",
+      "answer": "Безпека — наш головний пріоритет. Усі дані шифруються, і ми працюємо за політикою нульового зберігання даних. Щоб було абсолютно ясно: <b>ваші дані ніколи і за жодних обставин не використовуються для навчання наших або сторонніх моделей ШІ.</b> Ваша робота залишається виключно вашою."
+    },
+    "de": {
+      "question": "Wie werden meine vertraulichen Daten behandelt und für das Training verwendet?",
+      "answer": "Sicherheit hat für uns oberste Priorität. Alle Daten werden verschlüsselt, und wir arbeiten nach einer Zero-Data-Retention-Richtlinie. Um es unmissverständlich klarzustellen: <b>Ihre Daten werden niemals unter irgendwelchen Umständen zum Training unserer oder fremder KI-Modelle verwendet.</b> Ihre Arbeit bleibt ausschließlich Ihre."
+    },
+    "fr": {
+      "question": "Comment mes données confidentielles sont-elles traitées et sont-elles utilisées pour l'entraînement ?",
+      "answer": "La sécurité est notre priorité absolue. Toutes les données sont cryptées et nous appliquons une politique de conservation nulle des données. Pour être absolument clair : <b>vos données ne sont jamais, en aucune circonstance, utilisées pour entraîner nos modèles d'IA ou ceux de tiers.</b> Votre travail reste exclusivement le vôtre."
+    },
+    "it": {
+      "question": "Come vengono gestiti i miei dati confidenziali e vengono usati per l'addestramento?",
+      "answer": "La sicurezza è la nostra massima priorità. Tutti i dati sono crittografati e operiamo secondo una politica di Zero Data Retention. Per essere inequivocabilmente chiari: <b>i tuoi dati non vengono mai, in nessuna circostanza, utilizzati per addestrare i nostri modelli di IA o quelli di terze parti.</b> Il tuo lavoro rimane esclusivamente tuo."
+    },
+    "pt": {
+      "question": "Como são tratados os meus dados confidenciais e são usados para treino?",
+      "answer": "A segurança é a nossa principal prioridade. Todos os dados são encriptados e operamos com uma política de Retenção Zero de Dados. Para ser inequivocamente claro: <b>os seus dados nunca, em nenhuma circunstância, são usados para treinar os nossos modelos de IA ou de terceiros.</b> O seu trabalho permanece exclusivamente seu."
+    }
+  },
+  {
+    "en": {
+      "question": "How is LegalWeave different from general AI tools like ChatGPT?",
+      "answer": "The difference is fundamental: ChatGPT is a powerful, general-purpose chatbot, while LegalWeave is a <b>specialized and secure legal workspace.</b> While ChatGPT provides answers in a separate window, LegalWeave integrates directly into your workflow with tools like our MS Word Plugin. More importantly, LegalWeave is designed to work with your confidential data—your documents, playbooks, and knowledge library—to provide context-aware insights. It's not just about generating text; it’s about managing a complete, collaborative legal process from analysis to final draft."
+    },
+    "uk": {
+      "question": "Чим LegalWeave відрізняється від загальних інструментів ШІ, таких як ChatGPT?",
+      "answer": "Різниця фундаментальна: ChatGPT — це потужний чат-бот загального призначення, тоді як LegalWeave — це <b>спеціалізований та безпечний юридичний робочий простір.</b> LegalWeave інтегрується у ваш робочий процес за допомогою інструментів, таких як плагін для MS Word, і працює з вашими конфіденційними даними — документами та плейбуками — для надання контекстно-залежних відповідей. Йдеться не просто про генерацію тексту, а про управління повним юридичним процесом."
+    },
+    "de": {
+      "question": "Wie unterscheidet sich LegalWeave von allgemeinen KI-Tools wie ChatGPT?",
+      "answer": "Der Unterschied ist fundamental: ChatGPT ist ein leistungsstarker Allzweck-Chatbot, während LegalWeave ein <b>spezialisierter und sicherer juristischer Arbeitsbereich ist.</b> LegalWeave integriert sich direkt in Ihren Arbeitsablauf mit Tools wie unserem MS Word Plugin und arbeitet mit Ihren vertraulichen Daten, um kontextbezogene Einblicke zu liefern. Es geht nicht nur um das Generieren von Text, sondern um die Verwaltung eines vollständigen, kollaborativen Rechtsprozesses."
+    },
+    "fr": {
+      "question": "En quoi LegalWeave est-il différent des outils d'IA généraux comme ChatGPT ?",
+      "answer": "La différence est fondamentale : ChatGPT est un chatbot puissant et généraliste, tandis que LegalWeave est un <b>espace de travail juridique spécialisé et sécurisé.</b> LegalWeave s'intègre directement à votre flux de travail avec des outils comme notre plugin MS Word et utilise vos données confidentielles pour fournir des informations contextuelles. Il ne s'agit pas seulement de générer du texte, mais de gérer un processus juridique collaboratif complet."
+    },
+    "it": {
+      "question": "In cosa si differenzia LegalWeave dagli strumenti di AI generici come ChatGPT?",
+      "answer": "La differenza è fondamentale: ChatGPT è un potente chatbot generico, mentre LegalWeave è un <b>ambiente di lavoro legale specializzato e sicuro.</b> LegalWeave si integra direttamente nel tuo flusso di lavoro con strumenti come il nostro Plugin per MS Word e utilizza i tuoi dati confidenziali per fornire approfondimenti contestuali. Non si tratta solo di generare testo, ma di gestire un intero processo legale collaborativo."
+    },
+    "pt": {
+      "question": "Como o LegalWeave se difere de ferramentas de IA gerais como o ChatGPT?",
+      "answer": "A diferença é fundamental: o ChatGPT é um chatbot poderoso de uso geral, enquanto o LegalWeave é um <b>espaço de trabalho jurídico especializado e seguro.</b> O LegalWeave integra-se diretamente no seu fluxo de trabalho com ferramentas como o nosso Plugin para MS Word e trabalha com os seus dados confidenciais para fornecer insights contextuais. Não se trata apenas de gerar texto; trata-se de gerir um processo jurídico colaborativo completo."
+    }
+  },
+  {
+    "en": {
+      "question": "Will LegalWeave integrate with my existing workflow?",
+      "answer": "Yes. LegalWeave is designed to <b>enhance your existing workflow, not disrupt it.</b> Our native Microsoft Word plugin is the best example, bringing our full suite of AI tools directly into the documents you're already editing. This eliminates context-switching and keeps you in your flow."
+    },
+    "uk": {
+      "question": "Чи інтегрується LegalWeave з моїм поточним робочим процесом?",
+      "answer": "Так. LegalWeave створений, щоб <b>покращувати ваш існуючий робочий процес, а не порушувати його.</b> Наш плагін для Microsoft Word — найкращий приклад, що додає всі наші інструменти ШІ безпосередньо в документи, які ви редагуєте, усуваючи необхідність перемикання між програмами."
+    },
+    "de": {
+      "question": "Wird sich LegalWeave in meinen bestehenden Arbeitsablauf integrieren?",
+      "answer": "Ja. LegalWeave wurde entwickelt, um <b>Ihren bestehenden Arbeitsablauf zu verbessern, nicht zu stören.</b> Unser natives Microsoft Word-Plugin ist das beste Beispiel dafür. Es bringt unsere gesamte Palette an KI-Tools direkt in die Dokumente, die Sie bereits bearbeiten, und eliminiert den Kontextwechsel."
+    },
+    "fr": {
+      "question": "LegalWeave s'intégrera-t-il à mon flux de travail existant ?",
+      "answer": "Oui. LegalWeave est conçu pour <b>améliorer votre flux de travail existant, pas pour le perturber.</b> Notre plugin natif pour Microsoft Word en est le meilleur exemple, intégrant notre suite complète d'outils d'IA directement dans les documents que vous modifiez déjà, éliminant ainsi le changement de contexte."
+    },
+    "it": {
+      "question": "LegalWeave si integrerà con il mio flusso di lavoro attuale?",
+      "answer": "Sì. LegalWeave è progettato per <b>migliorare il tuo flusso di lavoro esistente, non per interromperlo.</b> Il nostro plugin nativo per Microsoft Word ne è il miglior esempio, portando la nostra suite completa di strumenti AI direttamente nei documenti che stai già modificando, eliminando il cambio di contesto."
+    },
+    "pt": {
+      "question": "O LegalWeave irá integrar-se com o meu fluxo de trabalho existente?",
+      "answer": "Sim. O LegalWeave foi concebido para <b>melhorar o seu fluxo de trabalho existente, não para o interromper.</b> O nosso plugin nativo para Microsoft Word é o melhor exemplo, trazendo o nosso conjunto completo de ferramentas de IA diretamente para os documentos que já está a editar, eliminando a mudança de contexto."
+    }
+  },
+  {
+    "en": {
+      "question": "How accurate is the AI, and can I trust its results?",
+      "answer": "We use state-of-the-art models, but no AI is perfect. We operate on a <b>'Co-Pilot, not Autopilot'</b> principle. The platform provides built-in verification tools like direct citations and clear explanations, ensuring you always have final control over the output."
+    },
+    "uk": {
+      "question": "Наскільки точний ШІ, і чи можу я довіряти його результатам?",
+      "answer": "Ми використовуємо найсучасніші моделі, але жоден ШІ не є ідеальним. Ми працюємо за принципом <b>'Другий пілот, а не автопілот'</b>. Платформа надає інструменти для перевірки, такі як цитати та пояснення, гарантуючи, що ви завжди контролюєте кінцевий результат."
+    },
+    "de": {
+      "question": "Wie genau ist die KI, und kann ich den Ergebnissen vertrauen?",
+      "answer": "Wir verwenden modernste Modelle, aber keine KI ist perfekt. Wir arbeiten nach dem Prinzip <b>'Co-Pilot, nicht Autopilot'</b>. Die Plattform bietet Verifizierungswerkzeuge wie Zitate und Erklärungen, sodass Sie immer die endgültige Kontrolle über das Ergebnis haben."
+    },
+    "fr": {
+      "question": "L'IA est-elle précise et puis-je faire confiance à ses résultats ?",
+      "answer": "Nous utilisons des modèles de pointe, mais aucune IA n'est parfaite. Nous fonctionnons sur le principe du <b>'Copilote, pas de l'Autopilote'</b>. La plateforme fournit des outils de vérification intégrés comme des citations directes et des explications claires, vous assurant un contrôle final sur le résultat."
+    },
+    "it": {
+      "question": "Quanto è precisa l'AI e posso fidarmi dei risultati?",
+      "answer": "Utilizziamo modelli all'avanguardia, ma nessuna AI è perfetta. Operiamo secondo il principio del <b>'Co-pilota, non dell'Autopilota'</b>. La piattaforma fornisce strumenti di verifica integrati come citazioni dirette e spiegazioni chiare, garantendoti sempre il controllo finale sull'output."
+    },
+    "pt": {
+      "question": "Qual a precisão da IA e posso confiar nos resultados?",
+      "answer": "Utilizamos modelos de ponta, mas nenhuma IA é perfeita. Operamos com o princípio de <b>'Copiloto, não Piloto Automático'</b>. A plataforma fornece ferramentas de verificação integradas, como citações diretas e explicações claras, garantindo que você tenha sempre o controlo final sobre o resultado."
+    }
+  },
+  {
+    "en": {
+      "question": "How easy is it for my team to get started?",
+      "answer": "LegalWeave is designed to be highly intuitive. Most users are comfortable and see tangible value <b>within the first 15 minutes.</b> Your free trial includes full access to all features, and our support team is ready to assist with a smooth onboarding."
+    },
+    "uk": {
+      "question": "Наскільки легко моїй команді почати роботу?",
+      "answer": "LegalWeave розроблений, щоб бути інтуїтивно зрозумілим. Більшість користувачів відчувають себе комфортно і бачать реальну користь <b>протягом перших 15 хвилин.</b> Ваша безкоштовна версія включає повний доступ, а наша команда підтримки готова допомогти."
+    },
+    "de": {
+      "question": "Wie einfach ist der Einstieg für mein Team?",
+      "answer": "LegalWeave ist äußerst intuitiv gestaltet. Die meisten Benutzer fühlen sich wohl und sehen einen greifbaren Wert <b>innerhalb der ersten 15 Minuten.</b> Ihre kostenlose Testversion beinhaltet vollen Zugriff, und unser Support-Team steht für ein reibungsloses Onboarding bereit."
+    },
+    "fr": {
+      "question": "Est-il facile pour mon équipe de démarrer ?",
+      "answer": "LegalWeave est conçu pour être très intuitif. La plupart des utilisateurs sont à l'aise et voient une valeur tangible <b>dès les 15 premières minutes.</b> Votre essai gratuit inclut un accès complet, et notre équipe de support est prête à vous aider pour une intégration en douceur."
+    },
+    "it": {
+      "question": "Quanto è facile per il mio team iniziare?",
+      "answer": "LegalWeave è progettato per essere altamente intuitivo. La maggior parte degli utenti si sente a proprio agio e vede un valore tangibile <b>entro i primi 15 minuti.</b> La tua prova gratuita include l'accesso completo e il nostro team di supporto è pronto ad assisterti."
+    },
+    "pt": {
+      "question": "É fácil para a minha equipa começar a usar?",
+      "answer": "O LegalWeave foi concebido para ser altamente intuitivo. A maioria dos utilizadores sente-se confortável e vê valor tangível <b>nos primeiros 15 minutos.</b> O seu teste gratuito inclui acesso total, e a nossa equipa de suporte está pronta para ajudar."
+    }
+  },
+  {
+    "en": {
+      "question": "What types of legal teams get the most value from LegalWeave?",
+      "answer": "LegalWeave delivers value across the legal spectrum, helping <b>in-house counsel</b> accelerate contract reviews, <b>law firm associates</b> with due diligence, and <b>solo practitioners</b> boost productivity. If you work with legal documents, LegalWeave is built for you."
+    },
+    "uk": {
+      "question": "Які юридичні команди отримують найбільшу користь від LegalWeave?",
+      "answer": "LegalWeave приносить користь усьому юридичному спектру, допомагаючи <b>інхаус-юристам</b> прискорювати перевірку договорів, <b>юристам у фірмах</b> з due diligence та <b>соло-практикам</b> підвищувати продуктивність. Якщо ви працюєте з юридичними документами, LegalWeave створений для вас."
+    },
+    "de": {
+      "question": "Welche Arten von Rechtsteams profitieren am meisten von LegalWeave?",
+      "answer": "LegalWeave bietet einen Mehrwert für das gesamte juristische Spektrum und hilft <b>Inhouse-Juristen</b> bei der Beschleunigung von Vertragsprüfungen, <b>Anwälten in Kanzleien</b> bei der Due Diligence und <b>Einzelanwälten</b> bei der Steigerung der Produktivität."
+    },
+    "fr": {
+      "question": "Quels types d'équipes juridiques tirent le plus de valeur de LegalWeave ?",
+      "answer": "LegalWeave apporte de la valeur à l'ensemble du spectre juridique, aidant les <b>juristes d'entreprise</b> à accélérer la révision des contrats, les <b>avocats en cabinet</b> avec la due diligence, et les <b>praticiens indépendants</b> à augmenter leur productivité."
+    },
+    "it": {
+      "question": "Quali tipi di team legali ottengono il massimo valore da LegalWeave?",
+      "answer": "LegalWeave offre valore a tutto lo spettro legale, aiutando i <b>consulenti interni</b> ad accelerare la revisione dei contratti, gli <b>avvocati degli studi legali</b> con la due diligence e i <b>singoli professionisti</b> ad aumentare la produttività."
+    },
+    "pt": {
+      "question": "Que tipos de equipas jurídicas obtêm mais valor do LegalWeave?",
+      "answer": "O LegalWeave oferece valor em todo o espectro jurídico, ajudando <b>advogados internos</b> a acelerar a revisão de contratos, <b>advogados de sociedades</b> com due diligence e <b>profissionais liberais</b> a aumentar a produtividade."
+    }
+  }
+]

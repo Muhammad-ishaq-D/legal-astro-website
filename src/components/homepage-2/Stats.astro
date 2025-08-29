@@ -1,0 +1,170 @@
+---
+import getTranslation from "@utils/getTranslation";
+import stats from "@translations/homepage-2/stats.json";
+---
+
+<div id="facts_numbers" class="facts-numbers section panel overflow-hidden">
+  <div class="section-outer panel pt-4 md:pt-6 xl:pt-9">
+    <div class="container sm:max-w-lg xl:max-w-xl">
+      <div class="section-inner panel">
+        <div
+          class="panel p-6 xl:p-8 rounded-1-5 lg:rounded-2 bg-secondary dark:bg-gray-800"
+          data-anime="onview: -200; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: 350;"
+        >
+          <div
+            class="row child-cols col-match items-center justify-center text-center gy-4 lg:gy-8"
+            data-anime="onview: -200; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 500});"
+          >
+            {
+              stats.map((statTranslations) => {
+                const stat = getTranslation(
+                  statTranslations,
+                  Astro.currentLocale,
+                  Astro.locals.defaultLocale
+                );
+
+                return (
+                  <div>
+                    <div class="fact-item panel vstack gap-1">
+                      <h5
+                        class="h3 md:h2 lg:h1 xl:display-5 m-0 text-primary dark:text-secondary"
+                        set:html={stat.number}
+                      />
+                      <p class="fw-medium" set:html={stat.label} />
+                    </div>
+                  </div>
+                );
+              })
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+/* Character encoding */
+@charset "UTF-8";
+
+/* Import: Manrope (Primary Font) */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+/* Root CSS variables */
+:root {
+  /* Font families */
+  --font-family-primary: "Manrope", sans-serif;
+  --font-family-secondary: "Manrope", serif;
+
+  /* Font weights */
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  /* Colors */
+  --color-primary: #12715B;
+  --color-secondary: #f5eee9;
+  --color-gray-800: #1f2937;
+  --color-white: #ffffff;
+  --color-dark: #1c1c1e;
+
+  /* Breakpoints */
+  --breakpoints-sm: 576px;
+  --breakpoints-md: 768px;
+  --breakpoints-lg: 992px;
+  --breakpoints-xl: 1200px;
+
+  /* Sizes */
+  --sizes-text-3xs-size: 0.75rem;
+  --sizes-text-2xs-size: 0.875rem;
+  --sizes-text-xs-size: 1rem;
+  --sizes-text-sm-size: 1.125rem;
+  --sizes-text-md-size: 1.25rem;
+  --sizes-text-lg-size: 1.5rem;
+  --sizes-text-xl-size: 2rem;
+  --sizes-text-2xl-size: 2.25rem;
+  --sizes-text-3xl-size: 3rem;
+
+  /* Radius */
+  --radius: 4px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Utility classes */
+.panel { display: block; }
+.vstack { display: flex; flex-direction: column; }
+.text-center { text-align: center; }
+.overflow-hidden { overflow: hidden; }
+.m-0 { margin: 0; }
+.fw-medium { font-weight: var(--font-weight-medium); }
+.fw-bold { font-weight: var(--font-weight-bold); }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+
+/* Spacing classes */
+.pt-4 { padding-top: 1rem; }
+.p-6 { padding: 1.5rem; }
+.p-8 { padding: 2rem; }
+.gap-1 { gap: 0.25rem; }
+.gy-4 { row-gap: 1rem; }
+.md:pt-6 { padding-top: 1.5rem; }
+.xl:pt-9 { padding-top: 2.25rem; }
+.xl:p-8 { padding: 2rem; }
+.lg:gy-8 { row-gap: 2rem; }
+
+/* Width and height classes */
+.container { width: 100%; max-width: 1200px; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; }
+.sm:max-w-lg { max-width: 32rem; }
+.xl:max-w-xl { max-width: 36rem; }
+
+/* Font sizes */
+.h3 { font-size: var(--sizes-text-md-size); font-weight: var(--font-weight-bold); line-height: 1.5; font-family: var(--font-family-secondary); }
+.h2 { font-size: var(--sizes-text-lg-size); font-weight: var(--font-weight-bold); line-height: 1.5; font-family: var(--font-family-secondary); }
+.h1 { font-size: var(--sizes-text-xl-size); font-weight: var(--font-weight-bold); line-height: 1.5; font-family: var(--font-family-secondary); }
+.xl:display-5 { font-size: var(--sizes-text-3xl-size); font-weight: var(--font-weight-bold); line-height: 1.5; font-family: var(--font-family-secondary); }
+.md:h2 { font-size: var(--sizes-text-lg-size); font-weight: var(--font-weight-bold); line-height: 1.5; font-family: var(--font-family-secondary); }
+.lg:h1 { font-size: var(--sizes-text-xl-size); font-weight: var(--font-weight-bold); line-height: 1.5; font-family: var(--font-family-secondary); }
+
+/* Colors */
+.bg-secondary { background-color: var(--color-secondary); }
+.text-primary { color: var(--color-primary); }
+.dark:text-secondary { color: var(--color-secondary); }
+.dark:bg-gray-800 { background-color: var(--color-gray-800); }
+
+/* Border radius */
+.rounded-1-5 { border-radius: 0.375rem; }
+.lg:rounded-2 { border-radius: 0.5rem; }
+
+/* Flexbox grid */
+.row { display: flex; flex-wrap: wrap; margin-left: -0.5rem; margin-right: -0.5rem; }
+.child-cols > * { flex: 1 1 0%; min-width: 0; padding-left: 0.5rem; padding-right: 0.5rem; }
+.col-match { display: flex; flex-wrap: wrap; }
+.col-match > * { flex: 1 1 auto; min-width: 150px; }
+
+/* Element styles */
+h5 { margin: 0; font-family: var(--font-family-secondary); }
+p { margin: 0; font-family: var(--font-family-primary); }
+
+/* Responsive classes */
+@media (min-width: var(--breakpoints-sm)) {
+  .sm:max-w-lg { max-width: 32rem; }
+}
+
+@media (min-width: var(--breakpoints-md)) {
+  .md:pt-6 { padding-top: 1.5rem; }
+  .md:h2 { font-size: var(--sizes-text-lg-size); font-weight: var(--font-weight-bold); line-height: 1.5; font-family: var(--font-family-secondary); }
+}
+
+@media (min-width: var(--breakpoints-lg)) {
+  .lg:rounded-2 { border-radius: 0.5rem; }
+  .lg:gy-8 { row-gap: 2rem; }
+  .lg:h1 { font-size: var(--sizes-text-xl-size); font-weight: var(--font-weight-bold); line-height: 1.5; font-family: var(--font-family-secondary); }
+}
+
+@media (min-width: var(--breakpoints-xl)) {
+  .xl:max-w-xl { max-width: 36rem; }
+  .xl:p-8 { padding: 2rem; }
+  .xl:display-5 { font-size: var(--sizes-text-3xl-size); font-weight: var(--font-weight-bold); line-height: 1.5; font-family: var(--font-family-secondary); }
+}
+</style>

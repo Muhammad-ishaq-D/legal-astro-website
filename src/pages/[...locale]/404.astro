@@ -1,0 +1,119 @@
+---
+/* The way the 404 page is set up is not compatible with astro dev server, so it will only work in production. */
+
+import Layout from "@layouts/Layout.astro";
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/404.json";
+import headTranslations from "@translations/404/head";
+
+export function getStaticPaths() {
+  // Define the non-default locales you want to support
+  return [undefined, "uk", "fr", "it", "de", "pt"].map((locale) => ({
+    params: { locale },
+  }));
+}
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+
+const metadata = getTranslation(
+    headTranslations.metadata,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  ),
+  opengraph = getTranslation(
+    headTranslations.opengraph,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  ),
+  twitter = getTranslation(
+    headTranslations.twitter,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  );
+---
+
+<Layout
+  is404={true}
+  {...metadata}
+  opengraph={{ ...opengraph }}
+  twitter={{ ...twitter }}
+>
+  <!--  Search modal -->
+  <div
+    id="uc-search-modal"
+    class="uc-modal-full uc-modal"
+    data-uc-modal="overlay: true"
+  >
+    <div
+      class="uc-modal-dialog d-flex justify-center bg-white text-dark dark:bg-gray-900 dark:text-white"
+      data-uc-height-viewport=""
+    >
+      <div class="uc-modal-close-full m-1 p-0 vstack gap-narrow text-center">
+        <button
+          class="icon-3 btn btn-md btn-dark dark:bg-white dark:text-dark w-24px sm:w-32px h-24px sm:h-32px rounded-circle flex-1"
+          type="button"
+        >
+          <i class="unicon-close"></i>
+        </button>
+        <span class="ft-tertiary fs-7">ESC</span>
+      </div>
+
+      <div class="panel w-100 sm:w-500px px-2 py-10">
+        <h3
+          class="h4 sm:h2 text-center"
+          set:html={translation.searchModalTitle}
+        />
+        <form
+          class="hstack gap-1 mt-4 border-bottom p-narrow dark:border-gray-700"
+          action="?"
+        >
+          <span
+            class="d-inline-flex justify-center items-center w-24px sm:w-40 h-24px sm:h-40px opacity-50"
+            ><i class="unicon-search icon-3"></i></span
+          >
+          <input
+            type="search"
+            name="q"
+            class="form-control-plaintext ms-1 fs-6 sm:fs-5 w-full dark:text-white"
+            placeholder="Type your keyword.."
+            aria-label="Search"
+            autofocus
+          />
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Page content -->
+  <div class="section py-6 sm:py-9">
+    <div class="container max-w-xl">
+      <divs
+        class="panel vstack justify-center items-center gap-2 sm:gap-4 text-center"
+      >
+        <h2 class="display-5 sm:display-2 fw-normal text-gray-200">404</h2>
+        <h1 class="h3 sm:h1 m-0" set:html={translation.pageNotFound} />
+        <p class="fs-6" set:html={translation._404Description} />
+        <a
+          href={Astro.currentLocale && Astro.currentLocale !== "en"
+            ? `/${Astro.currentLocale}/`
+            : "/"}
+          class="btn btn-sm sm:btn-md btn-primary text-white my-2 sm:my-0"
+          set:html={translation.goBackHome}
+        />
+        <!-- <p>
+          {translation.searchAgain}
+          <a
+            class="uc-link"
+            href="#uc-search-modal"
+            data-uc-toggle
+            set:html={translation.searchNow}
+          />
+        </p> -->
+      </divs>
+    </div>
+  </div>
+</Layout>

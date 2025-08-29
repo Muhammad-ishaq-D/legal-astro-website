@@ -1,0 +1,30 @@
+{
+  "en": {
+    "prevArticle": "Prev Article",
+    "prevArticleTitle": "How can marketing help your business?",
+    "prevArticleLink": "blog-details.html",
+    "prevArticleImageSrc": "https://siteimages.b-cdn.net/ai/images/blog/img-02.jpg",
+    "prevArticleImageAlt": "How can marketing help your business?",
+    "nextArticle": "Next Article",
+    "nextArticleTitle": "Top 5 reasons to invest in marketing",
+    "nextArticleLink": "blog-details.html",
+    "nextArticleImageSrc": "https://siteimages.b-cdn.net/ai/images/blog/img-01.jpg",
+    "nextArticleImageAlt": "Top 5 reasons to invest in marketing"
+  },
+  "ar": {
+    "prevArticle": "المقال السابق",
+    "prevArticleTitle": "كيف يمكن للتسويق مساعدة عملك؟",
+    "prevArticleImageAlt": "كيف يمكن للتسويق مساعدة عملك؟",
+    "nextArticle": "المقال التالي",
+    "nextArticleTitle": "أفضل 5 أسباب للاستثمار في التسويق",
+    "nextArticleImageAlt": "أفضل 5 أسباب للاستثمار في التسويق"
+  },
+  "zh": {
+    "prevArticle": "上一篇文章",
+    "prevArticleTitle": "营销如何帮助您的业务？",
+    "prevArticleImageAlt": "营销如何帮助您的业务？",
+    "nextArticle": "下一篇文章",
+    "nextArticleTitle": "投资营销的五大理由",
+    "nextArticleImageAlt": "投资营销的五大理由"
+  }
+}

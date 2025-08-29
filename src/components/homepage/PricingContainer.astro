@@ -1,0 +1,49 @@
+---
+import Pricing from "./Pricing.astro";
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/homepage/pricingContainer.json";
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+---
+
+<div id="pricing_tiers" class="pricing-tiers section panel overflow-hidden">
+  <div
+    class="section-outer panel py-4 md:py-6 xl:py-9 rounded-1-5 lg:rounded-2 bg-primary-600 dark:bg-primary text-white"
+  >
+    <div class="container sm:max-w-lg xl:max-w-xl">
+      <div class="section-inner panel">
+        <div class="panel vstack gap-4 sm:gap-6 xl:gap-8">
+          <div
+            class="heading vstack gap-2 panel max-w-550px mx-auto text-center"
+            data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 200});"
+          >
+            <span
+              class="fw-bold text-secondary"
+              set:html={translation.sectionLabel}
+            />
+            <h2
+              class="title h3 lg:h2 xl:h1 text-white m-0"
+              set:html={translation.title}
+            />
+            <p
+              class="fs-6 xl:fs-5 text-white text-opacity-70"
+              set:html={translation.description}
+            />
+          </div>
+          <div class="content panel">
+            <Pricing />
+          </div>
+          <p
+            class="text-center text-white text-opacity-70"
+            data-anime="onview: -100; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: 200;"
+            set:html={translation.disclaimer}
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,50 @@
+{
+  "en": {
+    "searchModalTitle": "What are you looking for?",
+    "pageNotFound": "Page not found",
+    "_404Description": "Sorry, the page you seem to be looking for has been moved, redirected or removed permanently.",
+    "goBackHome": "Go back home",
+    "searchAgain": "Why not try to search again?",
+    "searchNow": "Search now"
+  },
+  "de": {
+    "searchModalTitle": "Wonach suchen Sie?",
+    "pageNotFound": "Seite nicht gefunden",
+    "_404Description": "Entschuldigung, die gesuchte Seite wurde verschoben, umgeleitet oder dauerhaft entfernt.",
+    "goBackHome": "Zurück zur Startseite",
+    "searchAgain": "Warum nicht erneut suchen?",
+    "searchNow": "Jetzt suchen"
+  },
+  "fr": {
+    "searchModalTitle": "Que recherchez-vous ?",
+    "pageNotFound": "Page non trouvée",
+    "_404Description": "Désolé, la page que vous recherchez a été déplacée, redirigée ou supprimée définitivement.",
+    "goBackHome": "Retour à l'accueil",
+    "searchAgain": "Pourquoi ne pas essayer une nouvelle recherche ?",
+    "searchNow": "Rechercher maintenant"
+  },
+  "pt": {
+    "searchModalTitle": "O que você está procurando?",
+    "pageNotFound": "Página não encontrada",
+    "_404Description": "Desculpe, a página que você está procurando foi movida, redirecionada ou removida permanentemente.",
+    "goBackHome": "Voltar para a página inicial",
+    "searchAgain": "Por que não tentar pesquisar novamente?",
+    "searchNow": "Pesquisar agora"
+  },
+  "uk": {
+    "searchModalTitle": "Що ви шукаєте?",
+    "pageNotFound": "Сторінку не знайдено",
+    "_404Description": "Вибачте, сторінка, яку ви шукаєте, була переміщена, перенаправлена або видалена назавжди.",
+    "goBackHome": "Повернутися на головну",
+    "searchAgain": "Чому б не спробувати пошукати ще раз?",
+    "searchNow": "Шукати зараз"
+  },
+  "it": {
+    "searchModalTitle": "Cosa stai cercando?",
+    "pageNotFound": "Pagina non trovata",
+    "_404Description": "Spiacenti, la pagina che stai cercando è stata spostata, reindirizzata o rimossa definitivamente.",
+    "goBackHome": "Torna alla home",
+    "searchAgain": "Perché non provare a cercare di nuovo?",
+    "searchNow": "Cerca ora"
+  }
+}

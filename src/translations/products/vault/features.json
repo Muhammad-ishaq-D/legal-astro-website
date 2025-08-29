@@ -1,0 +1,226 @@
+[
+  {
+    "en": {
+      "title": "Your Documents, Instantly Organized",
+      "description": "Simply upload your files, and our AI gets to work. It automatically reads each document, identifying its type, summarizing its content, and extracting critical metadata. What was once a static folder becomes a dynamic, structured library where every piece of information is sorted and ready for analysis.",
+      "linkText": "Try Smart Extraction",
+      "imageAlt": "Your Documents, Instantly Organized",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/your-documents-instantly-organized.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Ваші документи, миттєво організовані",
+      "description": "Просто завантажте файли, і наш ШІ розпочне роботу. Він автоматично зчитує кожен документ, визначаючи його тип, узагальнюючи зміст та вилучаючи ключові метадані. Те, що було статичною папкою, стає динамічною, структурованою бібліотекою.",
+      "linkText": "Спробувати розумне вилучення",
+      "imageAlt": "Ваші документи, миттєво організовані",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/vashi-dokumenty-myttievo-orhanizovani.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Ihre Dokumente, sofort organisiert",
+      "description": "Laden Sie einfach Ihre Dateien hoch, und unsere KI beginnt mit der Arbeit. Sie liest automatisch jedes Dokument, identifiziert seinen Typ, fasst den Inhalt zusammen und extrahiert wichtige Metadaten. Was einst ein statischer Ordner war, wird zu einer dynamischen, strukturierten Bibliothek.",
+      "linkText": "Intelligente Extraktion testen",
+      "imageAlt": "Ihre Dokumente, sofort organisiert",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/ihre-dokumente-sofort-organisiert.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Vos documents, organisés instantanément",
+      "description": "Téléchargez simplement vos fichiers, et notre IA se met au travail. Elle lit automatiquement chaque document, identifie son type, résume son contenu et extrait les métadonnées critiques. Ce qui était un dossier statique devient une bibliothèque dynamique et structurée.",
+      "linkText": "Essayer l'extraction intelligente",
+      "imageAlt": "Vos documents, organisés instantanément",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/vos-documents-organises-instantanement.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "I tuoi documenti, organizzati all'istante",
+      "description": "Carica semplicemente i tuoi file e la nostra AI si mette al lavoro. Legge automaticamente ogni documento, identificandone il tipo, riassumendone il contenuto ed estraendo metadati critici. Quella che era una cartella statica diventa una libreria dinamica e strutturata.",
+      "linkText": "Prova l'estrazione intelligente",
+      "imageAlt": "I tuoi documenti, organizzati all'istante",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/i-tuoi-documenti-organizzati-all-istante.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Os seus documentos, instantaneamente organizados",
+      "description": "Basta carregar os seus ficheiros e a nossa IA começa a trabalhar. Lê automaticamente cada documento, identificando o seu tipo, resumindo o seu conteúdo e extraindo metadados críticos. O que antes era uma pasta estática torna-se numa biblioteca dinâmica e estruturada.",
+      "linkText": "Experimentar a extração inteligente",
+      "imageAlt": "Os seus documentos, instantaneamente organizados",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/os-seus-documentos-instantaneamente-organizados.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "Structure That Reflects Your Work",
+      "description": "Create dedicated repositories for every client, case, or project. Within each repository, use folders and subfolders to build a logical structure that mirrors how your team operates. This eliminates digital clutter and ensures perfect order, even when you're managing thousands of files.",
+      "linkText": "Organize Your First Project",
+      "imageAlt": "Structure That Reflects Your Work",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/structure-that-reflects-your-work.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Структура, що відображає вашу роботу",
+      "description": "Створюйте окремі сховища для кожного клієнта, справи чи проекту. Використовуйте папки та підпапки для створення логічної структури, що відповідає роботі вашої команди. Це усуває цифровий безлад і забезпечує ідеальний порядок.",
+      "linkText": "Організувати перший проект",
+      "imageAlt": "Структура, що відображає вашу роботу",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/struktura-shcho-vidobrazhaie-vashu-robotu.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Eine Struktur, die Ihre Arbeit widerspiegelt",
+      "description": "Erstellen Sie dedizierte Repositories für jeden Mandanten, Fall oder Projekt. Verwenden Sie Ordner und Unterordner, um eine logische Struktur aufzubauen, die die Arbeitsweise Ihres Teams widerspiegelt. Dies beseitigt digitales Durcheinander und sorgt für perfekte Ordnung.",
+      "linkText": "Ihr erstes Projekt organisieren",
+      "imageAlt": "Eine Struktur, die Ihre Arbeit widerspiegelt",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/eine-struktur-die-ihre-arbeit-widerspiegelt.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Une structure qui reflète votre travail",
+      "description": "Créez des référentiels dédiés pour chaque client, dossier ou projet. Utilisez des dossiers et sous-dossiers pour construire une structure logique qui reflète le fonctionnement de votre équipe. Cela élimine le désordre numérique et assure un ordre parfait.",
+      "linkText": "Organiser votre premier projet",
+      "imageAlt": "Une structure qui reflète votre travail",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/une-structure-qui-reflete-votre-travail.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Una struttura che rispecchia il tuo lavoro",
+      "description": "Crea repository dedicati per ogni cliente, caso o progetto. Utilizza cartelle e sottocartelle per costruire una struttura logica che rispecchia il modo in cui opera il tuo team. Questo elimina il disordine digitale e garantisce un ordine perfetto.",
+      "linkText": "Organizza il tuo primo progetto",
+      "imageAlt": "Una struttura che rispecchia il tuo lavoro",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/una-struttura-che-rispecchia-il-tuo-lavoro.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Uma estrutura que reflete o seu trabalho",
+      "description": "Crie repositórios dedicados para cada cliente, caso ou projeto. Use pastas e subpastas para construir uma estrutura lógica que espelha a forma como a sua equipa opera. Isto elimina a desordem digital e garante uma ordem perfeita.",
+      "linkText": "Organizar o seu primeiro projeto",
+      "imageAlt": "Uma estrutura que reflete o seu trabalho",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/uma-estrutura-que-reflete-o-seu-trabalho.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "Control Who Sees What",
+      "description": "Manage access with precision. Set granular permissions for each project, folder, or even individual file. Grant access to specific teams or users, ensuring that sensitive information remains confidential and your firm's knowledge is shared only on a need-to-know basis.",
+      "linkText": "Set Up Permissions",
+      "imageAlt": "Control Who Sees What",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/control-who-sees-what.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Контролюйте, хто що бачить",
+      "description": "Керуйте доступом з високою точністю. Встановлюйте детальні дозволи для кожного проекту, папки або навіть окремого файлу. Надавайте доступ певним командам чи користувачам, забезпечуючи конфіденційність важливої інформації.",
+      "linkText": "Налаштувати доступи",
+      "imageAlt": "Контролюйте, хто що бачить",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/kontroliuite-khto-shcho-bachyt.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Kontrollieren Sie, wer was sieht",
+      "description": "Verwalten Sie den Zugriff mit Präzision. Legen Sie granulare Berechtigungen für jedes Projekt, jeden Ordner oder sogar jede einzelne Datei fest. Gewähren Sie bestimmten Teams oder Benutzern Zugriff, um die Vertraulichkeit sensibler Informationen zu gewährleisten.",
+      "linkText": "Berechtigungen einrichten",
+      "imageAlt": "Kontrollieren Sie, wer was sieht",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/kontrollieren-sie-wer-was-sieht.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Contrôlez qui voit quoi",
+      "description": "Gérez l'accès avec précision. Définissez des autorisations granulaires pour chaque projet, dossier ou même fichier individuel. Accordez l'accès à des équipes ou utilisateurs spécifiques, garantissant la confidentialité des informations sensibles.",
+      "linkText": "Configurer les permissions",
+      "imageAlt": "Contrôlez qui voit quoi",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/controlez-qui-voit-quoi.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Controlla chi vede cosa",
+      "description": "Gestisci l'accesso con precisione. Imposta autorizzazioni granulari per ogni progetto, cartella o singolo file. Concedi l'accesso a team o utenti specifici, garantendo la riservatezza delle informazioni sensibili.",
+      "linkText": "Imposta autorizzazioni",
+      "imageAlt": "Controlla chi vede cosa",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/controlla-chi-vede-cosa.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Controle quem vê o quê",
+      "description": "Faça a gestão do acesso com precisão. Defina permissões granulares para cada projeto, pasta ou ficheiro individual. Conceda acesso a equipas ou utilizadores específicos, garantindo a confidencialidade das informações sensíveis.",
+      "linkText": "Configurar permissões",
+      "imageAlt": "Controle quem vê o quê",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/controle-quem-ve-o-que.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "Your Knowledge Vault, Inside Microsoft Word",
+      "description": "Instantly pull clauses from past agreements, reference approved templates, or compare your current draft against a document from your library—all without ever leaving your screen. It's the end of hunting for precedents in scattered folders.",
+      "linkText": "Try the Word Plugin",
+      "imageAlt": "Connect Microsoft Word to Your Firm's Brain",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/work-faster-right-inside-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Ваше сховище знань всередині Microsoft Word",
+      "description": "Миттєво витягуйте пункти з минулих угод, посилайтеся на затверджені шаблони або порівнюйте ваш поточний проект з документом з вашої бібліотеки — все, не залишаючи екран. Більше не потрібно шукати прецеденти у розкиданих папках.",
+      "linkText": "Спробувати плагін для Word",
+      "imageAlt": "Ваше сховище знань всередині Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/vashe-skhovyshche-znan-vseredyni-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Ihr Wissens-Vault, direkt in Microsoft Word",
+      "description": "Ziehen Sie sofort Klauseln aus früheren Verträgen, verweisen Sie auf genehmigte Vorlagen oder vergleichen Sie Ihren aktuellen Entwurf mit einem Dokument aus Ihrer Bibliothek – alles, ohne Ihren Bildschirm zu verlassen. Die Suche nach Präzedenzfällen hat ein Ende.",
+      "linkText": "Das Word-Plugin testen",
+      "imageAlt": "Ihr Wissens-Vault, direkt in Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/ihr-wissens-vault-direkt-in-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Votre coffre-fort de connaissances, dans Microsoft Word",
+      "description": "Extrayez instantanément des clauses d'accords passés, consultez des modèles approuvés ou comparez votre projet actuel à un document de votre bibliothèque, sans jamais quitter votre écran. Fini la chasse aux précédents dans des dossiers dispersés.",
+      "linkText": "Essayer le plugin Word",
+      "imageAlt": "Votre coffre-fort de connaissances, dans Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/votre-coffre-fort-de-connaissances-dans-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Il tuo archivio di conoscenze, dentro Microsoft Word",
+      "description": "Estrai istantaneamente clausole da accordi passati, fai riferimento a modelli approvati o confronta la tua bozza attuale con un documento della tua libreria, senza mai lasciare lo schermo. È la fine della caccia ai precedenti in cartelle sparse.",
+      "linkText": "Prova il plugin per Word",
+      "imageAlt": "Il tuo archivio di conoscenze, dentro Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/il-tuo-archivio-di-conoscenze-dentro-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "O seu cofre de conhecimento, dentro do Microsoft Word",
+      "description": "Extraia instantaneamente cláusulas de acordos anteriores, consulte modelos aprovados ou compare o seu rascunho atual com um documento da sua biblioteca — tudo sem sair do ecrã. Acabou a caça a precedentes em pastas espalhadas.",
+      "linkText": "Experimentar o plugin do Word",
+      "imageAlt": "O seu cofre de conhecimento, dentro do Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/o-seu-cofre-de-conhecimento-dentro-do-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  }
+]

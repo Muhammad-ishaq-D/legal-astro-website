@@ -1,0 +1,68 @@
+{
+  "en": {
+    "title": "Private by Design. Secure by Default.",
+    "buttonText": "Try LegalWeave today",
+    "trialInfo": "We engineered LegalWeave to give you the power of AI without the risks. We operate on a Zero Data Retention policy for your inputs, and never use client data for training. Your information is your property, and we treat it that way.",
+    "chartImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/security.webp",
+      "alt": "Charts illustration",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/template/security-dark.webp",
+      "darkAlt": "Charts illustration (dark mode)"
+    }
+  },
+  "uk": {
+    "title": "Конфіденційність за задумом. Безпека за замовчуванням.",
+    "buttonText": "Спробуйте LegalWeave сьогодні",
+    "trialInfo": "Ми створили LegalWeave, щоб надати вам потужність ШІ без ризиків. Ми працюємо за політикою нульового зберігання даних (Zero Data Retention) і ніколи не використовуємо дані клієнтів для навчання. Ваша інформація — це ваша власність.",
+    "chartImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/security.webp",
+      "alt": "Ілюстрація графіків",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/template/security-dark.webp",
+      "darkAlt": "Ілюстрація графіків (темний режим)"
+    }
+  },
+  "de": {
+    "title": "Private by Design. Standardmäßig sicher.",
+    "buttonText": "LegalWeave heute testen",
+    "trialInfo": "Wir haben LegalWeave entwickelt, um Ihnen die Leistung der KI ohne die Risiken zu bieten. Wir arbeiten nach einer Zero-Data-Retention-Richtlinie und verwenden niemals Kundendaten für das Training. Ihre Informationen sind Ihr Eigentum.",
+    "chartImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/security.webp",
+      "alt": "Diagramm-Illustration",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/template/security-dark.webp",
+      "darkAlt": "Diagramm-Illustration (Dunkelmodus)"
+    }
+  },
+  "fr": {
+    "title": "Privé par conception. Sécurisé par défaut.",
+    "buttonText": "Essayez LegalWeave aujourd'hui",
+    "trialInfo": "Nous avons conçu LegalWeave pour vous offrir la puissance de l'IA sans les risques. Nous appliquons une politique de conservation nulle des données (Zero Data Retention) et n'utilisons jamais les données clients pour l'entraînement. Vos informations sont votre propriété.",
+    "chartImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/security.webp",
+      "alt": "Illustration de graphiques",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/template/security-dark.webp",
+      "darkAlt": "Illustration de graphiques (mode sombre)"
+    }
+  },
+  "it": {
+    "title": "Privato per progettazione. Sicuro per impostazione predefinita.",
+    "buttonText": "Prova LegalWeave oggi",
+    "trialInfo": "Abbiamo progettato LegalWeave per darti la potenza dell'AI senza i rischi. Operiamo con una politica di Zero Data Retention e non usiamo mai i dati dei clienti per l'addestramento. Le tue informazioni sono di tua proprietà.",
+    "chartImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/security.webp",
+      "alt": "Illustrazione grafici",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/template/security-dark.webp",
+      "darkAlt": "Illustrazione grafici (modalità scura)"
+    }
+  },
+  "pt": {
+    "title": "Privado por design. Seguro por defeito.",
+    "buttonText": "Experimente o LegalWeave hoje",
+    "trialInfo": "Concebemos o LegalWeave para lhe dar o poder da IA sem os riscos. Operamos com uma política de Retenção Zero de Dados (Zero Data Retention) e nunca utilizamos dados de clientes para treino. A sua informação é sua propriedade.",
+    "chartImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/security.webp",
+      "alt": "Ilustração de gráficos",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/template/security-dark.webp",
+      "darkAlt": "Ilustração de gráficos (modo escuro)"
+    }
+  }
+}

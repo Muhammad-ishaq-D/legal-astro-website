@@ -1,0 +1,158 @@
+{
+  "en": {
+    "title": "Trusted by legal teams worldwide",
+    "subtitle": "Trusted by lawyers and legal professionals who value speed, precision, and ease of use.",
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/review-logo/07.svg",
+        "alt": "G2 Reviews"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/review-logo/08.svg",
+        "alt": "Trustpilot"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/review-logo/09.svg",
+        "alt": "Capterra"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/review-logo/10.svg",
+        "alt": "Software Advice"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/review-logo/11.svg",
+        "alt": "GetApp"
+      }
+    ]
+  },
+  "uk": {
+    "title": "Довіряють юридичним командам по всьому світу",
+    "subtitle": "Довіряють юристи та правники, які цінують швидкість, точність та простоту використання.",
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/review-logo/07.svg",
+        "alt": "Відгуки G2"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/review-logo/08.svg",
+        "alt": "Trustpilot"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/review-logo/09.svg",
+        "alt": "Capterra"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/review-logo/10.svg",
+        "alt": "Software Advice"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/review-logo/11.svg",
+        "alt": "GetApp"
+      }
+    ]
+  },
+  "de": {
+    "title": "Vertraut von Rechtsteams weltweit",
+    "subtitle": "Vertraut von Anwälten und Juristen, die Geschwindigkeit, Präzision und Benutzerfreundlichkeit schätzen.",
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/review-logo/07.svg",
+        "alt": "G2 Bewertungen"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/review-logo/08.svg",
+        "alt": "Trustpilot"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/review-logo/09.svg",
+        "alt": "Capterra"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/review-logo/10.svg",
+        "alt": "Software Advice"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/review-logo/11.svg",
+        "alt": "GetApp"
+      }
+    ]
+  },
+  "fr": {
+    "title": "Approuvé par les équipes juridiques du monde entier",
+    "subtitle": "Approuvé par les avocats et les professionnels du droit qui valorisent la rapidité, la précision et la facilité d'utilisation.",
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/review-logo/07.svg",
+        "alt": "Avis G2"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/review-logo/08.svg",
+        "alt": "Trustpilot"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/review-logo/09.svg",
+        "alt": "Capterra"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/review-logo/10.svg",
+        "alt": "Software Advice"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/review-logo/11.svg",
+        "alt": "GetApp"
+      }
+    ]
+  },
+  "it": {
+    "title": "Scelto da team legali in tutto il mondo",
+    "subtitle": "Scelto da avvocati e professionisti legali che apprezzano velocità, precisione e facilità d'uso.",
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/review-logo/07.svg",
+        "alt": "Recensioni G2"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/review-logo/08.svg",
+        "alt": "Trustpilot"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/review-logo/09.svg",
+        "alt": "Capterra"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/review-logo/10.svg",
+        "alt": "Software Advice"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/review-logo/11.svg",
+        "alt": "GetApp"
+      }
+    ]
+  },
+  "pt": {
+    "title": "Confiado por equipes jurídicas em todo o mundo",
+    "subtitle": "Confiado por advogados e profissionais jurídicos que valorizam velocidade, precisão e facilidade de uso.",
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/review-logo/07.svg",
+        "alt": "Avaliações G2"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/review-logo/08.svg",
+        "alt": "Trustpilot"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/review-logo/09.svg",
+        "alt": "Capterra"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/review-logo/10.svg",
+        "alt": "Software Advice"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/review-logo/11.svg",
+        "alt": "GetApp"
+      }
+    ]
+  }
+}

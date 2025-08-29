@@ -1,0 +1,32 @@
+{
+  "en": {
+    "title": "AI tools for every workflow",
+    "subtitle": "Get AI to do the stuff you hate.",
+    "exploreButton": "Explore"
+  },
+  "uk": {
+    "title": "Інструменти ШІ для кожного робочого процесу",
+    "subtitle": "Дозвольте ШІ робити те, що ви ненавидите.",
+    "exploreButton": "Дослідити"
+  },
+  "fr": {
+    "title": "Outils d'IA pour chaque flux de travail",
+    "subtitle": "Laissez l'IA faire les tâches que vous détestez.",
+    "exploreButton": "Explorer"
+  },
+  "it": {
+    "title": "Strumenti IA per ogni flusso di lavoro",
+    "subtitle": "Lascia che l'IA faccia le cose che odi.",
+    "exploreButton": "Esplora"
+  },
+  "de": {
+    "title": "KI-Tools für jeden Workflow",
+    "subtitle": "Lassen Sie KI die Dinge erledigen, die Sie hassen.",
+    "exploreButton": "Entdecken"
+  },
+  "pt": {
+    "title": "Ferramentas de IA para cada fluxo de trabalho",
+    "subtitle": "Deixe a IA fazer as coisas que você odeia.",
+    "exploreButton": "Explorar"
+  }
+}

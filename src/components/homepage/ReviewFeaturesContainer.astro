@@ -1,0 +1,32 @@
+---
+import ReviewFeatures from "./ReviewFeatures.astro";
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/homepage/reviewFeaturesContainer.json";
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+---
+
+<div
+  id="key_features"
+  class="key-features section panel overflow-hidden bg-gray-900 uc-dark"
+>
+  <div class="section-outer panel py-6 xl:py-9 dark:bg-gray-800">
+    <div class="container sm:max-w-md lg:max-w-lg">
+      <div class="section-inner panel">
+        <div class="panel vstack gap-4 sm:gap-6 xl:gap-8">
+          <h2
+            class="title h3 lg:h2 xl:h1 m-0 text-center max-w-550px mx-auto"
+            data-anime="onview: -100; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: 250;"
+            set:html={translation.title}
+          />
+
+          <ReviewFeatures />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

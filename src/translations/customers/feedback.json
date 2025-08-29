@@ -1,0 +1,92 @@
+{
+  "en": {
+    "testimonial": "Our team was spending far too much time on routine contract drafting and review. LegalWeave's platform streamlined this entire process, freeing up our attorneys to focus on complex strategy and client service.",
+    "name": "David Chen",
+    "position": "Managing Partner, Sterling Law Group",
+    "seeAllFeedbacks": "See all testimonials",
+    "brandImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/brands/13.svg",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/en/brands/brand-07-dark.svg",
+      "alt": "Sterling Law Group"
+    },
+    "featuredImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/common/login.webp",
+      "alt": "David Chen from Sterling Law Group"
+    }
+  },
+  "uk": {
+    "testimonial": "Наша команда витрачала занадто багато часу на рутинну підготовку та перевірку договорів. Платформа LegalWeave оптимізувала весь цей процес, вивільнивши час наших юристів для роботи над складними стратегіями та клієнтами.",
+    "name": "Андрій Коваленко",
+    "position": "Керуючий партнер, ЮФ 'Правовий Альянс'",
+    "seeAllFeedbacks": "Переглянути всі відгуки",
+    "brandImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/uk/brands/2.svg",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/uk/brands/brand-07-dark.svg",
+      "alt": "ЮФ 'Правовий Альянс'"
+    },
+    "featuredImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/common/login.webp",
+      "alt": "Андрій Коваленко з ЮФ 'Правовий Альянс'"
+    }
+  },
+  "de": {
+    "testimonial": "Unser Team verbrachte viel zu viel Zeit mit der routinemäßigen Vertragsgestaltung und -prüfung. Die Plattform von LegalWeave hat diesen gesamten Prozess optimiert und unseren Anwälten ermöglicht, sich auf komplexe Strategien und die Mandantenbetreuung zu konzentrieren.",
+    "name": "Dr. Markus Weber",
+    "position": "Managing Partner, Kanzlei Weber & Partner",
+    "seeAllFeedbacks": "Alle Erfahrungsberichte ansehen",
+    "brandImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/de/brands/1.svg",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/de/brands/brand-07-dark.svg",
+      "alt": "Kanzlei Weber & Partner"
+    },
+    "featuredImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/common/login.webp",
+      "alt": "Dr. Markus Weber von Kanzlei Weber & Partner"
+    }
+  },
+  "fr": {
+    "testimonial": "Notre équipe passait beaucoup trop de temps sur la rédaction et la révision de contrats de routine. La plateforme LegalWeave a rationalisé tout ce processus, permettant à nos avocats de se concentrer sur la stratégie complexe et le service client.",
+    "name": "Jean-Luc Moreau",
+    "position": "Associé Gérant, Cabinet Moreau & Dubois",
+    "seeAllFeedbacks": "Voir tous les témoignages",
+    "brandImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/fr/brands/13.svg",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/fr/brands/brand-07-dark.svg",
+      "alt": "Cabinet Moreau & Dubois"
+    },
+    "featuredImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/common/login.webp",
+      "alt": "Jean-Luc Moreau du Cabinet Moreau & Dubois"
+    }
+  },
+  "it": {
+    "testimonial": "Il nostro team dedicava troppo tempo alla redazione e revisione di contratti di routine. La piattaforma LegalWeave ha ottimizzato l'intero processo, permettendo ai nostri avvocati di concentrarsi sulla strategia e sul servizio al cliente.",
+    "name": "Giovanni Rossi",
+    "position": "Managing Partner, Studio Legale Rossi & Associati",
+    "seeAllFeedbacks": "Vedi tutte le testimonianze",
+    "brandImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/it/brands/6.svg",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/it/brands/brand-07-dark.svg",
+      "alt": "Studio Legale Bianchi"
+    },
+    "featuredImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/common/login.webp",
+      "alt": "Giovanni Rossi dello Studio Legale Bianchi"
+    }
+  },
+  "pt": {
+    "testimonial": "A nossa equipa passava demasiado tempo na redação e revisão de contratos de rotina. A plataforma da LegalWeave otimizou todo este processo, libertando os nossos advogados para se focarem na estratégia e no serviço ao cliente.",
+    "name": "João Ferreira",
+    "position": "Sócio-Gerente, Ferreira & Associados",
+    "seeAllFeedbacks": "Ver todos os depoimentos",
+    "brandImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/pt/brands/1.svg",
+      "darkSrc": "https://siteimages.b-cdn.net/ai/images/pt/brands/brand-07-dark.svg",
+      "alt": "Ferreira Lima"
+    },
+    "featuredImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/common/login.webp",
+      "alt": "João Ferreira da Ferreira Lima"
+    }
+  }
+}

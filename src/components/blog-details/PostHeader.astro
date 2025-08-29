@@ -1,0 +1,28 @@
+---
+const { title, image, imageAlt } = Astro.props;
+---
+
+<header class="container max-w-xl">
+  <div class="post-header">
+    <div class="panel vstack gap-4 md:gap-6 xl:gap-8 text-center">
+      <div
+        class="panel vstack items-center max-w-400px sm:max-w-500px xl:max-w-md mx-auto gap-2 md:gap-3"
+      >
+        <h1 class="h4 sm:h2 lg:h1 xl:display-6">
+          {title}
+        </h1>
+      </div>
+      <figure class="featured-image m-0">
+        <figure
+          class="featured-image m-0 rounded ratio ratio-2x1 rounded uc-transition-toggle overflow-hidden"
+        >
+          <img
+            class="media-cover image uc-transition-scale-up uc-transition-opaque"
+            src={image}
+            alt={imageAlt}
+          />
+        </figure>
+      </figure>
+    </div>
+  </div>
+</header>

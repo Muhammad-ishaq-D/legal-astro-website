@@ -1,0 +1,76 @@
+{
+  "en": {
+    "title": "Schedule your 15-minute demo now",
+    "firstNamePlaceholder": "First name*",
+    "lastNamePlaceholder": "Last name*",
+    "emailPlaceholder": "Your email*",
+    "phonePlaceholder": "Phone number*",
+    "companyPlaceholder": "Company name*",
+    "submitButton": "Schedule my demo",
+    "description": "We'll tailor your demo to your immediate needs and answer all your questions. Get ready to see how it works!",
+    "thankYouTitle": "Thank you!",
+    "thankYouMessage": "We've received your request and will get in touch with you soon."
+  },
+
+  "uk": {
+    "title": "Заплануйте 15-хвилинну демонстрацію зараз",
+    "firstNamePlaceholder": "Ім'я*",
+    "lastNamePlaceholder": "Прізвище*",
+    "emailPlaceholder": "Ваш e-mail*",
+    "phonePlaceholder": "Номер телефону*",
+    "companyPlaceholder": "Назва компанії*",
+    "submitButton": "Запланувати демо",
+    "description": "Ми адаптуємо демонстрацію під ваші потреби та відповімо на всі ваші запитання. Готуйтеся побачити, як це працює!",
+    "thankYouTitle": "Дякуємо!",
+    "thankYouMessage": "Ми отримали ваш запит і незабаром зв'яжемося з вами."
+  },
+  "fr": {
+    "title": "Planifiez votre démo de 15 minutes maintenant",
+    "firstNamePlaceholder": "Prénom*",
+    "lastNamePlaceholder": "Nom*",
+    "emailPlaceholder": "Votre e-mail*",
+    "phonePlaceholder": "Numéro de téléphone*",
+    "companyPlaceholder": "Nom de l'entreprise*",
+    "submitButton": "Planifier ma démo",
+    "description": "Nous adapterons la démo à vos besoins immédiats et répondrons à toutes vos questions. Préparez-vous à voir comment cela fonctionne !",
+    "thankYouTitle": "Merci !",
+    "thankYouMessage": "Nous avons reçu votre demande et nous vous contacterons bientôt."
+  },
+
+  "it": {
+    "title": "Prenota ora la tua demo di 15 minuti",
+    "firstNamePlaceholder": "Nome*",
+    "lastNamePlaceholder": "Cognome*",
+    "emailPlaceholder": "La tua email*",
+    "phonePlaceholder": "Numero di telefono*",
+    "companyPlaceholder": "Nome azienda*",
+    "submitButton": "Prenota la mia demo",
+    "description": "Personalizzeremo la demo in base alle tue esigenze e risponderemo a tutte le tue domande. Preparati a vedere come funziona!",
+    "thankYouTitle": "Grazie!",
+    "thankYouMessage": "Abbiamo ricevuto la tua richiesta e ti contatteremo presto."
+  },
+  "de": {
+    "title": "Vereinbaren Sie jetzt Ihre 15-minütige Demo",
+    "firstNamePlaceholder": "Vorname*",
+    "lastNamePlaceholder": "Nachname*",
+    "emailPlaceholder": "Ihre E-Mail*",
+    "phonePlaceholder": "Telefonnummer*",
+    "companyPlaceholder": "Firmenname*",
+    "submitButton": "Demo vereinbaren",
+    "description": "Wir passen die Demo an Ihre Bedürfnisse an und beantworten all Ihre Fragen. Sehen Sie, wie es funktioniert!",
+    "thankYouTitle": "Vielen Dank!",
+    "thankYouMessage": "Wir haben Ihre Anfrage erhalten und werden uns in Kürze mit Ihnen in Verbindung setzen."
+  },
+  "pt": {
+    "title": "Agende sua demonstração de 15 minutos agora",
+    "firstNamePlaceholder": "Nome*",
+    "lastNamePlaceholder": "Sobrenome*",
+    "emailPlaceholder": "Seu e-mail*",
+    "phonePlaceholder": "Número de telefone*",
+    "companyPlaceholder": "Nome da empresa*",
+    "submitButton": "Agendar minha demo",
+    "description": "Vamos personalizar a demonstração para suas necessidades e responder a todas as suas perguntas. Prepare-se para ver como funciona!",
+    "thankYouTitle": "Obrigado!",
+    "thankYouMessage": "Recebemos sua solicitação e entraremos em contato em breve."
+  }
+}

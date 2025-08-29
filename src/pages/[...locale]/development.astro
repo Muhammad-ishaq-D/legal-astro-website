@@ -1,0 +1,23 @@
+---
+import Layout from "@layouts/Layout.astro";
+
+import Hero from "@components/homepage-2/Hero.astro";
+import getTranslation from "@utils/getTranslation";
+import headTranslations from "@translations/homepage-2/head";
+
+export function getStaticPaths() {
+  return [undefined, "uk", "fr", "it", "de", "pt"].map((locale) => ({
+    params: { locale },
+  }));
+}
+
+const metadata = getTranslation(
+    headTranslations.metadata,
+  ),
+  twitter = getTranslation(
+    headTranslations.twitter,
+  );
+---
+<link rel="stylesheet" href="/css/hero_style.css" />
+
+<Hero />

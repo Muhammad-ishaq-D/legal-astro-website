@@ -1,0 +1,50 @@
+[
+  {
+    "en": {
+      "title": "Proposals",
+      "description": "Share Tools in minutes with pre-built, customizable templates.",
+      "icon": "unicon-document",
+      "link": "page-features.html"
+    },
+    "ar": {
+      "title": "المقترحات",
+      "description": "شارك الأدوات في دقائق مع قوالب مخصصة ومسبقة البناء."
+    },
+    "zh": {
+      "title": "提案",
+      "description": "使用预构建的可定制模板在几分钟内共享工具。"
+    }
+  },
+  {
+    "en": {
+      "title": "Quotes",
+      "description": "Find out in real time when they're opened, viewed and signed.",
+      "icon": "unicon-model",
+      "link": "page-features.html"
+    },
+    "ar": {
+      "title": "العروض",
+      "description": "اكتشف في الوقت الفعلي عند فتحها وعرضها وتوقيعها."
+    },
+    "zh": {
+      "title": "报价",
+      "description": "实时了解何时打开、查看和签署。"
+    }
+  },
+  {
+    "en": {
+      "title": "Contracts",
+      "description": "Use our native CRM integrations to pull customer data into your Tools fast.",
+      "icon": "unicon-task-approved",
+      "link": "page-features.html"
+    },
+    "ar": {
+      "title": "العقود",
+      "description": "استخدم تكاملات CRM الأصلية لسحب بيانات العملاء إلى أدواتك بسرعة."
+    },
+    "zh": {
+      "title": "合同",
+      "description": "使用我们的原生CRM集成快速将客户数据拉入您的工具。"
+    }
+  }
+]

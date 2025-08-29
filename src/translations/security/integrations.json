@@ -1,0 +1,326 @@
+[
+  {
+    "en": {
+      "name": "Document translation",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-slack.svg",
+      "description": "Translate and summarise any document."
+    },
+    "uk": {
+      "name": "Переклад документів",
+      "description": "Перекладайте та узагальнюйте будь-які документи."
+    },
+    "fr": {
+      "name": "Traduction de documents",
+      "description": "Traduisez et résumez n'importe quel document."
+    },
+    "it": {
+      "name": "Traduzione documenti",
+      "description": "Traduci e riassumi qualsiasi documento."
+    },
+    "de": {
+      "name": "Dokumentübersetzung",
+      "description": "Übersetzen und fassen Sie beliebige Dokumente zusammen."
+    },
+    "pt": {
+      "name": "Tradução de documentos",
+      "description": "Traduza e resuma qualquer documento."
+    }
+  },
+  {
+    "en": {
+      "name": "Convert to PDF",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-salesforce.svg",
+      "description": "Convert Word documents to editable PDFs."
+    },
+    "uk": {
+      "name": "Конвертувати в PDF",
+      "description": "Конвертуйте документи Word в редаговані PDF-файли."
+    },
+    "fr": {
+      "name": "Convertir en PDF",
+      "description": "Convertissez des documents Word en PDF modifiables."
+    },
+    "it": {
+      "name": "Converti in PDF",
+      "description": "Converti documenti Word in PDF modificabili."
+    },
+    "de": {
+      "name": "In PDF konvertieren",
+      "description": "Konvertieren Sie Word-Dokumente in bearbeitbare PDFs."
+    },
+    "pt": {
+      "name": "Converter para PDF",
+      "description": "Converta documentos do Word para PDFs editáveis."
+    }
+  },
+  {
+    "en": {
+      "name": "Summarize",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-stripe.svg",
+      "description": "Summarize email threads, documents, and agreements."
+    },
+    "uk": {
+      "name": "Узагальнити",
+      "description": "Узагальнюйте ланцюжки електронних листів, документи та угоди."
+    },
+    "fr": {
+      "name": "Résumer",
+      "description": "Résumez les fils de discussion d'e-mails, les documents et les accords."
+    },
+    "it": {
+      "name": "Riassumere",
+      "description": "Riassumi thread di email, documenti e accordi."
+    },
+    "de": {
+      "name": "Zusammenfassen",
+      "description": "Fassen Sie E-Mail-Threads, Dokumente und Vereinbarungen zusammen."
+    },
+    "pt": {
+      "name": "Resumir",
+      "description": "Resuma tópicos de e-mail, documentos e acordos."
+    }
+  },
+  {
+    "en": {
+      "name": "Convert to Word",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-paypal.svg",
+      "description": "Convert PDFs into editable Word documents."
+    },
+    "uk": {
+      "name": "Конвертувати в Word",
+      "description": "Конвертуйте PDF-файли в редаговані документи Word."
+    },
+    "fr": {
+      "name": "Convertir en Word",
+      "description": "Convertissez des PDF en documents Word modifiables."
+    },
+    "it": {
+      "name": "Converti in Word",
+      "description": "Converti PDF in documenti Word modificabili."
+    },
+    "de": {
+      "name": "In Word konvertieren",
+      "description": "Konvertieren Sie PDFs in bearbeitbare Word-Dokumente."
+    },
+    "pt": {
+      "name": "Converter para Word",
+      "description": "Converta PDFs em documentos editáveis do Word."
+    }
+  },
+  {
+    "en": {
+      "name": "Cover emails",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-hubspot.svg",
+      "description": "Draft cover emails in seconds."
+    },
+    "uk": {
+      "name": "Супровідні листи",
+      "description": "Складайте чернетки супровідних листів за лічені секунди."
+    },
+    "fr": {
+      "name": "E-mails de motivation",
+      "description": "Rédigez des e-mails de motivation en quelques secondes."
+    },
+    "it": {
+      "name": "Email di accompagnamento",
+      "description": "Prepara bozze di email di accompagnamento in pochi secondi."
+    },
+    "de": {
+      "name": "Anschreiben (E-Mail)",
+      "description": "Entwerfen Sie Anschreiben-E-Mails in Sekunden."
+    },
+    "pt": {
+      "name": "E-mails de apresentação",
+      "description": "Redija e-mails de apresentação em segundos."
+    }
+  },
+  {
+    "en": {
+      "name": "Compare docs",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-zapier.svg",
+      "description": "Compare any two agreements."
+    },
+    "uk": {
+      "name": "Порівняти документи",
+      "description": "Порівнюйте будь-які дві угоди."
+    },
+    "fr": {
+      "name": "Comparer des documents",
+      "description": "Comparez deux accords quelconques."
+    },
+    "it": {
+      "name": "Confronta documenti",
+      "description": "Confronta due accordi qualsiasi."
+    },
+    "de": {
+      "name": "Dokumente vergleichen",
+      "description": "Vergleichen Sie zwei beliebige Vereinbarungen."
+    },
+    "pt": {
+      "name": "Comparar documentos",
+      "description": "Compare quaisquer dois acordos."
+    }
+  },
+  {
+    "en": {
+      "name": "NDA reviews",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-slack.svg",
+      "description": "Give NDAs a first pass review."
+    },
+    "uk": {
+      "name": "Огляд NDA",
+      "description": "Здійснюйте первинний огляд угод про нерозголошення (NDA)."
+    },
+    "fr": {
+      "name": "Révisions d'NDA",
+      "description": "Effectuez une première révision des accords de non-divulgation (NDA)."
+    },
+    "it": {
+      "name": "Revisioni NDA",
+      "description": "Effettua una prima revisione degli accordi di non divulgazione (NDA)."
+    },
+    "de": {
+      "name": "NDA-Prüfungen",
+      "description": "Führen Sie eine Erstprüfung von Geheimhaltungsvereinbarungen (NDAs) durch."
+    },
+    "pt": {
+      "name": "Revisões de NDA",
+      "description": "Faça uma primeira revisão de acordos de confidencialidade (NDA)."
+    }
+  },
+  {
+    "en": {
+      "name": "Vendor agreement reviews",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-salesforce.svg",
+      "description": "Give vendor agreements a first pass review."
+    },
+    "uk": {
+      "name": "Огляд угод з постачальниками",
+      "description": "Здійснюйте первинний огляд угод з постачальниками."
+    },
+    "fr": {
+      "name": "Révisions d'accords fournisseurs",
+      "description": "Effectuez une première révision des accords fournisseurs."
+    },
+    "it": {
+      "name": "Revisioni accordi con fornitori",
+      "description": "Effettua una prima revisione degli accordi con i fornitori."
+    },
+    "de": {
+      "name": "Prüfungen von Lieferantenverträgen",
+      "description": "Führen Sie eine Erstprüfung von Lieferantenverträgen durch."
+    },
+    "pt": {
+      "name": "Revisões de acordos com fornecedores",
+      "description": "Faça uma primeira revisão de acordos com fornecedores."
+    }
+  },
+  {
+    "en": {
+      "name": "DPA reviews",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-stripe.svg",
+      "description": "Give DPAs a first pass review."
+    },
+    "uk": {
+      "name": "Огляд DPA",
+      "description": "Здійснюйте первинний огляд угод про обробку даних (DPA)."
+    },
+    "fr": {
+      "name": "Révisions de DPA",
+      "description": "Effectuez une première révision des accords de traitement des données (DPA)."
+    },
+    "it": {
+      "name": "Revisioni DPA",
+      "description": "Effettua una prima revisione degli accordi sul trattamento dei dati (DPA)."
+    },
+    "de": {
+      "name": "DPA-Prüfungen",
+      "description": "Führen Sie eine Erstprüfung von Datenverarbeitungsvereinbarungen (DPAs) durch."
+    },
+    "pt": {
+      "name": "Revisões de DPA",
+      "description": "Faça uma primeira revisão de acordos de processamento de dados (DPA)."
+    }
+  },
+  {
+    "en": {
+      "name": "Review privacy policies",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-paypal.svg",
+      "description": "Upload or link to any privacy policies you need reviewed."
+    },
+    "uk": {
+      "name": "Огляд політик конфіденційності",
+      "description": "Завантажте або надайте посилання на будь-які політики конфіденційності, які потребують огляду."
+    },
+    "fr": {
+      "name": "Révision des politiques de confidentialité",
+      "description": "Téléchargez ou liez les politiques de confidentialité que vous souhaitez faire réviser."
+    },
+    "it": {
+      "name": "Revisione informative sulla privacy",
+      "description": "Carica o collega qualsiasi informativa sulla privacy che necessita di revisione."
+    },
+    "de": {
+      "name": "Datenschutzrichtlinien prüfen",
+      "description": "Laden Sie Datenschutzrichtlinien hoch oder verlinken Sie sie, die Sie überprüfen lassen möchten."
+    },
+    "pt": {
+      "name": "Revisar políticas de privacidade",
+      "description": "Carregue ou crie um link para quaisquer políticas de privacidade que precise revisar."
+    }
+  },
+  {
+    "en": {
+      "name": "Grammar cleanup",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-hubspot.svg",
+      "description": "Leverage AI to ensure grammatical correctness."
+    },
+    "uk": {
+      "name": "Виправлення граматики",
+      "description": "Використовуйте ШІ для забезпечення граматичної правильності."
+    },
+    "fr": {
+      "name": "Correction grammaticale",
+      "description": "Utilisez l'IA pour garantir la correction grammaticale."
+    },
+    "it": {
+      "name": "Correzione grammaticale",
+      "description": "Sfrutta l'IA per garantire la correttezza grammaticale."
+    },
+    "de": {
+      "name": "Grammatikprüfung",
+      "description": "Nutzen Sie KI, um die grammatikalische Korrektheit sicherzustellen."
+    },
+    "pt": {
+      "name": "Limpeza gramatical",
+      "description": "Aproveite a IA para garantir a correção gramatical."
+    }
+  },
+  {
+    "en": {
+      "name": "Redact PII",
+      "icon": "https://siteimages.b-cdn.net/ai/images/template/tool-zapier.svg",
+      "description": "Coming soon."
+    },
+    "uk": {
+      "name": "Редагування PII",
+      "description": "Незабаром."
+    },
+    "fr": {
+      "name": "Rédaction des PII",
+      "description": "Bientôt disponible."
+    },
+    "it": {
+      "name": "Redazione PII",
+      "description": "Prossimamente."
+    },
+    "de": {
+      "name": "PII schwärzen",
+      "description": "Demnächst verfügbar."
+    },
+    "pt": {
+      "name": "Redigir PII",
+      "description": "Em breve."
+    }
+  }
+]

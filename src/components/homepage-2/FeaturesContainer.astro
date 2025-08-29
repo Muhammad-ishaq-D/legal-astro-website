@@ -1,0 +1,16 @@
+---
+import Features from "@components/shared/Features.astro";
+import getTranslation from "@utils/getTranslation";
+
+const { features } = Astro.props;
+---
+
+<div id="main_features" class="main-features section panel overflow-hidden">
+  <div class="section-outer panel py-4 md:py-6 xl:py-9">
+    <div class="container sm:max-w-lg xl:max-w-xl">
+      <div class="section-inner panel">
+        <Features {features} />
+      </div>
+    </div>
+  </div>
+</div>

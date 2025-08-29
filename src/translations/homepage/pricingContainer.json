@@ -1,0 +1,20 @@
+{
+  "en": {
+    "sectionLabel": "Pricing",
+    "title": "Simple, scalable pricing.",
+    "description": "No extra charges. No hidden fees.",
+    "disclaimer": "Prices exclude any applicable taxes."
+  },
+  "ar": {
+    "sectionLabel": "الأسعار",
+    "title": "أسعار بسيطة وقابلة للتطوير.",
+    "description": "لا توجد رسوم إضافية. لا توجد رسوم مخفية.",
+    "disclaimer": "الأسعار لا تشمل أي ضرائب قابلة للتطبيق."
+  },
+  "zh": {
+    "sectionLabel": "定价",
+    "title": "简单、可扩展的定价。",
+    "description": "无额外费用。无隐藏费用。",
+    "disclaimer": "价格不包括任何适用税费。"
+  }
+}

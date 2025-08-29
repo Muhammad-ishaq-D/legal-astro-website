@@ -1,0 +1,29 @@
+{
+  "en": {
+    "title": "Tools that cover<br /><span class='text-primary dark:text-secondary'>all aspects</span> of your growing business.",
+    "description": "Say goodbye to the hassle of managing multiple software and tools for different tasks. LegalWeave offers a comprehensive suite of tools that cover all aspects of your business.",
+    "emailPlaceholder": "Your email..",
+    "buttonText": "Try it out for free",
+    "buttonTextMobile": "Sign up",
+    "privacyPolicy": "We care about your data in our <a href='page-privacy.html' class='uc-link text-underline dark:text-secondary'>privacy policy</a>.",
+    "emailError": "Please enter a valid email address"
+  },
+  "ar": {
+    "title": "أدوات تغطي<br /><span class='text-primary dark:text-secondary'>جميع جوانب</span> عملك المتنامي.",
+    "description": "وداعًا للمتاعب في إدارة برامج وأدوات متعددة لمهام مختلفة. تقدم LegalWeave مجموعة شاملة من الأدوات التي تغطي جميع جوانب عملك.",
+    "emailPlaceholder": "بريدك الإلكتروني..",
+    "buttonText": "جربه مجانًا",
+    "buttonTextMobile": "سجل الآن",
+    "privacyPolicy": "نحن نهتم ببياناتك في <a href='page-privacy.html' class='uc-link text-underline dark:text-secondary'>سياسة الخصوصية</a> الخاصة بنا.",
+    "emailError": "الرجاء إدخال عنوان بريد إلكتروني صحيح"
+  },
+  "zh": {
+    "title": "涵盖您不断发展的业务的<br /><span class='text-primary dark:text-secondary'>各个方面</span>的工具。",
+    "description": "告别管理多个软件和工具以完成不同任务的麻烦。LegalWeave 提供了一套全面的工具，涵盖您业务的各个方面。",
+    "emailPlaceholder": "您的电子邮件..",
+    "buttonText": "免费试用",
+    "buttonTextMobile": "注册",
+    "privacyPolicy": "我们关心您的数据，详见我们的<a href='page-privacy.html' class='uc-link text-underline dark:text-secondary'>隐私政策</a>。",
+    "emailError": "请输入有效的电子邮件地址"
+  }
+}

@@ -1,0 +1,92 @@
+---
+import Layout from "@layouts/Layout.astro";
+import Wrapper from "@components/blog-details/Wrapper.astro";
+
+import getTranslation from "@utils/getTranslation";
+import blogsData from "@translations/blog/blogs.json";
+
+export function getStaticPaths() {
+  const locales = [undefined, "uk", "de", "fr", "it", "pt"];
+  const paths = [];
+
+  // Generate paths for all blog articles in all locales
+  for (const blog of blogsData) {
+    for (const locale of locales) {
+      const localeKey = locale || "en";
+      if (blog[localeKey] && blog[localeKey].slug) {
+        paths.push({
+          params: {
+            locale: locale,
+            slug: blog[localeKey].slug,
+          },
+          props: {
+            articleId: blog[localeKey].id,
+          },
+        });
+      }
+    }
+  }
+
+  return paths;
+}
+
+const { slug } = Astro.params;
+const { articleId } = Astro.props;
+
+// Find the current article data from blogs.json
+const currentLocale = Astro.currentLocale || "en";
+const currentBlog = blogsData.find((blog) => {
+  const localeData = blog[currentLocale];
+  return localeData && localeData.slug === slug;
+});
+
+if (!currentBlog) {
+  throw new Error(`Blog article not found for slug: ${slug}`);
+}
+
+// Dynamically import the translation files based on article ID
+const headTranslations = await import(
+  `@translations/blog-details/article-${articleId}/head.ts`
+).then((module) => module.default);
+const blogDetailsTranslations = await import(
+  `@translations/blog-details/article-${articleId}/blogDetails.js`
+).then((module) => module.default);
+const postAuthorTranslations = await import(
+  `@translations/blog-details/article-${articleId}/postAuthor.json`
+);
+const prevNextArticlesTranslations = await import(
+  `@translations/blog-details/article-${articleId}/prevNextArticles.json`
+);
+const relatedPostsTranslations = await import(
+  `@translations/blog-details/article-${articleId}/relatedPosts.json`
+);
+const socialLinksTranslations = await import(
+  `@translations/blog-details/article-${articleId}/socialLinks.json`
+);
+
+const metadata = getTranslation(
+    headTranslations.metadata,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  ),
+  opengraph = getTranslation(
+    headTranslations.opengraph,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  ),
+  twitter = getTranslation(
+    headTranslations.twitter,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  );
+---
+
+<Layout {...metadata} opengraph={{ ...opengraph }} twitter={{ ...twitter }}>
+  <Wrapper
+    blogDetailsTranslations={blogDetailsTranslations}
+    postAuthorTranslations={postAuthorTranslations}
+    prevNextArticlesTranslations={prevNextArticlesTranslations}
+    relatedPostsTranslations={relatedPostsTranslations}
+    socialLinksTranslations={socialLinksTranslations}
+  />
+</Layout>

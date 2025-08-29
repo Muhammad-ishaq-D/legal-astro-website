@@ -1,0 +1,206 @@
+
+> LegalWeave-astro@0.0.1 build
+> astro build
+19:22:03 [vite] Re-optimizing dependencies because vite config has changed
+19:22:04 [content] Syncing content
+19:22:04 [content] Synced content
+19:22:04 [types] Generated 225ms
+19:22:04 [build] output: "static"
+19:22:04 [build] mode: "static"
+19:22:04 [build] directory: D:\Project\test\legal-astro-website\dist\
+19:22:04 [build] Collecting build info...
+19:22:04 [build] ✓ Completed in 253ms.
+19:22:04 [build] Building static entrypoints...
+19:22:09 [vite] ✓ built in 4.33s
+19:22:09 [build] ✓ Completed in 4.41s.
+ building client (vite)
+19:22:09 [vite] ✓ 1 modules transformed.
+19:22:09 [vite] ✓ built in 43ms
+ generating static routes
+19:22:09 ▶ src/pages/[...locale]/404.astro
+19:22:09   ├─ /404.html (+15ms)
+19:22:09   ├─ /uk/404/index.html (+6ms)
+19:22:09   ├─ /pl/404/index.html (+11ms)
+19:22:09   ├─ /fr/404/index.html (+6ms)
+19:22:09   ├─ /es/404/index.html (+7ms)
+19:22:09   ├─ /it/404/index.html (+6ms)
+19:22:09   ├─ /de/404/index.html (+9ms)
+19:22:09   └─ /pt/404/index.html (+7ms)
+19:22:09 ▶ src/pages/[...locale]/blog/[slug].astro
+19:22:09   ├─ /blog/the-ai-playbook-for-faster-due-diligence/index.html (+17ms)
+19:22:09   ├─ /uk/blog/shi-pleibuk-dlia-shvydshoi-yurydychnoi-perevirky/index.html (+7ms)
+19:22:09   ├─ /de/blog/das-ki-playbook-fuer-eine-schnellere-due-diligence/index.html (+6ms)
+19:22:09   ├─ /fr/blog/le-playbook-ia-pour-audit-juridique-plus-rapide/index.html (+6ms)
+19:22:09   ├─ /it/blog/il-playbook-ai-per-una-due-diligence-piu-rapida/index.html (+4ms)
+19:22:09   ├─ /pt/blog/o-playbook-de-ia-para-auditoria-juridica-rapida/index.html (+5ms)
+19:22:09   ├─ /blog/writing-ai-prompts-that-get-results/index.html (+10ms)
+19:22:09   ├─ /uk/blog/posibnyk-dlia-yurysta-z-napysannia-efektyvnykh-shi-zapytiv/index.html (+4ms)
+19:22:09   ├─ /de/blog/leitfaden-fuer-anwaelte-ki-prompts-die-ergebnisse-liefern/index.html (+7ms)
+19:22:09   ├─ /fr/blog/guide-pour-avocats-rediger-des-prompts-ia-efficaces/index.html (+3ms)
+19:22:09   ├─ /it/blog/guida-per-avvocati-scrivere-prompt-ai-che-portano-risultati/index.html (+4ms)
+19:22:09   ├─ /pt/blog/guia-do-advogado-para-escrever-prompts-de-ia-com-resultados/index.html (+5ms)
+19:22:09   ├─ /blog/beyond-storage-your-intelligent-knowledge-base/index.html (+14ms)
+19:22:09   ├─ /uk/blog/bilshe-nizh-skhovyshche-vasha-intelektualna-baza-znan/index.html (+3ms)
+19:22:09   ├─ /de/blog/mehr-als-speicher-ihre-intelligente-wissensdatenbank/index.html (+4ms)
+19:22:09   ├─ /fr/blog/au-dela-du-stockage-votre-base-de-connaissances-intelligente/index.html (+3ms)
+19:22:09   ├─ /it/blog/oltre-l-archiviazione-la-tua-base-di-conoscenza-intelligente/index.html (+5ms)
+19:22:09   ├─ /pt/blog/alem-do-armazenamento-sua-base-de-conhecimento-inteligente/index.html (+3ms)
+19:22:09   ├─ /blog/is-ai-safe-for-client-data/index.html (+10ms)
+19:22:09   ├─ /uk/blog/chy-bezpechnyi-shi-dlia-klientskykh-danykh-analiz-bezpeky/index.html (+4ms)
+19:22:09   ├─ /de/blog/ist-ki-sicher-fuer-mandantendaten-eine-sicherheitsanalyse/index.html (+3ms)
+19:22:09   ├─ /fr/blog/l-ia-est-elle-sure-pour-les-donnees-clients-analyse-securite/index.html (+4ms)
+19:22:09   ├─ /it/blog/l-ai-e-sicura-per-i-dati-dei-clienti-un-analisi-della-sicurezza/index.html (+5ms)
+19:22:09   ├─ /pt/blog/a-ia-e-segura-para-dados-de-clientes-uma-analise-de-seguranca/index.html (+4ms)
+19:22:09   ├─ /blog/the-roi-of-a-unified-ai-platform/index.html (+9ms)
+19:22:09   ├─ /uk/blog/roi-yedynoi-shi-platformy/index.html (+5ms)
+19:22:09   ├─ /de/blog/der-roi-einer-vereinheitlichten-ki-plattform/index.html (+5ms)
+19:22:09   ├─ /fr/blog/le-roi-d-une-plateforme-ia-unifiee/index.html (+4ms)
+19:22:09   ├─ /it/blog/il-roi-di-una-piattaforma-ai-unificata/index.html (+3ms)
+19:22:09   ├─ /pt/blog/o-roi-de-uma-plataforma-de-ia-unificada/index.html (+3ms)
+19:22:09   ├─ /blog/5-ai-use-cases-to-boost-productivity/index.html (+11ms)
+19:22:09   ├─ /uk/blog/5-prykladiv-vykorystannia-shi-dlia-pidvyshchennia-produktyvnosti/index.html (+4ms)
+19:22:09   ├─ /de/blog/5-ki-anwendungsfaelle-zur-produktivitaetssteigerung/index.html (+3ms)
+19:22:09   ├─ /fr/blog/5-cas-d-usage-ia-pour-booster-votre-productivite/index.html (+3ms)
+19:22:09   ├─ /it/blog/5-casi-d-uso-dell-ai-per-aumentare-la-produttivita/index.html (+4ms)
+19:22:09   └─ /pt/blog/5-casos-de-uso-de-ia-para-aumentar-a-produtividade/index.html (+3ms)
+19:22:09 ▶ src/pages/[...locale]/blog.astro
+19:22:09   ├─ /blog/index.html (+9ms)
+19:22:09   ├─ /uk/blog/index.html (+3ms)
+19:22:09   ├─ /pl/blog/index.html (+3ms)
+19:22:09   ├─ /fr/blog/index.html (+3ms)
+19:22:09   ├─ /es/blog/index.html (+3ms)
+19:22:09   ├─ /it/blog/index.html (+3ms)
+19:22:09   ├─ /de/blog/index.html (+5ms)
+19:22:09   └─ /pt/blog/index.html (+5ms)
+19:22:09 ▶ src/pages/[...locale]/customers.astro
+19:22:09   ├─ /customers/index.html (+5ms)
+19:22:09   ├─ /uk/customers/index.html (+4ms)
+19:22:09   ├─ /pl/customers/index.html (+7ms)
+19:22:09   ├─ /fr/customers/index.html (+5ms)
+19:22:09   ├─ /es/customers/index.html (+4ms)
+19:22:09   ├─ /it/customers/index.html (+3ms)
+19:22:09   ├─ /de/customers/index.html (+3ms)
+19:22:09   └─ /pt/customers/index.html (+4ms)
+19:22:09 ▶ src/pages/[...locale]/homepage-2.astro
+19:22:09   ├─ /homepage-2/index.html (+6ms)
+19:22:09   ├─ /uk/homepage-2/index.html (+4ms)
+19:22:09   ├─ /pl/homepage-2/index.html (+4ms)
+19:22:09   ├─ /fr/homepage-2/index.html (+4ms)
+19:22:09   ├─ /es/homepage-2/index.html (+4ms)
+19:22:09   ├─ /it/homepage-2/index.html (+4ms)
+19:22:09   ├─ /de/homepage-2/index.html (+5ms)
+19:22:09   └─ /pt/homepage-2/index.html (+5ms)
+19:22:09 ▶ src/pages/[...locale]/pricing.astro
+19:22:09   ├─ /pricing/index.html (+6ms)
+19:22:09   ├─ /uk/pricing/index.html (+4ms)
+19:22:09   ├─ /pl/pricing/index.html (+3ms)
+19:22:09   ├─ /fr/pricing/index.html (+3ms)
+19:22:09   ├─ /es/pricing/index.html (+4ms)
+19:22:09   ├─ /it/pricing/index.html (+5ms)
+19:22:09   ├─ /de/pricing/index.html (+4ms)
+19:22:09   └─ /pt/pricing/index.html (+6ms)
+19:22:09 ▶ src/pages/[...locale]/pricing-2.astro
+19:22:09   ├─ /pricing-2/index.html (+7ms)
+19:22:09   ├─ /uk/pricing-2/index.html (+3ms)
+19:22:09   ├─ /pl/pricing-2/index.html (+5ms)
+19:22:09   ├─ /fr/pricing-2/index.html (+3ms)
+19:22:09   ├─ /es/pricing-2/index.html (+4ms)
+19:22:09   ├─ /it/pricing-2/index.html (+3ms)
+19:22:09   ├─ /de/pricing-2/index.html (+3ms)
+19:22:09   └─ /pt/pricing-2/index.html (+4ms)
+19:22:09 ▶ src/pages/[...locale]/privacy.astro
+19:22:09   ├─ /privacy/index.html (+7ms)
+19:22:09   ├─ /uk/privacy/index.html (+3ms)
+19:22:09   ├─ /pl/privacy/index.html (+3ms)
+19:22:09   ├─ /fr/privacy/index.html (+3ms)
+19:22:09   ├─ /es/privacy/index.html (+3ms)
+19:22:09   ├─ /it/privacy/index.html (+3ms)
+19:22:09   ├─ /de/privacy/index.html (+3ms)
+19:22:09   └─ /pt/privacy/index.html (+4ms)
+19:22:09 ▶ src/pages/[...locale]/products/assistant.astro
+19:22:09   ├─ /products/assistant/index.html (+5ms)
+19:22:09   ├─ /uk/products/assistant/index.html (+5ms)
+19:22:09   ├─ /pl/products/assistant/index.html (+4ms)
+19:22:09   ├─ /fr/products/assistant/index.html (+3ms)
+19:22:09   ├─ /es/products/assistant/index.html (+4ms)
+19:22:09   ├─ /it/products/assistant/index.html (+7ms)
+19:22:09   ├─ /de/products/assistant/index.html (+5ms)
+19:22:09   └─ /pt/products/assistant/index.html (+5ms)
+19:22:09 ▶ src/pages/[...locale]/products/drafting.astro
+19:22:09   ├─ /products/drafting/index.html (+5ms)
+19:22:09   ├─ /uk/products/drafting/index.html (+5ms)
+19:22:09   ├─ /pl/products/drafting/index.html (+6ms)
+19:22:09   ├─ /fr/products/drafting/index.html (+6ms)
+19:22:09   ├─ /es/products/drafting/index.html (+4ms)
+19:22:09   ├─ /it/products/drafting/index.html (+4ms)
+19:22:09   ├─ /de/products/drafting/index.html (+4ms)
+19:22:09   └─ /pt/products/drafting/index.html (+6ms)
+19:22:09 ▶ src/pages/[...locale]/products/ms-word-plugin.astro
+19:22:09   ├─ /products/ms-word-plugin/index.html (+4ms)
+19:22:09   ├─ /uk/products/ms-word-plugin/index.html (+4ms)
+19:22:09   ├─ /pl/products/ms-word-plugin/index.html (+3ms)
+19:22:09   ├─ /fr/products/ms-word-plugin/index.html (+4ms)
+19:22:09   ├─ /es/products/ms-word-plugin/index.html (+5ms)
+19:22:09   ├─ /it/products/ms-word-plugin/index.html (+3ms)
+19:22:09   ├─ /de/products/ms-word-plugin/index.html (+4ms)
+19:22:09   └─ /pt/products/ms-word-plugin/index.html (+3ms)
+19:22:09 ▶ src/pages/[...locale]/products/review.astro
+19:22:09   ├─ /products/review/index.html (+6ms)
+19:22:09   ├─ /uk/products/review/index.html (+3ms)
+19:22:09   ├─ /pl/products/review/index.html (+3ms)
+19:22:09   ├─ /fr/products/review/index.html (+3ms)
+19:22:09   ├─ /es/products/review/index.html (+3ms)
+19:22:09   ├─ /it/products/review/index.html (+5ms)
+19:22:09   ├─ /de/products/review/index.html (+5ms)
+19:22:09   └─ /pt/products/review/index.html (+3ms)
+19:22:09 ▶ src/pages/[...locale]/products/vault.astro
+19:22:09   ├─ /products/vault/index.html (+3ms)
+19:22:09   ├─ /uk/products/vault/index.html (+4ms)
+19:22:09   ├─ /pl/products/vault/index.html (+4ms)
+19:22:09   ├─ /fr/products/vault/index.html (+5ms)
+19:22:09   ├─ /es/products/vault/index.html (+3ms)
+19:22:09   ├─ /it/products/vault/index.html (+3ms)
+19:22:09   ├─ /de/products/vault/index.html (+3ms)
+19:22:09   └─ /pt/products/vault/index.html (+3ms)
+19:22:09 ▶ src/pages/[...locale]/security.astro
+19:22:09   ├─ /security/index.html (+3ms)
+19:22:09   ├─ /uk/security/index.html (+3ms)
+19:22:10   ├─ /pl/security/index.html (+3ms)
+19:22:10   ├─ /fr/security/index.html (+3ms)
+19:22:10   ├─ /es/security/index.html (+3ms)
+19:22:10   ├─ /it/security/index.html (+3ms)
+19:22:10   ├─ /de/security/index.html (+2ms)
+19:22:10   └─ /pt/security/index.html (+2ms)
+19:22:10 ▶ src/pages/[...locale]/terms.astro
+19:22:10   ├─ /terms/index.html (+5ms)
+19:22:10   ├─ /uk/terms/index.html (+4ms)
+19:22:10   ├─ /pl/terms/index.html (+3ms)
+19:22:10   ├─ /fr/terms/index.html (+7ms)
+19:22:10   ├─ /es/terms/index.html (+5ms)
+19:22:10   ├─ /it/terms/index.html (+6ms)
+19:22:10   ├─ /de/terms/index.html (+3ms)
+19:22:10   └─ /pt/terms/index.html (+6ms)
+19:22:10 ▶ src/pages/[...locale]/index.astro
+19:22:10   ├─ /index.html (+3ms)
+19:22:10   ├─ /uk/index.html (+7ms)
+19:22:10   ├─ /pl/index.html (+8ms)
+19:22:10   ├─ /fr/index.html (+4ms)
+19:22:10   ├─ /es/index.html (+3ms)
+19:22:10   ├─ /it/index.html (+4ms)
+19:22:10   ├─ /de/index.html (+4ms)
+19:22:10   └─ /pt/index.html (+3ms)
+19:22:10 ✓ Completed in 908ms.
+19:22:10 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+19:22:10 [astro-purgecss] 📦 Running in 'static' mode
+19:22:13 [build] Waiting for integration "astro-purgecss", hook "astro:build:done"...
+19:22:13 [astro-purgecss] Found 7 CSS files to process
+19:22:13 ▶ js\uni-core\css\uni-core.min.css
+19:22:13 ▶ js\uni-core\css\uni-core-bundle.min.css
+19:22:13 ▶ css\swiper-bundle.min.css
+19:22:13 ▶ css\magic-cursor.min.css
+19:22:13 ▶ css\unicons.min.css
+19:22:13 ▶ css\main.css
+19:22:13 ▶ css\prettify.min.css
+19:22:13 [astro-purgecss] 🎉 Purging completed successfully!
+19:22:13 [build] 156 page(s) built in 10.04s
+19:22:13 [build] Complete!

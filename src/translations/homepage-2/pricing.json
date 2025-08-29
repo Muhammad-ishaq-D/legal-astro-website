@@ -1,0 +1,326 @@
+[
+  {
+    "en": {
+      "name": "Professional plan",
+      "price": "$49",
+      "period": "/ mo",
+      "billing": "Billed annually.",
+      "icon": "unicon-sub-volume",
+      "buttonText": "Get started",
+      "isPopular": false,
+      "features": [
+        "Core AI Drafting & Review",
+        "AI Legal Assistant",
+        "Microsoft Word Plugin",
+        "Bulk Document Review",
+        "Personal Knowledge Library (50 GB storage)",
+        "Standard Playbook Access",
+        "Up to 3 users"
+      ]
+    },
+    "uk": {
+      "name": "Тариф Professional",
+      "price": "999",
+      "period": " ₴/міс",
+      "billing": "При оплаті за рік.",
+      "icon": "unicon-sub-volume",
+      "buttonText": "Почати",
+      "isPopular": false,
+      "features": [
+        "Базове створення та аналіз документів",
+        "Юридичний ШІ-асистент",
+        "Плагін для Microsoft Word",
+        "Груповий аналіз документів",
+        "Особиста база знань (50 ГБ)",
+        "Стандартний доступ до плейбуків",
+        "До 3 користувачів"
+      ]
+    },
+    "de": {
+      "name": "Professional-Paket",
+      "price": "€49",
+      "period": "/ Monat",
+      "billing": "Jährliche Abrechnung.",
+      "icon": "unicon-sub-volume",
+      "buttonText": "Jetzt starten",
+      "isPopular": false,
+      "features": [
+        "KI-Entwurf & Überprüfung",
+        "KI-Rechtsassistent",
+        "Microsoft Word Plugin",
+        "Massenprüfung von Dokumenten",
+        "Persönliche Wissensbibliothek (50 GB)",
+        "Standard-Playbook-Zugang",
+        "Bis zu 3 Benutzer"
+      ]
+    },
+    "fr": {
+      "name": "Plan Professionnel",
+      "price": "€49",
+      "period": "/ mois",
+      "billing": "Facturé annuellement.",
+      "icon": "unicon-sub-volume",
+      "buttonText": "Commencer",
+      "isPopular": false,
+      "features": [
+        "Rédaction et analyse IA de base",
+        "Assistant juridique IA",
+        "Plugin Microsoft Word",
+        "Analyse de documents en masse",
+        "Bibliothèque de connaissances personnelle (50 Go)",
+        "Accès aux playbooks standards",
+        "Jusqu'à 3 utilisateurs"
+      ]
+    },
+    "it": {
+      "name": "Piano Professional",
+      "price": "€49",
+      "period": "/ mese",
+      "billing": "Fatturazione annuale.",
+      "icon": "unicon-sub-volume",
+      "buttonText": "Inizia ora",
+      "isPopular": false,
+      "features": [
+        "Redazione e revisione AI di base",
+        "Assistente legale AI",
+        "Plugin per Microsoft Word",
+        "Revisione massiva di documenti",
+        "Libreria di conoscenze personale (50 GB)",
+        "Accesso ai playbook standard",
+        "Fino a 3 utenti"
+      ]
+    },
+    "pt": {
+      "name": "Plano Profissional",
+      "price": "R$199",
+      "period": "/ mês",
+      "billing": "Cobrado anualmente.",
+      "icon": "unicon-sub-volume",
+      "buttonText": "Começar",
+      "isPopular": false,
+      "features": [
+        "Redação e revisão essenciais com IA",
+        "Assistente Jurídico de IA",
+        "Plugin para Microsoft Word",
+        "Revisão de documentos em massa",
+        "Biblioteca de conhecimento pessoal (50 GB)",
+        "Acesso a playbooks padrão",
+        "Até 3 utilizadores"
+      ]
+    }
+  },
+  {
+    "en": {
+      "name": "Team plan",
+      "price": "$79",
+      "period": "/ mo",
+      "billing": "Billed annually.",
+      "icon": "unicon-course",
+      "buttonText": "Start a free trial",
+      "isPopular": true,
+      "features": [
+        "Everything in <b>Professional</b>, plus:",
+        "<b>Real-time Co-editing & Collaboration</b>",
+        "<b>Shared Team Workspaces & Playbooks</b>",
+        "Unlimited Bulk Document Review",
+        "Shared Knowledge Library (200 GB storage)",
+        "Priority Email & Chat Support",
+        "Up to 10 users"
+      ]
+    },
+    "uk": {
+      "name": "Тариф Team",
+      "price": "1499",
+      "period": " ₴/міс",
+      "billing": "При оплаті за рік.",
+      "icon": "unicon-course",
+      "buttonText": "Почати безкоштовну версію",
+      "isPopular": true,
+      "features": [
+        "Все з тарифу <b>Professional</b>, плюс:",
+        "<b>Спільне редагування в реальному часі</b>",
+        "<b>Спільні робочі простори та плейбуки</b>",
+        "Безлімітний груповий аналіз",
+        "Спільна база знань (200 ГБ)",
+        "Пріоритетна підтримка",
+        "До 10 користувачів"
+      ]
+    },
+    "de": {
+      "name": "Team-Paket",
+      "price": "€79",
+      "period": "/ Monat",
+      "billing": "Jährliche Abrechnung.",
+      "icon": "unicon-course",
+      "buttonText": "Kostenlos testen",
+      "isPopular": true,
+      "features": [
+        "Alles aus <b>Professional</b>, plus:",
+        "<b>Echtzeit-Bearbeitung & Kollaboration</b>",
+        "<b>Geteilte Team-Workspaces & Playbooks</b>",
+        "Unbegrenzte Massenprüfung",
+        "Geteilte Wissensbibliothek (200 GB)",
+        "Priorisierter Support",
+        "Bis zu 10 Benutzer"
+      ]
+    },
+    "fr": {
+      "name": "Plan Équipe",
+      "price": "€79",
+      "period": "/ mois",
+      "billing": "Facturé annuellement.",
+      "icon": "unicon-course",
+      "buttonText": "Commencer l'essai gratuit",
+      "isPopular": true,
+      "features": [
+        "Tout du plan <b>Professionnel</b>, plus :",
+        "<b>Co-édition et collaboration en temps réel</b>",
+        "<b>Espaces de travail et playbooks partagés</b>",
+        "Analyse en masse illimitée",
+        "Bibliothèque de connaissances partagée (200 Go)",
+        "Support prioritaire",
+        "Jusqu'à 10 utilisateurs"
+      ]
+    },
+    "it": {
+      "name": "Piano Team",
+      "price": "€79",
+      "period": "/ mese",
+      "billing": "Fatturazione annuale.",
+      "icon": "unicon-course",
+      "buttonText": "Inizia la prova gratuita",
+      "isPopular": true,
+      "features": [
+        "Tutto del piano <b>Professional</b>, più:",
+        "<b>Co-editing e collaborazione in tempo reale</b>",
+        "<b>Aree di lavoro e playbook condivisi</b>",
+        "Revisione massiva illimitata",
+        "Libreria di conoscenze condivisa (200 GB)",
+        "Supporto prioritario",
+        "Fino a 10 utenti"
+      ]
+    },
+    "pt": {
+      "name": "Plano de Equipa",
+      "price": "R$299",
+      "period": "/ mês",
+      "billing": "Cobrado anualmente.",
+      "icon": "unicon-course",
+      "buttonText": "Iniciar teste grátis",
+      "isPopular": true,
+      "features": [
+        "Tudo do plano <b>Profissional</b>, e mais:",
+        "<b>Coedição e colaboração em tempo real</b>",
+        "<b>Playbooks e espaços de trabalho de equipa</b>",
+        "Revisão em massa ilimitada",
+        "Biblioteca de conhecimento partilhada (200 GB)",
+        "Suporte prioritário",
+        "Até 10 utilizadores"
+      ]
+    }
+  },
+  {
+    "en": {
+      "name": "Enterprise plan",
+      "price": "$199",
+      "period": "/ mo",
+      "billing": "Billed annually.",
+      "icon": "unicon-building",
+      "buttonText": "Book a demo",
+      "isPopular": false,
+      "features": [
+        "Everything in <b>Team</b>, plus:",
+        "<b>SSO & Advanced User Roles</b>",
+        "Unlimited Storage & Usage",
+        "<b>Dedicated Account Manager & Onboarding</b>",
+        "Custom Integrations & API Access",
+        "Unlimited users"
+      ]
+    },
+    "uk": {
+      "name": "Тариф Enterprise",
+      "price": "1999",
+      "period": " ₴/міс",
+      "billing": "При оплаті за рік.",
+      "icon": "unicon-building",
+      "buttonText": "Замовити демо",
+      "isPopular": false,
+      "features": [
+        "Все з тарифу <b>Team</b>, плюс:",
+        "<b>SSO та розширені ролі користувачів</b>",
+        "Безлімітне сховище",
+        "<b>Персональний менеджер та онбординг</b>",
+        "Кастомні інтеграції та API",
+        "Безліміт користувачів"
+      ]
+    },
+    "de": {
+      "name": "Enterprise-Paket",
+      "price": "€199",
+      "period": "/ Monat",
+      "billing": "Jährliche Abrechnung.",
+      "icon": "unicon-building",
+      "buttonText": "Demo buchen",
+      "isPopular": false,
+      "features": [
+        "Alles aus <b>Team</b>, plus:",
+        "<b>SSO & erweiterte Benutzerrollen</b>",
+        "Unbegrenzter Speicherplatz",
+        "<b>Dedizierter Account Manager & Onboarding</b>",
+        "Benutzerdefinierte Integrationen & API-Zugang",
+        "Unbegrenzte Benutzer"
+      ]
+    },
+    "fr": {
+      "name": "Plan Entreprise",
+      "price": "€199",
+      "period": "/ mois",
+      "billing": "Facturé annuellement.",
+      "icon": "unicon-building",
+      "buttonText": "Réserver une démo",
+      "isPopular": false,
+      "features": [
+        "Tout du plan <b>Équipe</b>, plus :",
+        "<b>SSO et rôles utilisateurs avancés</b>",
+        "Stockage et utilisation illimités",
+        "<b>Gestionnaire de compte dédié et onboarding</b>",
+        "Intégrations personnalisées et accès API",
+        "Utilisateurs illimités"
+      ]
+    },
+    "it": {
+      "name": "Piano Enterprise",
+      "price": "€199",
+      "period": "/ mese",
+      "billing": "Fatturazione annuale.",
+      "icon": "unicon-building",
+      "buttonText": "Prenota una demo",
+      "isPopular": false,
+      "features": [
+        "Tutto del piano <b>Team</b>, più:",
+        "<b>SSO e ruoli utente avanzati</b>",
+        "Archiviazione e utilizzo illimitati",
+        "<b>Account manager dedicato e onboarding</b>",
+        "Integrazioni personalizzate e accesso API",
+        "Utenti illimitati"
+      ]
+    },
+    "pt": {
+      "name": "Plano Empresarial",
+      "price": "R$799",
+      "period": "/ mês",
+      "billing": "Cobrado anualmente.",
+      "icon": "unicon-building",
+      "buttonText": "Agendar uma demonstração",
+      "isPopular": false,
+      "features": [
+        "Tudo do plano de <b>Equipa</b>, e mais:",
+        "<b>SSO e funções de utilizador avançadas</b>",
+        "Armazenamento e uso ilimitados",
+        "<b>Gestor de conta dedicado e onboarding</b>",
+        "Integrações personalizadas e acesso à API",
+        "Utilizadores ilimitados"
+      ]
+    }
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "en": {
+    "title": "The AI Platform Built <br class='d-none lg:d-block' /> for Legal Teams",
+    "description": "One platform combining a full suite of AI utilities and <br class='d-none sm:d-block' /> agents for all your legal work.",
+    "startFreeTrial": "Start free 14-day trial",
+    "requestDemo": "Request a demo",
+    "noCreditCardRequired": "No credit card required.",
+    "dashboardImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/template/legal-document-review-ai",
+      "alt": "AI-powered platform for legal document review and analysis for legal teams"
+    }
+  },
+  "uk": {
+    "title": "Платформа зі ШІ, створена для юридичних команд",
+    "description": "Єдина платформа з повним набором інструментів та агентів зі ШІ <br class='d-none sm:d-block' /> для всієї вашої юридичної роботи.",
+    "startFreeTrial": "Почати безкоштовну 14-денну версію",
+    "requestDemo": "Замовити демо",
+    "noCreditCardRequired": "Кредитна картка не потрібна.",
+    "dashboardImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/uk/template/ohliad-yurydychnykh-dokumentiv-shi",
+      "alt": "Платформа зі штучним інтелектом для огляду та аналізу юридичних документів"
+    }
+  },
+  "de": {
+    "title": "Die KI-Plattform, entwickelt für Rechtsteams",
+    "description": "Eine Plattform mit allen KI-Tools und Agenten <br class='d-none sm:d-block' /> für Ihre gesamte juristische Arbeit.",
+    "startFreeTrial": "Kostenlose 14-Tage-Testversion starten",
+    "requestDemo": "Demo anfordern",
+    "noCreditCardRequired": "Keine Kreditkarte erforderlich.",
+    "dashboardImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/de/template/ki-gestuetzte-pruefung-juristischer-dokumente",
+      "alt": "KI-gestützte Plattform für die Überprüfung und Analyse juristischer Dokumente"
+    }
+  },
+  "fr": {
+    "title": "La plateforme d'IA conçue pour les équipes juridiques",
+    "description": "Une plateforme unique réunissant tous les outils et agents d'IA <br class='d-none sm:d-block' /> pour votre travail juridique.",
+    "startFreeTrial": "Commencer l'essai gratuit de 14 jours",
+    "requestDemo": "Demander une démo",
+    "noCreditCardRequired": "Aucune carte de crédit requise.",
+    "dashboardImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/fr/template/revision-documents-juridiques-ia",
+      "alt": "Plateforme IA pour la révision et l'analyse des documents juridiques"
+    }
+  },
+  "it": {
+    "title": "La piattaforma AI creata per i team legali",
+    "description": "Un'unica piattaforma che combina una suite completa di strumenti e agenti AI <br class='d-none sm:d-block' /> per tutto il tuo lavoro legale.",
+    "startFreeTrial": "Inizia la prova gratuita di 14 giorni",
+    "requestDemo": "Richiedi una demo",
+    "noCreditCardRequired": "Nessuna carta di credito richiesta.",
+    "dashboardImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/it/template/revisione-documenti-legali-ai",
+      "alt": "Piattaforma AI per la revisione e l'analisi dei documenti legali"
+    }
+  },
+  "pt": {
+    "title": "A plataforma de IA criada para equipas jurídicas",
+    "description": "Uma plataforma única com um conjunto completo de ferramentas e agentes de IA <br class='d-none sm:d-block' /> para todo o seu trabalho jurídico.",
+    "startFreeTrial": "Iniciar teste grátis de 14 dias",
+    "requestDemo": "Solicitar uma demonstração",
+    "noCreditCardRequired": "Não é necessário cartão de crédito.",
+    "dashboardImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/pt/template/revisao-de-documentos-juridicos-com-ia",
+      "alt": "Plataforma de IA para revisão e análise de documentos jurídicos"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "en": {
+    "title": "Review Documents in Minutes,<br />Not Hours.",
+    "description": "Move from slow, manual spot-checking to systematic AI analysis. Whether it's one critical contract or a hundred for due diligence, LegalWeave instantly identifies hidden risks, flags deviations from your standards, and gives you the full picture in minutes.",
+    "emailPlaceholder": "Your email..",
+    "buttonText": "Try it out for free",
+    "buttonTextMobile": "Sign up",
+    "privacyPolicy": "We care about your data in our <a href='/privacy' class='uc-link text-underline dark:text-secondary'>privacy policy</a>.",
+    "emailError": "Please enter a valid email address",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/template/review-documents-in-minutes-not-hours.webp",
+      "alt": "Document review interface mockup"
+    }
+  },
+  "uk": {
+    "title": "Аналіз документів за хвилини,<br />а не за години.",
+    "description": "Перейдіть від повільної ручної перевірки до систематичного аналізу за допомогою ШІ. Будь то один важливий договір чи сотня для юридичної перевірки, LegalWeave миттєво виявляє приховані ризики, знаходить відхилення від стандартів і надає повну картину за хвилини.",
+    "emailPlaceholder": "Ваш email..",
+    "buttonText": "Спробувати безкоштовно",
+    "buttonTextMobile": "Реєстрація",
+    "privacyPolicy": "Ми дбаємо про ваші дані згідно з нашою <a href='/uk/privacy' class='uc-link text-underline dark:text-secondary'>політикою конфіденційності</a>.",
+    "emailError": "Будь ласка, введіть дійсну електронну адресу",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/uk/template/analiz-dokumentiv-za-khvylyny-a-ne-za-hodyny.webp",
+      "alt": "Інтерфейс аналізу документів"
+    }
+  },
+  "de": {
+    "title": "Dokumentenprüfung in Minuten,<br />nicht Stunden.",
+    "description": "Wechseln Sie von der langsamen, manuellen Prüfung zur systematischen KI-Analyse. Ob ein kritischer Vertrag oder hunderte für die Due Diligence, LegalWeave identifiziert sofort versteckte Risiken, markiert Abweichungen und gibt Ihnen in Minuten das vollständige Bild.",
+    "emailPlaceholder": "Ihre E-Mail..",
+    "buttonText": "Kostenlos ausprobieren",
+    "buttonTextMobile": "Anmelden",
+    "privacyPolicy": "Wir kümmern uns um Ihre Daten gemäß unserer <a href='/de/privacy' class='uc-link text-underline dark:text-secondary'>Datenschutzrichtlinie</a>.",
+    "emailError": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/de/template/dokumentenprufung-in-minuten-nicht-stunden.webp",
+      "alt": "Dokumentenprüfung Interface Mockup"
+    }
+  },
+  "fr": {
+    "title": "Analyse de documents en minutes,<br />pas en heures.",
+    "description": "Passez de la vérification manuelle lente à une analyse IA systématique. Qu'il s'agisse d'un contrat critique ou de cent pour un audit, LegalWeave identifie instantanément les risques cachés, signale les écarts et vous donne une vue d'ensemble en quelques minutes.",
+    "emailPlaceholder": "Votre e-mail..",
+    "buttonText": "Essayez-le gratuitement",
+    "buttonTextMobile": "S'inscrire",
+    "privacyPolicy": "Nous protégeons vos données conformément à notre <a href='/fr/privacy' class='uc-link text-underline dark:text-secondary'>politique de confidentialité</a>.",
+    "emailError": "Veuillez entrer une adresse e-mail valide",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/fr/template/analyse-de-documents-en-minutes-pas-en-heures.webp",
+      "alt": "Interface d'analyse de documents"
+    }
+  },
+  "it": {
+    "title": "Revisione documenti in minuti,<br />non in ore.",
+    "description": "Passa dalla lenta revisione manuale all'analisi sistematica con AI. Che si tratti di un contratto critico o di cento per la due diligence, LegalWeave identifica istantaneamente i rischi nascosti, segnala le deviazioni e ti offre un quadro completo in pochi minuti.",
+    "emailPlaceholder": "La tua email..",
+    "buttonText": "Provalo gratuitamente",
+    "buttonTextMobile": "Registrati",
+    "privacyPolicy": "Ci prendiamo cura dei tuoi dati secondo la nostra <a href='/it/privacy' class='uc-link text-underline dark:text-secondary'>informativa sulla privacy</a>.",
+    "emailError": "Inserisci un indirizzo email valido",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/it/template/revisione-documenti-in-minuti-non-in-ore.webp",
+      "alt": "Interfaccia di revisione documenti"
+    }
+  },
+  "pt": {
+    "title": "Revisão de documentos em minutos,<br />não em horas.",
+    "description": "Passe da verificação manual lenta para a análise sistemática por IA. Seja um contrato crítico ou cem para due diligence, o LegalWeave identifica instantaneamente riscos ocultos, assinala desvios e apresenta o quadro completo em minutos.",
+    "emailPlaceholder": "O seu e-mail..",
+    "buttonText": "Experimente de graça",
+    "buttonTextMobile": "Inscrever-se",
+    "privacyPolicy": "Cuidamos dos seus dados na nossa <a href='/pt/privacy' class='uc-link text-underline dark:text-secondary'>política de privacidade</a>.",
+    "emailError": "Por favor, insira um endereço de e-mail válido",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/pt/template/revisao-de-documentos-em-minutos-nao-em-horas.webp",
+      "alt": "Interface de revisão de documentos"
+    }
+  }
+}

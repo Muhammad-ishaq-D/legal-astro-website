@@ -1,0 +1,98 @@
+{
+  "en": {
+    "title": "Start your 14-day free trial",
+    "description": "Get full, unlimited access to all LegalWeave features for 14 days.",
+    "emailPlaceholder": "Your email address",
+    "buttonText": "Start free trial",
+    "privacyPolicy": "No credit card required. Cancel anytime.",
+    "emailError": "Please enter a valid email address",
+    "talkingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/talking.svg",
+      "alt": "Person talking illustration"
+    },
+    "chattingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/chatting.svg",
+      "alt": "Person chatting illustration"
+    }
+  },
+  "uk": {
+    "title": "Почніть безкоштовну 14-денну версію",
+    "description": "Отримайте повний, необмежений доступ до всіх функцій LegalWeave на 14 днів.",
+    "emailPlaceholder": "Ваша електронна адреса",
+    "buttonText": "Почати безкоштовну версію",
+    "privacyPolicy": "Кредитна картка не потрібна. Скасувати можна будь-коли.",
+    "emailError": "Будь ласка, введіть дійсну електронну адресу",
+    "talkingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/talking.svg",
+      "alt": "Ілюстрація людини, що розмовляє"
+    },
+    "chattingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/chatting.svg",
+      "alt": "Ілюстрація людини, що спілкується"
+    }
+  },
+  "de": {
+    "title": "Starten Sie Ihre 14-tägige kostenlose Testversion",
+    "description": "Erhalten Sie 14 Tage lang vollen, unbegrenzten Zugriff auf alle LegalWeave-Funktionen.",
+    "emailPlaceholder": "Ihre E-Mail-Adresse",
+    "buttonText": "Kostenlose Testversion starten",
+    "privacyPolicy": "Keine Kreditkarte erforderlich. Jederzeit kündbar.",
+    "emailError": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "talkingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/talking.svg",
+      "alt": "Illustration einer sprechenden Person"
+    },
+    "chattingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/chatting.svg",
+      "alt": "Illustration einer chattenden Person"
+    }
+  },
+  "fr": {
+    "title": "Commencez votre essai gratuit de 14 jours",
+    "description": "Obtenez un accès complet et illimité à toutes les fonctionnalités de LegalWeave pendant 14 jours.",
+    "emailPlaceholder": "Votre adresse e-mail",
+    "buttonText": "Commencer l'essai gratuit",
+    "privacyPolicy": "Aucune carte de crédit requise. Annulez à tout moment.",
+    "emailError": "Veuillez entrer une adresse e-mail valide",
+    "talkingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/talking.svg",
+      "alt": "Illustration d'une personne qui parle"
+    },
+    "chattingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/chatting.svg",
+      "alt": "Illustration d'une personne qui discute"
+    }
+  },
+  "it": {
+    "title": "Inizia la tua prova gratuita di 14 giorni",
+    "description": "Ottieni accesso completo e illimitato a tutte le funzionalità di LegalWeave per 14 giorni.",
+    "emailPlaceholder": "Il tuo indirizzo email",
+    "buttonText": "Inizia la prova gratuita",
+    "privacyPolicy": "Nessuna carta di credito richiesta. Annulla in qualsiasi momento.",
+    "emailError": "Inserisci un indirizzo email valido",
+    "talkingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/talking.svg",
+      "alt": "Illustrazione di una persona che parla"
+    },
+    "chattingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/chatting.svg",
+      "alt": "Illustrazione di una persona che chatta"
+    }
+  },
+  "pt": {
+    "title": "Inicie o seu teste grátis de 14 dias",
+    "description": "Obtenha acesso total e ilimitado a todas as funcionalidades do LegalWeave por 14 dias.",
+    "emailPlaceholder": "O seu endereço de e-mail",
+    "buttonText": "Iniciar teste grátis",
+    "privacyPolicy": "Não é necessário cartão de crédito. Cancele a qualquer momento.",
+    "emailError": "Por favor, insira um endereço de e-mail válido",
+    "talkingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/talking.svg",
+      "alt": "Ilustração de pessoa falando"
+    },
+    "chattingImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/template/chatting.svg",
+      "alt": "Ilustração de pessoa conversando"
+    }
+  }
+}

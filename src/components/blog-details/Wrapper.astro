@@ -1,0 +1,58 @@
+---
+import PostHeader from "@components/blog-details/PostHeader.astro";
+import SocialLinks from "@components/blog-details/SocialLinks.astro";
+import PostAuthor from "@components/blog-details/PostAuthor.astro";
+import PrevNextArticles from "@components/blog-details/PrevNextArticles.astro";
+import RelatedPosts from "@components/blog-details/RelatedPosts.astro";
+
+import getTranslation from "@utils/getTranslation";
+
+const {
+  blogDetailsTranslations,
+  postAuthorTranslations,
+  prevNextArticlesTranslations,
+  relatedPostsTranslations,
+  socialLinksTranslations,
+} = Astro.props;
+
+const translation = getTranslation(
+  blogDetailsTranslations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+---
+
+<article class="post type-post single-post py-9">
+  <PostHeader
+    title={translation.title}
+    image={translation.image}
+    imageAlt={translation.title}
+  />
+  <div class="panel mt-4 lg:mt-6 xl:mt-9">
+    <div class="container max-w-lg">
+      <Fragment set:html={translation.bodyHTML} />
+
+      <!-- <SocialLinks translations={socialLinksTranslations} /> -->
+
+      <!-- <PostAuthor translations={postAuthorTranslations} /> -->
+      <!-- <div style={{ marginTop: "-96px" }}></div> -->
+
+      <!-- <PrevNextArticles translations={prevNextArticlesTranslations} /> -->
+
+      <!-- <div class="post-related panel border-top pt-2 mt-8 xl:mt-9">
+        <h4 class="h5 xl:h4 mb-5 xl:mb-6">
+          {translation.relatedToThisTopic}
+        </h4>
+        <div class="row child-cols-6 md:child-cols-4 gx-2 gy-4 sm:gx-3 sm:gy-6">
+          <RelatedPosts translations={relatedPostsTranslations} />
+        </div>
+      </div> -->
+
+      <!-- <a
+        href="#commont"
+        class="btn h-56px w-100 mt-8 xl:mt-9 text-black dark:text-white border border-gray-200 dark:border-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800"
+      >
+        <span>{translation.writeAComment}</span> -->
+    </div>
+  </div>
+</article>

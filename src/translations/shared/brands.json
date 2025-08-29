@@ -1,0 +1,170 @@
+{
+  "en": {
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/brands/7.svg",
+        "alt": "Harborview Attorneys"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/brands/8.svg",
+        "alt": "Apex Legal Partners"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/brands/9.svg",
+        "alt": "Beacon Law"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/brands/10.svg",
+        "alt": "Keystone Counsel"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/brands/11.svg",
+        "alt": "Summit Justice"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/brands/12.svg",
+        "alt": "Compass Rose Legal"
+      }
+    ]
+  },
+  "uk": {
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/brands/7.svg",
+        "alt": "Коваль та Ко."
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/brands/8.svg",
+        "alt": "Правовий Альянс"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/brands/9.svg",
+        "alt": "Лекс Гарант"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/brands/10.svg",
+        "alt": "Агенція правових рішень \"Горизонт\""
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/brands/11.svg",
+        "alt": "Шевченко, Гончарук та Партнери"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/brands/12.svg",
+        "alt": "Київський центр права"
+      }
+    ]
+  },
+  "de": {
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/brands/7.svg",
+        "alt": "Jura-Nexus"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/brands/8.svg",
+        "alt": "Falke & Partner"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/brands/9.svg",
+        "alt": "RheinJur"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/brands/10.svg",
+        "alt": "Eichenberg Kanzlei"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/brands/11.svg",
+        "alt": "Novum Recht"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/brands/12.svg",
+        "alt": "Mauerfest Anwälte"
+      }
+    ]
+  },
+  "fr": {
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/brands/7.svg",
+        "alt": "Le Point Légal"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/brands/8.svg",
+        "alt": "Axiome Avocats"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/brands/9.svg",
+        "alt": "Roche & Cie"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/brands/10.svg",
+        "alt": "Bastion Légal"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/brands/11.svg",
+        "alt": "Alliance Juridique"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/brands/12.svg",
+        "alt": "Sommet Partenaires"
+      }
+    ]
+  },
+  "it": {
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/brands/7.svg",
+        "alt": "Fortis Juris"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/brands/8.svg",
+        "alt": "Conti & Partners"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/brands/9.svg",
+        "alt": "Leone Legale"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/brands/10.svg",
+        "alt": "Veritas Lex"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/brands/11.svg",
+        "alt": "Ponte Vecchio Legal"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/brands/12.svg",
+        "alt": "Apex Studio Legale"
+      }
+    ]
+  },
+  "pt": {
+    "logos": [
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/brands/7.svg",
+        "alt": "Fórum Jurídico"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/brands/8.svg",
+        "alt": "Atlântico Legal"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/brands/9.svg",
+        "alt": "Crux Advocacia"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/brands/10.svg",
+        "alt": "Rocha & Pinheiro"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/brands/11.svg",
+        "alt": "Lusa Lex"
+      },
+      {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/brands/12.svg",
+        "alt": "Castelo Branco Advogados"
+      }
+    ]
+  }
+}

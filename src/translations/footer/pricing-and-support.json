@@ -1,0 +1,38 @@
+{
+  "en": {
+    "title": "Pricing & Legal",
+    "pricingPlans": "Pricing",
+    "startFreeTrial": "Start Free Trial",
+    "contactSales": "Contact Us"
+  },
+  "uk": {
+    "title": "Ціни та Право",
+    "pricingPlans": "Ціни",
+    "startFreeTrial": "Безкоштовна версія",
+    "contactSales": "Зв'язатися з нами"
+  },
+  "de": {
+    "title": "Preise & Rechtliches",
+    "pricingPlans": "Preise",
+    "startFreeTrial": "Kostenlos testen",
+    "contactSales": "Kontakt"
+  },
+  "fr": {
+    "title": "Tarifs et Juridique",
+    "pricingPlans": "Tarifs",
+    "startFreeTrial": "Essai gratuit",
+    "contactSales": "Nous contacter"
+  },
+  "it": {
+    "title": "Prezzi e Legale",
+    "pricingPlans": "Prezzi",
+    "startFreeTrial": "Prova gratuita",
+    "contactSales": "Contattaci"
+  },
+  "pt": {
+    "title": "Preços e Jurídico",
+    "pricingPlans": "Preços",
+    "startFreeTrial": "Teste grátis",
+    "contactSales": "Fale conosco"
+  }
+}

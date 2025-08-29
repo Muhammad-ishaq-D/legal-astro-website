@@ -1,0 +1,44 @@
+{
+  "en": {
+    "subtitle": "Full access, no commitment.",
+    "title": "Start your 14-day free trial",
+    "description": "Get full, unlimited access to all LegalWeave features for 14 days. No credit card required.",
+    "viewDemo": "Book a demo",
+    "startTrial": "Start free trial"
+  },
+  "uk": {
+    "subtitle": "Повний доступ, жодних зобов'язань.",
+    "title": "Почніть безкоштовну 14-денну версію",
+    "description": "Отримайте повний, необмежений доступ до всіх функцій LegalWeave на 14 днів. Кредитна картка не потрібна.",
+    "viewDemo": "Замовити демо",
+    "startTrial": "Почати безкоштовну версію"
+  },
+  "de": {
+    "subtitle": "Voller Zugriff, keine Verpflichtung.",
+    "title": "Starten Sie Ihre 14-tägige kostenlose Testversion",
+    "description": "Erhalten Sie 14 Tage lang vollen, unbegrenzten Zugriff auf alle LegalWeave-Funktionen. Keine Kreditkarte erforderlich.",
+    "viewDemo": "Demo buchen",
+    "startTrial": "Kostenlos testen"
+  },
+  "fr": {
+    "subtitle": "Accès complet, sans engagement.",
+    "title": "Commencez votre essai gratuit de 14 jours",
+    "description": "Obtenez un accès complet et illimité à toutes les fonctionnalités de LegalWeave pendant 14 jours. Aucune carte de crédit requise.",
+    "viewDemo": "Réserver une démo",
+    "startTrial": "Commencer l'essai gratuit"
+  },
+  "it": {
+    "subtitle": "Accesso completo, nessun impegno.",
+    "title": "Inizia la tua prova gratuita di 14 giorni",
+    "description": "Ottieni accesso completo e illimitato a tutte le funzionalità di LegalWeave per 14 giorni. Nessuna carta di credito richiesta.",
+    "viewDemo": "Prenota una demo",
+    "startTrial": "Inizia la prova gratuita"
+  },
+  "pt": {
+    "subtitle": "Acesso total, sem compromisso.",
+    "title": "Inicie o seu teste grátis de 14 dias",
+    "description": "Obtenha acesso total e ilimitado a todas as funcionalidades do LegalWeave por 14 dias. Não é necessário cartão de crédito.",
+    "viewDemo": "Agendar uma demonstração",
+    "startTrial": "Iniciar teste grátis"
+  }
+}

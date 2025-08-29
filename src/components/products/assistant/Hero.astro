@@ -1,0 +1,137 @@
+---
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/products/assistant/hero.json";
+import type { AssistantHeroTranslation } from "../../../types/translations";
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+) as AssistantHeroTranslation;
+
+const locale = Astro.currentLocale || "en";
+---
+
+<section id="hero_header" class="hero-header section panel overflow-hidden">
+  <div class="position-cover bg-secondary dark:bg-gray-800"></div>
+  <div class="section-outer panel pt-8">
+    <div class="container max-w-xl">
+      <div class="section-inner panel">
+        <div
+          class="row child-cols justify-center lg:justify-between items-center g-0"
+        >
+          <div class="col-12 sm:col-10 md:col-8 lg:col-5">
+            <div
+              class="panel vstack gap-2 sm:text-center lg:text-start rtl:lg:text-end py-4"
+              data-anime="targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 200});"
+            >
+              <h1
+                class="h2 xl:display-5 mb-1 xl:mb-2"
+                set:html={translation.title}
+              />
+              <p
+                class="fs-6 lg:fs-5 text-dark dark:text-white text-opacity-70"
+                set:html={translation.description}
+              />
+              <form class="row child-cols g-1 mt-1 sm:mt-2" id="signupForm">
+                <div>
+                  <div class="form-icon-group inline-block">
+                    <input
+                      type="email"
+                      id="emailInput"
+                      class="form-control rounded-default h-48px w-full bg-white dark:border-white dark:bg-opacity-10 dark:border-opacity-0 dark:text-white"
+                      placeholder={translation.emailPlaceholder}
+                      required
+                      pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+                    />
+                    <span class="form-icon text-gray dark:text-gray-300">
+                      <i class="unicon-email icon-1"></i>
+                    </span>
+                  </div>
+                  <div
+                    id="emailError"
+                    class="text-danger fs-7 mt-1"
+                    style="display: none;"
+                    set:html={translation.emailError}
+                  />
+                </div>
+                <div class="col-12 sm:col-auto">
+                  <button
+                    type="submit"
+                    id="submitButton"
+                    class="btn btn-md btn-primary rounded-default h-48px w-100 lg:min-w-150px text-white"
+                  >
+                    <span
+                      class="d-none md:d-block"
+                      set:html={translation.buttonText}
+                    />
+                    <span
+                      class="d-block md:d-none"
+                      set:html={translation.buttonTextMobile}
+                    />
+                  </button>
+                </div>
+              </form>
+              <p
+                class="fs-7 text-dark dark:text-white text-opacity-70"
+                set:html={translation.privacyPolicy}
+              />
+            </div>
+          </div>
+          <div class="col-12 lg:col-6">
+            <div
+              class="expand-container mt-0 lg:mt-4 ltr:ms-n2 rtl:me-n2"
+              data-anime="translateX: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 200});"
+            >
+              <img
+                src={translation.heroImage.src}
+                alt={translation.heroImage.alt}
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script define:vars={{ locale, translation }}>
+  const emailErrorMessage = translation.emailError;
+  const form = document.getElementById("signupForm");
+  const emailInput = document.getElementById("emailInput");
+  const emailError = document.getElementById("emailError");
+
+  function validateEmail(input) {
+    const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+    // Hide any previous custom error
+    emailError.style.display = "none";
+
+    // If browser validation fails, let it handle the error
+    if (!input.checkValidity()) {
+      return false;
+    }
+
+    // If browser validation passes but our regex fails, show custom error
+    if (!emailRegex.test(input.value)) {
+      emailError.style.display = "block";
+      return false;
+    }
+
+    return true;
+  }
+
+  function handleRedirect() {
+    const encodedEmail = encodeURIComponent(emailInput.value);
+    window.location.href = `https://app.legalweave.com/${locale}/signup?email=${encodedEmail}`;
+  }
+
+  // Handle form submission
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    if (validateEmail(emailInput)) {
+      handleRedirect();
+    }
+  });
+</script>

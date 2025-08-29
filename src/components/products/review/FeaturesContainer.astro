@@ -1,0 +1,38 @@
+---
+import Features from "@components/shared/Features.astro";
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/products/review/featuresContainer.json";
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+
+const { features } = Astro.props;
+---
+
+<div id="main_features" class="main-features section panel overflow-hidden">
+  <div class="section-outer panel py-4 md:py-6 xl:py-9">
+    <div class="container sm:max-w-lg xl:max-w-xl">
+      <div class="section-inner panel">
+        <div
+          class="panel vstack items-center gap-2 xl:gap-3 mb-4 lg:mb-8 max-w-650px mx-auto text-center"
+          data-anime="onview: -200; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 200});"
+        >
+          <span
+            class="fw-bold text-primary dark:text-secondary"
+            set:html={translation.sectionLabel}
+          />
+          <h2 class="h3 lg:h2 xl:h1 m-0" set:html={translation.title} />
+          <p
+            class="fs-6 xl:fs-5 text-dark dark:text-white text-opacity-70"
+            set:html={translation.description}
+          />
+        </div>
+
+        <Features {features} />
+      </div>
+    </div>
+  </div>
+</div>

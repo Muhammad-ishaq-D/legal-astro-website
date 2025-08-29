@@ -1,0 +1,81 @@
+---
+import { getAbsoluteLocaleUrl } from "astro:i18n";
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/blog/featuredBlog.json";
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+
+const blogLink = getAbsoluteLocaleUrl(
+  Astro.currentLocale,
+  `/blog/${translation.slug}`
+);
+---
+
+<div class="col-12">
+  <article
+    class="post type-post panel rounded-3 p-3 bg-secondary dark:bg-gray-800"
+  >
+    <div class="panel row child-cols-12 md:child-cols-6 items-center g-3">
+      <div>
+        <figure
+          class="featured-image m-0 rounded ratio ratio-4x3 rounded lg:rounded-2 uc-transition-toggle overflow-hidden"
+        >
+          <img
+            class="media-cover image uc-transition-scale-up uc-transition-opaque"
+            src={translation.imageSrc}
+            alt={translation.imageAlt}
+            loading="lazy"
+          />
+          <a
+            href={blogLink}
+            class="position-cover"
+            data-caption={translation.title}></a>
+        </figure>
+      </div>
+      <div>
+        <div class="vstack items-center gap-2 lg:gap-3">
+          <a
+            class="post-category text-primary fw-normal text-none fw-bold fs-7 bg-primary text-white py-narrow px-1 rounded"
+            href="#">{translation.category}</a
+          >
+          <h3 class="h4 xl:h2 m-0 text-center m-0 lg:w-500px lg:m-auto">
+            <a class="text-none" href={blogLink}>{translation.title}</a>
+          </h3>
+          <ul class="post-meta nav-x ft-tertiary justify-center fs-7 gap-1">
+            <li>
+              <div class="hstack gap-narrow ft-tertiary">
+                <img
+                  src={translation.avatar}
+                  alt={translation.author}
+                  class="w-24px h-24px rounded-circle me-narrow"
+                />
+                <a href="#" class="text-none fw-bold text-dark dark:text-white"
+                  >{translation.author}</a
+                >
+              </div>
+            </li>
+            <li class="opacity-50">•</li>
+            <li>
+              <div class="post-date hstack gap-narrow">
+                <span>{translation.date}</span>
+              </div>
+            </li>
+          </ul>
+          <p
+            class="fs-6 lg:fs-5 lg:w-500px lg:mx-auto text-center md:d-none lg:d-block"
+          >
+            {translation.excerpt}
+          </p>
+          <a
+            class="btn btn-text text-primary border-bottom d-inline-flex fs-7 lg:fs-6 sm:mt-2"
+            href={blogLink}>{translation.continueReading}</a
+          >
+        </div>
+      </div>
+    </div>
+  </article>
+</div>

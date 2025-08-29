@@ -1,0 +1,83 @@
+---
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/shared/brands.json";
+import type { BrandsTranslation } from "../../types/translations";
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+) as BrandsTranslation;
+---
+
+<div
+  id="companies_sponsores"
+  class="companies-sponsores section panel overflow-hidden"
+>
+  <div class="section-outer panel py-6">
+    <div class="container sm:max-w-lg xl:max-w-xl">
+      <div class="section-inner panel">
+        <div
+          class="brands panel overflow-hidden"
+          data-anime="onview: true; translateY: [-16, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: 500;"
+        >
+          <div class="block-panel panel">
+            <div class="element-brands text-primary mask-x">
+              <div
+                class="swiper"
+                data-uc-swiper="items: 2.25; center: true; center-bounds: true; autoplay: 7000; loop: true; speed: 7000; autoplay-delay: -1; allowTouchMove: false; disableOnInteraction: true;"
+                data-uc-swiper-s="items: 4; center: false; center-bounds: false;"
+                data-uc-swiper-m="items: 5; gap: 64;"
+              >
+                <div class="swiper-wrapper items-center ease-linear">
+                  <div class="brand-item swiper-slide text-center">
+                    <img
+                      class="brand-item-image h-40px"
+                      src={translation.logos[0].src}
+                      alt={translation.logos[0].alt}
+                    />
+                  </div>
+                  <div class="brand-item swiper-slide text-center">
+                    <img
+                      class="brand-item-image h-40px"
+                      src={translation.logos[1].src}
+                      alt={translation.logos[1].alt}
+                    />
+                  </div>
+                  <div class="brand-item swiper-slide text-center">
+                    <img
+                      class="brand-item-image h-40px"
+                      src={translation.logos[2].src}
+                      alt={translation.logos[2].alt}
+                    />
+                  </div>
+                  <div class="brand-item swiper-slide text-center">
+                    <img
+                      class="brand-item-image h-40px"
+                      src={translation.logos[3].src}
+                      alt={translation.logos[3].alt}
+                    />
+                  </div>
+                  <div class="brand-item swiper-slide text-center">
+                    <img
+                      class="brand-item-image h-40px"
+                      src={translation.logos[4].src}
+                      alt={translation.logos[4].alt}
+                    />
+                  </div>
+                  <div class="brand-item swiper-slide text-center">
+                    <img
+                      class="brand-item-image h-40px"
+                      src={translation.logos[5].src}
+                      alt={translation.logos[5].alt}
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

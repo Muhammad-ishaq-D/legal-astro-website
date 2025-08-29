@@ -1,0 +1,42 @@
+---
+import Layout from "@layouts/Layout.astro";
+
+import MeetOurteam from "@components/security/MeetOurteam.astro";
+import AboutValues from "@components/security/AboutValues.astro";
+import Brands from "@components/shared/Brands.astro";
+import FreeTrial from "@components/FreeTrial.astro";
+import IntegrationsContainer from "@components/security/IntegrationsContainer.astro";
+
+import getTranslation from "@utils/getTranslation";
+import headTranslations from "@translations/security/head";
+
+export function getStaticPaths() {
+  // Define the non-default locales you want to support
+  return [undefined, "uk", "fr", "it", "de", "pt"].map((locale) => ({
+    params: { locale },
+  }));
+}
+
+const metadata = getTranslation(
+    headTranslations.metadata,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  ),
+  opengraph = getTranslation(
+    headTranslations.opengraph,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  ),
+  twitter = getTranslation(
+    headTranslations.twitter,
+    Astro.currentLocale,
+    Astro.locals.defaultLocale
+  );
+---
+
+<Layout {...metadata} opengraph={{ ...opengraph }} twitter={{ ...twitter }}>
+  <MeetOurteam />
+  <AboutValues />
+  <Brands />
+  <!-- <FreeTrial /> -->
+</Layout>

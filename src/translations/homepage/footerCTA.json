@@ -1,0 +1,26 @@
+{
+  "en": {
+    "title": "Get started with <br />LegalWeave today",
+    "description": "With native CRM integrations that streamline your entire Tool workflow.",
+    "emailPlaceholder": "Your email address",
+    "buttonText": "Start free trial",
+    "privacyPolicy": "14-day trial, no credit card required.",
+    "emailError": "Please enter a valid email address"
+  },
+  "ar": {
+    "title": "ابدأ مع <br />LegalWeave اليوم",
+    "description": "مع تكاملات CRM الأصلية التي تبسط سير عمل أدواتك بالكامل.",
+    "emailPlaceholder": "عنوان بريدك الإلكتروني",
+    "buttonText": "ابدأ التجربة المجانية",
+    "privacyPolicy": "تجربة مجانية لمدة 14 يومًا، بدون الحاجة لبطاقة ائتمان.",
+    "emailError": "الرجاء إدخال عنوان بريد إلكتروني صحيح"
+  },
+  "zh": {
+    "title": "今天就开始使用 <br />LegalWeave",
+    "description": "通过原生 CRM 集成，简化您的整个工具工作流程。",
+    "emailPlaceholder": "您的电子邮件地址",
+    "buttonText": "开始免费试用",
+    "privacyPolicy": "14 天免费试用，无需信用卡。",
+    "emailError": "请输入有效的电子邮件地址"
+  }
+}

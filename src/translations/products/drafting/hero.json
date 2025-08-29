@@ -1,0 +1,104 @@
+{
+  "en": {
+    "title": "Draft and Edit Documents 10x Faster",
+    "description": "Command a suite of intelligent AI agents and an integrated Legal Assistant within our collaborative editor to automate your entire drafting process.",
+    "emailPlaceholder": "Your email..",
+    "buttonText": "Try it out for free",
+    "buttonTextMobile": "Sign up",
+    "privacyPolicy": "We care about your data in our <a href='/privacy' class='uc-link text-underline dark:text-secondary'>privacy policy</a>.",
+    "emailError": "Please enter a valid email address",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/template/draft-and-edit-documents-10x-faster.webp",
+      "alt": "AI-powered document drafting interface"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/template/hero-mockup-rtl.png",
+      "alt": "AI-powered document drafting interface RTL"
+    }
+  },
+  "uk": {
+    "title": "Створюйте та редагуйте документи в 10 разів швидше",
+    "description": "Керуйте набором інтелектуальних ШІ-агентів та вбудованим юридичним асистентом у нашому спільному редакторі, щоб автоматизувати весь процес створення документів.",
+    "emailPlaceholder": "Ваш email..",
+    "buttonText": "Спробувати безкоштовно",
+    "buttonTextMobile": "Реєстрація",
+    "privacyPolicy": "Ми дбаємо про ваші дані згідно з нашою <a href='/uk/privacy' class='uc-link text-underline dark:text-secondary'>політикою конфіденційності</a>.",
+    "emailError": "Будь ласка, введіть дійсну електронну адресу",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/uk/template/stvoriuite-ta-redahuite-dokumenty-v-10-raziv-shvydshe.webp",
+      "alt": "Інтерфейс створення документів зі ШІ"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/uk/template/hero-mockup-rtl.png",
+      "alt": "Інтерфейс створення документів зі ШІ RTL"
+    }
+  },
+  "de": {
+    "title": "Dokumente 10x schneller entwerfen und bearbeiten",
+    "description": "Steuern Sie eine Suite intelligenter KI-Agenten und einen integrierten Rechtsassistenten in unserem kollaborativen Editor, um Ihren gesamten Entwurfsprozess zu automatisieren.",
+    "emailPlaceholder": "Ihre E-Mail..",
+    "buttonText": "Kostenlos ausprobieren",
+    "buttonTextMobile": "Anmelden",
+    "privacyPolicy": "Wir kümmern uns um Ihre Daten gemäß unserer <a href='/de/privacy' class='uc-link text-underline dark:text-secondary'>Datenschutzrichtlinie</a>.",
+    "emailError": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/de/template/dokumente-10x-schneller-entwerfen-und-bearbeiten.webp",
+      "alt": "KI-gestützte Dokumentenerstellung Oberfläche"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/de/template/hero-mockup-rtl.png",
+      "alt": "KI-gestützte Dokumentenerstellung Oberfläche RTL"
+    }
+  },
+  "fr": {
+    "title": "Rédigez et modifiez des documents 10x plus vite",
+    "description": "Commandez une suite d'agents IA intelligents et un assistant juridique intégré dans notre éditeur collaboratif pour automatiser l'ensemble de votre processus de rédaction.",
+    "emailPlaceholder": "Votre e-mail..",
+    "buttonText": "Essayez-le gratuitement",
+    "buttonTextMobile": "S'inscrire",
+    "privacyPolicy": "Nous protégeons vos données conformément à notre <a href='/fr/privacy' class='uc-link text-underline dark:text-secondary'>politique de confidentialité</a>.",
+    "emailError": "Veuillez entrer une adresse e-mail valide",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/fr/template/redigez-et-modifiez-des-documents-10x-plus-vite.webp",
+      "alt": "Interface de rédaction de documents assistée par IA"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/fr/template/hero-mockup-rtl.png",
+      "alt": "Interface de rédaction de documents assistée par IA RTL"
+    }
+  },
+  "it": {
+    "title": "Redigi e modifica documenti 10 volte più velocemente",
+    "description": "Controlla una suite di agenti AI intelligenti e un assistente legale integrato nel nostro editor collaborativo per automatizzare l'intero processo di redazione.",
+    "emailPlaceholder": "La tua email..",
+    "buttonText": "Provalo gratuitamente",
+    "buttonTextMobile": "Registrati",
+    "privacyPolicy": "Ci prendiamo cura dei tuoi dati secondo la nostra <a href='/it/privacy' class='uc-link text-underline dark:text-secondary'>informativa sulla privacy</a>.",
+    "emailError": "Inserisci un indirizzo email valido",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/it/template/redigi-e-modifica-documenti-10-volte-piu-velocemente.webp",
+      "alt": "Interfaccia di redazione documenti potenziata dall'AI"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/it/template/hero-mockup-rtl.png",
+      "alt": "Interfaccia di redazione documenti potenziata dall'AI RTL"
+    }
+  },
+  "pt": {
+    "title": "Redija e edite documentos 10x mais rápido",
+    "description": "Comande um conjunto de agentes de IA inteligentes e um Assistente Jurídico integrado no nosso editor colaborativo para automatizar todo o seu processo de redação.",
+    "emailPlaceholder": "O seu e-mail..",
+    "buttonText": "Experimentar gratuitamente",
+    "buttonTextMobile": "Registar",
+    "privacyPolicy": "Protegemos os seus dados de acordo com a nossa <a href='/pt/privacy' class='uc-link text-underline dark:text-secondary'>política de privacidade</a>.",
+    "emailError": "Por favor, insira um endereço de e-mail válido",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/pt/template/redija-e-edite-documentos-10x-mais-rapido.webp",
+      "alt": "Interface de redação de documentos com IA"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/pt/template/hero-mockup-rtl.png",
+      "alt": "Interface de redação de documentos com IA RTL"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+---
+import getTranslation from "@utils/getTranslation";
+
+const { translations } = Astro.props;
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+---
+
+<div
+  class="post-footer panel vstack sm:hstack gap-3 justify-between justifybetween border-top py-4 mt-4 xl:py-9 xl:mt-9"
+>
+  <ul class="nav-x gap-narrow text-primary">
+    <li>
+      <span class="text-black dark:text-white me-narrow"
+        >{translation.tags}</span
+      >
+    </li>
+    <li>
+      <a href="#" class="gap-0"
+        >Marketing <span class="text-black dark:text-white">,</span></a
+      >
+    </li>
+    <li>
+      <a href="#" class="gap-0"
+        >Strategies <span class="text-black dark:text-white">,</span></a
+      >
+    </li>
+    <li>
+      <a href="#" class="gap-0"
+        >Boost <span class="text-black dark:text-white">,</span></a
+      >
+    </li>
+    <li><a href="#" class="gap-0">Business</a></li>
+  </ul>
+  <ul class="post-share-icons nav-x gap-narrow">
+    <li class="me-1">
+      <span class="text-black dark:text-white">{translation.share}</span>
+    </li>
+    <li>
+      <a
+        class="btn btn-md btn-outline-gray-100 w-32px lg:w-40px h-32px lg:h-40px text-dark dark:text-white dark:border-gray-600 hover:bg-primary hover:border-primary hover:text-white rounded-circle"
+        href="#"><i class="unicon-logo-facebook icon-1"></i></a
+      >
+    </li>
+    <li>
+      <a
+        class="btn btn-md btn-outline-gray-100 w-32px lg:w-40px h-32px lg:h-40px text-dark dark:text-white dark:border-gray-600 hover:bg-primary hover:border-primary hover:text-white rounded-circle"
+        href="#"><i class="unicon-logo-x-filled icon-1"></i></a
+      >
+    </li>
+    <li>
+      <a
+        class="btn btn-md btn-outline-gray-100 w-32px lg:w-40px h-32px lg:h-40px text-dark dark:text-white dark:border-gray-600 hover:bg-primary hover:border-primary hover:text-white rounded-circle"
+        href="#"><i class="unicon-email icon-1"></i></a
+      >
+    </li>
+    <li>
+      <a
+        class="btn btn-md btn-outline-gray-100 w-32px lg:w-40px h-32px lg:h-40px text-dark dark:text-white dark:border-gray-600 hover:bg-primary hover:border-primary hover:text-white rounded-circle"
+        href="#"><i class="unicon-link icon-1"></i></a
+      >
+    </li>
+  </ul>
+</div>

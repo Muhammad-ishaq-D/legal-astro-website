@@ -1,0 +1,38 @@
+{
+  "en": {
+    "sectionLabel": "Pricing",
+    "title": "Simple, scalable pricing.",
+    "description": "No extra charges. No hidden fees.",
+    "disclaimer": "Prices exclude any applicable taxes."
+  },
+  "uk": {
+    "sectionLabel": "Ціни",
+    "title": "Прості та гнучкі тарифи.",
+    "description": "Без додаткових платежів. Без прихованих комісій.",
+    "disclaimer": "Ціни вказано без урахування відповідних податків."
+  },
+  "de": {
+    "sectionLabel": "Preise",
+    "title": "Einfache, skalierbare Preise.",
+    "description": "Keine zusätzlichen Kosten. Keine versteckten Gebühren.",
+    "disclaimer": "Die Preise verstehen sich zuzüglich der geltenden Steuern."
+  },
+  "fr": {
+    "sectionLabel": "Tarifs",
+    "title": "Des tarifs simples et évolutifs.",
+    "description": "Pas de frais supplémentaires. Pas de frais cachés.",
+    "disclaimer": "Les prix n'incluent pas les taxes applicables."
+  },
+  "it": {
+    "sectionLabel": "Prezzi",
+    "title": "Prezzi semplici e scalabili.",
+    "description": "Nessun costo aggiuntivo. Nessuna spesa nascosta.",
+    "disclaimer": "I prezzi non includono le tasse applicabili."
+  },
+  "pt": {
+    "sectionLabel": "Preços",
+    "title": "Preços simples e escaláveis.",
+    "description": "Sem custos extra. Sem taxas ocultas.",
+    "disclaimer": "Os preços excluem quaisquer impostos aplicáveis."
+  }
+}

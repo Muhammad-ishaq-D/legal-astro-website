@@ -1,0 +1,226 @@
+---
+// src/components/ContactModal.astro
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/contactModal.json";
+
+const t = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+---
+
+<div id="uc-contact-modal" class="uc-modal" data-uc-modal="overlay: true">
+  <div
+    class="uc-modal-dialog lg:max-w-650px bg-secondary text-dark dark:bg-gray-800 dark:text-white rounded-1-5"
+  >
+    <button
+      class="uc-modal-close-default top-0 ltr:end-0 rtl:start-0 rtl:end-auto m-2 p-0 border-0 icon-2 lg:icon-3 btn btn-md dark:text-white transition-transform duration-150 hover:rotate-90"
+      type="button"
+    >
+      <i class="unicon-close"></i>
+    </button>
+
+    <div class="panel vstack gap-2 md:gap-4 text-center">
+      <div class="panel cstack px-3 md:px-4 py-4 md:py-8 m-0 lg:mx-auto">
+        <div
+          class="panel vstack justify-center items-center gap-2 sm:gap-4 text-center"
+        >
+          <h4 id="modal-title" class="h5 lg:h4 m-0">{t.title}</h4>
+
+          <!-- Form Container -->
+          <div
+            id="contact-form-container"
+            class="panel w-100 sm:w-350px md:w-500px mx-auto"
+          >
+            <form id="contact-form" class="vstack gap-2" novalidate>
+              <div class="vstack lg:hstack gap-2">
+                <input
+                  id="firstName"
+                  name="firstName"
+                  class="form-control h-48px w-100 md:w-1/2 bg-white dark:border-white dark:text-dark"
+                  type="text"
+                  placeholder={t.firstNamePlaceholder}
+                  required
+                  pattern=".{1,}"
+                  title="This field is required"
+                />
+                <input
+                  id="lastName"
+                  name="lastName"
+                  class="form-control h-48px w-100 md:w-1/2 bg-white dark:border-white dark:text-dark"
+                  type="text"
+                  placeholder={t.lastNamePlaceholder}
+                  required
+                  pattern=".{1,}"
+                  title="This field is required"
+                />
+              </div>
+              <div class="vstack lg:hstack gap-2">
+                <input
+                  id="email"
+                  name="email"
+                  class="form-control h-48px w-100 md:w-1/2 bg-white dark:border-white dark:text-dark"
+                  type="email"
+                  placeholder={t.emailPlaceholder}
+                  required
+                  pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                  title="Please enter a valid email address"
+                />
+                <input
+                  id="phone"
+                  name="phone"
+                  class="form-control h-48px w-100 md:w-1/2 rtl:text-end bg-white dark:border-white dark:text-dark"
+                  type="tel"
+                  placeholder={t.phonePlaceholder}
+                  required
+                  pattern=".{1,}"
+                  title="This field is required"
+                />
+              </div>
+              <input
+                id="companyName"
+                name="companyName"
+                class="form-control h-48px w-full bg-white dark:border-white dark:text-dark"
+                type="text"
+                placeholder={t.companyPlaceholder}
+                required
+                pattern=".{1,}"
+                title="This field is required"
+              />
+              <button
+                id="submit-button"
+                class="btn btn-primary btn-md text-white mt-2"
+                type="submit"
+              >
+                <span class="button-text">{t.submitButton}</span>
+                <span class="button-loader d-none">
+                  <i class="unicon-loading-rotate icon-spin"></i>
+                </span>
+              </button>
+              <p class="fs-7 opacity-70 mt-2 text-center">
+                {t.description}
+              </p>
+            </form>
+          </div>
+
+          <!-- Success Message Container (hidden by default) -->
+          <div
+            id="success-message"
+            class="panel w-100 sm:w-350px md:w-500px mx-auto d-none"
+          >
+            <div class="vstack gap-4 text-center">
+              <i class="unicon-check-circle icon-4xl text-primary"></i>
+              <h4 class="h5">{t.thankYouTitle}</h4>
+              <p class="fs-6">{t.thankYouMessage}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const form = document.getElementById("contact-form") as HTMLFormElement;
+    const formContainer = document.getElementById("contact-form-container");
+    const successMessage = document.getElementById("success-message");
+    const modalTitle = document.getElementById("modal-title");
+    const submitButton = document.getElementById(
+      "submit-button"
+    ) as HTMLButtonElement;
+    const buttonText = submitButton?.querySelector(".button-text");
+    const buttonLoader = submitButton?.querySelector(".button-loader");
+
+    const API_URL = "https://app.legalweave.com/api/contact";
+
+    const setLoading = (isLoading: boolean) => {
+      const inputs = form?.querySelectorAll("input");
+      inputs?.forEach((input) => {
+        input.disabled = isLoading;
+      });
+      if (submitButton) {
+        submitButton.disabled = isLoading;
+      }
+
+      if (isLoading) {
+        buttonText?.classList.add("d-none");
+        buttonLoader?.classList.remove("d-none");
+      } else {
+        buttonText?.classList.remove("d-none");
+        buttonLoader?.classList.add("d-none");
+      }
+    };
+
+    const showSuccess = () => {
+      formContainer?.classList.add("d-none");
+      modalTitle?.classList.add("d-none");
+      successMessage?.classList.remove("d-none");
+    };
+
+    form?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      // Check browser validation
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const formData = new FormData(form);
+      const firstName = formData.get("firstName") as string;
+      const lastName = formData.get("lastName") as string;
+      const email = formData.get("email") as string;
+      const phone = formData.get("phone") as string;
+      const companyName = formData.get("companyName") as string;
+
+      const payload = {
+        name: `${firstName} ${lastName}`,
+        phone,
+        email,
+        source: "site",
+        companyName,
+      };
+
+      console.log("Sending payload:", payload); // Debug log
+
+      try {
+        setLoading(true);
+
+        const response = await fetch(API_URL, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+            "Accept-Encoding": "gzip, deflate, br",
+            Connection: "keep-alive",
+          },
+          body: JSON.stringify(payload),
+        });
+
+        if (!response.ok) {
+          const errorData = await response.json().catch(() => ({}));
+          throw new Error(
+            errorData.message || `HTTP error! status: ${response.status}`
+          );
+        }
+
+        showSuccess();
+      } catch (error) {
+        console.error("Error:", error);
+        // Show error to user
+        const errorMessage = document.createElement("p");
+        errorMessage.className = "text-danger mt-2";
+        errorMessage.textContent =
+          error.message ||
+          "An error occurred while submitting the form. Please try again.";
+        form.appendChild(errorMessage);
+        // Remove error message after 5 seconds
+        setTimeout(() => errorMessage.remove(), 5000);
+        // Reset form state on error
+        setLoading(false);
+      }
+    });
+  });
+</script>

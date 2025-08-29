@@ -1,0 +1,38 @@
+{
+  "en": {
+    "title": "Security & Legal",
+    "securityOverview": "Security",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service"
+  },
+  "uk": {
+    "title": "Безпека та Право",
+    "securityOverview": "Безпека",
+    "privacyPolicy": "Політика конфіденційності",
+    "termsOfService": "Умови надання послуг"
+  },
+  "de": {
+    "title": "Sicherheit & Rechtliches",
+    "securityOverview": "Sicherheit",
+    "privacyPolicy": "Datenschutzrichtlinie",
+    "termsOfService": "Nutzungsbedingungen"
+  },
+  "fr": {
+    "title": "Sécurité et Juridique",
+    "securityOverview": "Sécurité",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfService": "Conditions d'utilisation"
+  },
+  "it": {
+    "title": "Sicurezza e Legale",
+    "securityOverview": "Sicurezza",
+    "privacyPolicy": "Informativa sulla privacy",
+    "termsOfService": "Termini di servizio"
+  },
+  "pt": {
+    "title": "Segurança e Jurídico",
+    "securityOverview": "Segurança",
+    "privacyPolicy": "Política de Privacidade",
+    "termsOfService": "Termos de Serviço"
+  }
+}

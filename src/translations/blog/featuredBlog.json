@@ -1,0 +1,74 @@
+{
+  "en": {
+    "category": "Best Practices",
+    "title": "The AI Playbook for Faster Due Diligence",
+    "slug": "the-ai-playbook-for-faster-due-diligence",
+    "imageAlt": "The AI Playbook for Faster Due Diligence",
+    "imageSrc": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+    "avatar": "https://siteimages.b-cdn.net/ai/images/en/avatars/4.webp",
+    "author": "Michael Johnson",
+    "date": "Jul 25, 2025",
+    "excerpt": "Discover a systematic approach to leveraging AI for bulk document review and risk identification that can drastically cut down your team's review time.",
+    "continueReading": "Continue reading"
+  },
+  "uk": {
+    "category": "Найкращі практики",
+    "title": "ШІ-плейбук для швидшої юридичної перевірки",
+    "slug": "shi-pleibuk-dlia-shvydshoi-yurydychnoi-perevirky",
+    "imageAlt": "ШІ-плейбук для швидшої юридичної перевірки",
+    "imageSrc": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+    "avatar": "https://siteimages.b-cdn.net/ai/images/uk/avatars/4.webp",
+    "author": "Олександр Коваленко",
+    "date": "25 липня 2025",
+    "excerpt": "Дізнайтеся про системний підхід до використання ШІ для групового аналізу документів та виявлення ризиків, що може значно скоротити час на перевірку.",
+    "continueReading": "Читати далі"
+  },
+  "de": {
+    "category": "Best Practices",
+    "title": "Das KI-Playbook für eine schnellere Due Diligence",
+    "slug": "das-ki-playbook-fuer-eine-schnellere-due-diligence",
+    "imageAlt": "Das KI-Playbook für eine schnellere Due Diligence",
+    "imageSrc": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+    "avatar": "https://siteimages.b-cdn.net/ai/images/de/avatars/4.webp",
+    "author": "Klaus Weber",
+    "date": "25. Juli 2025",
+    "excerpt": "Entdecken Sie einen systematischen Ansatz zur Nutzung von KI für die Massenprüfung von Dokumenten und die Risikoerkennung, der die Prüfungszeit Ihres Teams drastisch verkürzen kann.",
+    "continueReading": "Weiterlesen"
+  },
+  "fr": {
+    "category": "Meilleures pratiques",
+    "title": "Le playbook de l'IA pour un audit juridique plus rapide",
+    "slug": "le-playbook-ia-pour-audit-juridique-plus-rapide",
+    "imageAlt": "Le playbook de l'IA pour un audit juridique plus rapide",
+    "imageSrc": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+    "avatar": "https://siteimages.b-cdn.net/ai/images/fr/avatars/4.webp",
+    "author": "Pierre Dubois",
+    "date": "25 juillet 2025",
+    "excerpt": "Découvrez une approche systématique pour utiliser l'IA dans l'analyse de documents en masse et l'identification des risques, réduisant ainsi considérablement le temps d'analyse de votre équipe.",
+    "continueReading": "Continuer la lecture"
+  },
+  "it": {
+    "category": "Best Practice",
+    "title": "Il playbook AI per una due diligence più rapida",
+    "slug": "il-playbook-ai-per-una-due-diligence-piu-rapida",
+    "imageAlt": "Il playbook AI per una due diligence più rapida",
+    "imageSrc": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+    "avatar": "https://siteimages.b-cdn.net/ai/images/it/avatars/4.webp",
+    "author": "Giulia Ricci",
+    "date": "25 luglio 2025",
+    "excerpt": "Scopri un approccio sistematico per sfruttare l'AI nella revisione massiva di documenti e nell'identificazione dei rischi, riducendo drasticamente i tempi di revisione del tuo team.",
+    "continueReading": "Continua a leggere"
+  },
+  "pt": {
+    "title": "O playbook de IA para uma auditoria jurídica mais rápida",
+    "category": "Melhores Práticas",
+    "slug": "o-playbook-de-ia-para-auditoria-juridica-rapida",
+    "imageAlt": "O playbook de IA para uma auditoria jurídica mais rápida",
+    "imageSrc": "https://siteimages.b-cdn.net/ai/images/blog/ai-playbook-due-diligence.webp",
+    "avatar": "https://siteimages.b-cdn.net/ai/images/pt/avatars/4.webp",
+    "author": "Carlos Almeida",
+    "date": "25 de julho de 2025",
+    "excerpt": "Descubra uma abordagem sistemática para alavancar a IA na revisão de documentos em massa e identificação de riscos, o que pode reduzir drasticamente o tempo de revisão da sua equipa.",
+    "continueReading": "Continuar a ler"
+  }
+}

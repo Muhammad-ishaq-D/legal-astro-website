@@ -1,0 +1,44 @@
+{
+  "en": {
+    "title": "Simple, scalable pricing.",
+    "description": "No extra charges. No hidden fees.",
+    "monthlyTab": "Monthly",
+    "yearlyTab": "Yearly",
+    "disclaimer": "Prices exclude any applicable taxes."
+  },
+  "uk": {
+    "title": "Прості та гнучкі тарифи.",
+    "description": "Без додаткових платежів. Без прихованих комісій.",
+    "monthlyTab": "Щомісяця",
+    "yearlyTab": "Щороку",
+    "disclaimer": "Ціни вказано без урахування відповідних податків."
+  },
+  "de": {
+    "title": "Einfache, skalierbare Preise.",
+    "description": "Keine zusätzlichen Kosten. Keine versteckten Gebühren.",
+    "monthlyTab": "Monatlich",
+    "yearlyTab": "Jährlich",
+    "disclaimer": "Die Preise verstehen sich zuzüglich der geltenden Steuern."
+  },
+  "fr": {
+    "title": "Des tarifs simples et évolutifs.",
+    "description": "Pas de frais supplémentaires. Pas de frais cachés.",
+    "monthlyTab": "Mensuel",
+    "yearlyTab": "Annuel",
+    "disclaimer": "Les prix n'incluent pas les taxes applicables."
+  },
+  "it": {
+    "title": "Prezzi semplici e scalabili.",
+    "description": "Nessun costo aggiuntivo. Nessuna spesa nascosta.",
+    "monthlyTab": "Mensile",
+    "yearlyTab": "Annuale",
+    "disclaimer": "I prezzi non includono le tasse applicabili."
+  },
+  "pt": {
+    "title": "Preços simples e escaláveis.",
+    "description": "Sem custos extra. Sem taxas ocultas.",
+    "monthlyTab": "Mensal",
+    "yearlyTab": "Anual",
+    "disclaimer": "Os preços excluem quaisquer impostos aplicáveis."
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "en": {
+      "title": "Ensuring timely delivery and maximum efficiency",
+      "description": "We offers advanced project management features such as Gantt charts, task dependencies, and resource allocation",
+      "linkText": "Let's find out",
+      "imageAlt": "Ensuring timely delivery and maximum efficiency",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/template/home-four-feature-01.png",
+      "icon": "unicon-cloud-download"
+    },
+    "ar": {
+      "title": "ضمان التسليم في الوقت المحدد والكفاءة القصوى",
+      "description": "نحن نقدم ميزات إدارة المشاريع المتقدمة مثل مخططات جانت وتبعيات المهام وتخصيص الموارد",
+      "linkText": "دعنا نكتشف",
+      "imageAlt": "ضمان التسليم في الوقت المحدد والكفاءة القصوى"
+    },
+    "zh": {
+      "title": "确保及时交付和最高效率",
+      "description": "我们提供先进的项目管理功能，如甘特图、任务依赖关系和资源分配",
+      "linkText": "让我们了解一下",
+      "imageAlt": "确保及时交付和最高效率"
+    }
+  },
+  {
+    "en": {
+      "title": "No more digging endless reports and spreadsheets",
+      "description": "An all-in-one customer service platform that helps you balance everything your customers need to be happy.",
+      "linkText": "See all spreadsheets",
+      "imageAlt": "No more digging endless reports and spreadsheets",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/template/home-four-feature-02.png",
+      "icon": "unicon-course"
+    },
+    "ar": {
+      "title": "لا مزيد من البحث في التقارير وجداول البيانات اللا نهائية",
+      "description": "منصة خدمة العملاء الشاملة التي تساعدك على توازن كل ما يحتاجه عملاؤك ليكونوا سعداء.",
+      "linkText": "عرض جميع جداول البيانات",
+      "imageAlt": "لا مزيد من البحث في التقارير وجداول البيانات اللا نهائية"
+    },
+    "zh": {
+      "title": "不再挖掘无穷无尽的报告和电子表格",
+      "description": "一个全能的客户服务平台，帮助您平衡客户快乐所需的一切。",
+      "linkText": "查看所有电子表格",
+      "imageAlt": "不再挖掘无穷无尽的报告和电子表格"
+    }
+  },
+  {
+    "en": {
+      "title": "Share files, and communicate with your team in real-time",
+      "description": "You can easily assign tasks, share files, and communicate with your team in real-time, no matter where they are located.",
+      "linkText": "See apps & integrations",
+      "imageAlt": "Share files, and communicate with your team in real-time",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/template/home-four-feature-03.png",
+      "icon": "unicon-volume-block-storage"
+    },
+    "ar": {
+      "title": "شارك الملفات وتواصل مع فريقك في الوقت الفعلي، بغض النظر عن مكان تواجدهم.",
+      "description": "يمكنك بسهولة تعيين المهام ومشاركة الملفات والتواصل مع فريقك في الوقت الفعلي، بغض النظر عن مكان تواجدهم.",
+      "linkText": "عرض التطبيقات والتكاملات",
+      "imageAlt": "شارك الملفات وتواصل مع فريقك في الوقت الفعلي"
+    },
+    "zh": {
+      "title": "实时共享文件并与您的团队沟通",
+      "description": "您可以轻松分配任务、共享文件，并与您的团队实时沟通，无论他们身在何处。",
+      "linkText": "查看应用程序和集成",
+      "imageAlt": "实时共享文件并与您的团队沟通"
+    }
+  },
+  {
+    "en": {
+      "title": "Collaboration is made seamless with LegalWeave",
+      "description": "Get real-time access to approvals, comments and version tracking. Smart features like variables and conditional logic help you eliminate Tool errors.",
+      "linkText": "Let's find out",
+      "imageAlt": "Collaboration is made seamless with LegalWeave",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/template/home-four-feature-04.png",
+      "icon": "unicon-model"
+    },
+    "ar": {
+      "title": "التعاون أصبح سلسًا مع LegalWeave",
+      "description": "احصل على وصول فوري للموافقات والتعليقات وتتبع الإصدارات. الميزات الذكية مثل المتغيرات والمنطق الشرطي تساعدك على القضاء على أخطاء الأداة.",
+      "linkText": "دعنا نكتشف",
+      "imageAlt": "التعاون أصبح سلسًا مع LegalWeave"
+    },
+    "zh": {
+      "title": "与LegalWeave无缝协作",
+      "description": "实时访问审批、评论和版本跟踪。变量和条件逻辑等智能功能帮助您消除工具错误。",
+      "linkText": "让我们了解一下",
+      "imageAlt": "与LegalWeave无缝协作"
+    }
+  },
+  {
+    "en": {
+      "title": "A CRM tools help you keep track of leads",
+      "description": "Join the thousands of satisfied users and take your business to the next level. Trusted by over 2,500 startups.",
+      "linkText": "See all features",
+      "imageAlt": "A CRM tools help you keep track of leads",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/template/home-four-feature-04.png",
+      "icon": "unicon-analytics"
+    },
+    "ar": {
+      "title": "أدوات إدارة علاقات العملاء تساعدك على تتبع العملاء المحتملين",
+      "description": "انضم إلى آلاف المستخدمين الراضين وارتق بعملك إلى المستوى التالي. موثوق به من قبل أكثر من 2500 شركة ناشئة.",
+      "linkText": "عرض جميع الميزات",
+      "imageAlt": "أدوات إدارة علاقات العملاء تساعدك على تتبع العملاء المحتملين"
+    },
+    "zh": {
+      "title": "CRM工具帮助您跟踪潜在客户",
+      "description": "加入数千名满意用户的行列，将您的业务提升到新的水平。受到超过2500家初创公司的信赖。",
+      "linkText": "查看所有功能",
+      "imageAlt": "CRM工具帮助您跟踪潜在客户"
+    }
+  }
+]

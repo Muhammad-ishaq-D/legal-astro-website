@@ -1,0 +1,48 @@
+---
+import getTranslation from "@utils/getTranslation";
+
+const { translations } = Astro.props;
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+);
+---
+
+<div
+  class="post-author panel py-4 px-3 sm:p-3 xl:p-4 bg-gray-25 dark:bg-opacity-5 rounded lg:rounded-2"
+>
+  <div class="row g-4 items-center">
+    <div class="col-12 sm:col-5 xl:col-3">
+      <figure
+        class="featured-image m-0 rounded ratio ratio-1x1 uc-transition-toggle overflow-hidden"
+      >
+        <img
+          class="media-cover image uc-transition-scale-up uc-transition-opaque"
+          src="https://siteimages.b-cdn.net/ai/images/blog/post-author.jpg"
+          alt="Amir Nisi"
+        />
+      </figure>
+    </div>
+    <div class="col">
+      <div class="panel vstack items-start gap-2 md:gap-3">
+        <h4 class="h5 m-0">{translation.name}</h4>
+        <p class="fs-6">
+          {translation.bio}
+        </p>
+        <ul class="nav-x gap-1 text-gray-400 dark:text-white">
+          <li>
+            <a href="#medium"><i class="icon-2 unicon-logo-medium"></i></a>
+          </li>
+          <li>
+            <a href="#x"><i class="icon-2 unicon-logo-x-filled"></i></a>
+          </li>
+          <li>
+            <a href="#instagram"><i class="icon-2 unicon-logo-linkedin"></i></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,112 @@
+---
+import getTranslation from "@utils/getTranslation";
+import pricingTiersTranslations from "@translations/pricing/pricingTiers.json";
+
+interface Props {
+  yearly?: boolean;
+}
+
+const { yearly = false } = Astro.props as Props;
+
+// Define Enterprise tier names in all languages
+const enterpriseNames = {
+  en: "Enterprise",
+  uk: "Тариф Enterprise",
+  de: "Enterprise-Paket",
+  fr: "Plan Entreprise",
+  it: "Piano Enterprise",
+  pt: "Plano Empresarial",
+};
+
+const isEnterpriseTier = (name: string) => {
+  return Object.values(enterpriseNames).includes(name);
+};
+---
+
+{
+  pricingTiersTranslations.map((tierTranslations: any) => {
+    const tier = getTranslation(
+      tierTranslations,
+      Astro.currentLocale,
+      Astro.locals.defaultLocale
+    );
+
+    return (
+      <div>
+        <div class="tier panel vstack gap-2 xl:gap-4 px-3 py-4 sm:p-4 lg:p-6 rounded lg:rounded-2 bg-secondary dark:bg-gray-800">
+          {tier.isPopular && (
+            <span class="position-absolute top-0 ltr:end-0 rtl:start-0 m-2 d-inline-flex py-narrow px-1 bg-primary rounded-1 text-white fs-7 fw-medium">
+              {tier.popularLabel}
+            </span>
+          )}
+
+          <div class="panel">
+            <h3 class="title h5 sm:h4 dark:text-white">{tier.name}</h3>
+            <p class="desc dark:text-whiteopacity-70 dark:opacity-80">
+              {tier.description}
+            </p>
+          </div>
+
+          <div class="panel">
+            <div class="panel vstack gap-narrow">
+              <h5 class="title h3 sm:h2 m-0 dark:text-white">
+                {yearly ? tier.yearlyPrice : tier.monthlyPrice}
+              </h5>
+              <span class="fs-7 opacity-70">{tier.priceNote}</span>
+              <div class="vstack gap-1 justify-center text-center mt-3">
+                <a
+                  href={
+                    isEnterpriseTier(tier.name)
+                      ? "#uc-contact-modal"
+                      : `https://app.legalweave.com/${Astro.currentLocale || "en"}/signup`
+                  }
+                  data-uc-toggle={isEnterpriseTier(tier.name) ? "" : undefined}
+                  class={`btn btn-md sm:btn-sm lg:btn-md ${
+                    isEnterpriseTier(tier.name)
+                      ? "btn-dark text-white dark:bg-white dark:text-dark dark:hover:bg-secondary"
+                      : "btn-primary text-white"
+                  }`}
+                >
+                  {tier.buttonText}
+                </a>
+                <span class="fs-7 opacity-70 min-h-24px">
+                  {tier.buttonSubtext}
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel vstack gap-2">
+              <span class="fs-6 fw-bold dark:text-white">
+                {tier.featuresHeader}
+              </span>
+              {/* @ts-ignore, check the reason why in Homepage Pricing component */}
+              {tier.features.map((feature: string) => (
+                <div class="hstack gap-1 fs-7">
+                  <i class="cstack w-16px h-16px bg-primary text-white rounded-circle unicon-checkmark fw-bold" />
+                  <span>{feature}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {tier.name === "Business" && (
+            <div class="position-absolute bottom-0 ltr:end-0 rtl:start-0 m-2 d-none md:d-block">
+              <img
+                class="w-100px lg:w-128px d-block dark:d-none"
+                src="https://siteimages.b-cdn.net/ai/images/template/money.svg"
+                alt="money"
+              />
+              <img
+                class="w-100px lg:w-128px d-none dark:d-block"
+                src="https://siteimages.b-cdn.net/ai/images/template/money-dark.svg"
+                alt="money-dark"
+              />
+            </div>
+          )}
+        </div>
+      </div>
+    );
+  })
+}

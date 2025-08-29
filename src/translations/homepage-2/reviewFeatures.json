@@ -1,0 +1,116 @@
+[
+  {
+    "en": {
+      "title": "Seamless Collaboration",
+      "description": "Co-edit documents in real-time. All changes are saved and synced instantly, eliminating version control chaos.",
+      "icon": "unicon-document",
+      "link": "/products/drafting"
+    },
+    "uk": {
+      "title": "Спільна робота в реальному часі",
+      "description": "Редагуйте документи разом. Усі зміни миттєво зберігаються та синхронізуються, усуваючи хаос версій.",
+      "icon": "unicon-document",
+      "link": "/products/drafting"
+    },
+    "de": {
+      "title": "Nahtlose Zusammenarbeit",
+      "description": "Bearbeiten Sie Dokumente in Echtzeit. Änderungen werden sofort gespeichert, was das Versionschaos beseitigt.",
+      "icon": "unicon-document",
+      "link": "/products/drafting"
+    },
+    "fr": {
+      "title": "Collaboration transparente",
+      "description": "Co-éditez des documents en temps réel. Les modifications sont enregistrées instantanément, éliminant le chaos des versions.",
+      "icon": "unicon-document",
+      "link": "/products/drafting"
+    },
+    "it": {
+      "title": "Collaborazione perfetta",
+      "description": "Modifica i documenti in tempo reale. Le modifiche vengono salvate istantaneamente, eliminando il caos delle versioni.",
+      "icon": "unicon-document",
+      "link": "/products/drafting"
+    },
+    "pt": {
+      "title": "Colaboração em tempo real",
+      "description": "Coedite documentos em tempo real. As alterações são guardadas instantaneamente, eliminando o caos de versões.",
+      "icon": "unicon-document",
+      "link": "/products/drafting"
+    }
+  },
+  {
+    "en": {
+      "title": "Intelligent Knowledge Hub",
+      "description": "Transform your documents into a living knowledge base. Instantly find clauses, precedents, and data across all your files.",
+      "icon": "unicon-model",
+      "link": "/products/vault"
+    },
+    "uk": {
+      "title": "Інтелектуальна база знань",
+      "description": "Перетворіть документи на живу базу знань. Миттєво знаходьте пункти, прецеденти та дані у всіх файлах.",
+      "icon": "unicon-model",
+      "link": "/products/vault"
+    },
+    "de": {
+      "title": "Intelligenter Wissenshub",
+      "description": "Verwandeln Sie Dokumente in eine lebendige Wissensdatenbank. Finden Sie sofort Klauseln und Präzedenzfälle.",
+      "icon": "unicon-model",
+      "link": "/products/vault"
+    },
+    "fr": {
+      "title": "Hub de connaissances intelligent",
+      "description": "Transformez vos documents en une base de connaissances vivante. Trouvez instantanément des clauses et des précédents.",
+      "icon": "unicon-model",
+      "link": "/products/vault"
+    },
+    "it": {
+      "title": "Hub di conoscenza intelligente",
+      "description": "Trasforma i tuoi documenti in una base di conoscenza viva. Trova istantaneamente clausole e precedenti.",
+      "icon": "unicon-model",
+      "link": "/products/vault"
+    },
+    "pt": {
+      "title": "Hub de conhecimento inteligente",
+      "description": "Transforme seus documentos numa base de conhecimento viva. Encontre instantaneamente cláusulas e precedentes.",
+      "icon": "unicon-model",
+      "link": "/products/vault"
+    }
+  },
+  {
+    "en": {
+      "title": "AI-Powered Playbooks",
+      "description": "Enforce your standards with custom checklists, or leverage our library of expert-built playbooks.",
+      "icon": "unicon-task-approved",
+      "link": "/products/review"
+    },
+    "uk": {
+      "title": "Плейбуки на основі ШІ",
+      "description": "Впроваджуйте свої стандарти за допомогою чек-листів або використовуйте нашу бібліотеку готових плейбуків.",
+      "icon": "unicon-task-approved",
+      "link": "/products/review"
+    },
+    "de": {
+      "title": "KI-gestützte Playbooks",
+      "description": "Setzen Sie Ihre Standards mit Checklisten durch oder nutzen Sie unsere Bibliothek mit Experten-Playbooks.",
+      "icon": "unicon-task-approved",
+      "link": "/products/review"
+    },
+    "fr": {
+      "title": "Playbooks alimentés par l'IA",
+      "description": "Appliquez vos standards avec des checklists personnalisées ou utilisez notre bibliothèque de playbooks d'experts.",
+      "icon": "unicon-task-approved",
+      "link": "/products/review"
+    },
+    "it": {
+      "title": "Playbook basati su AI",
+      "description": "Applica i tuoi standard con checklist personalizzate o utilizza la nostra libreria di playbook di esperti.",
+      "icon": "unicon-task-approved",
+      "link": "/products/review"
+    },
+    "pt": {
+      "title": "Playbooks com tecnologia de IA",
+      "description": "Aplique os seus padrões com checklists personalizadas ou utilize a nossa biblioteca de playbooks de especialistas.",
+      "icon": "unicon-task-approved",
+      "link": "/products/review"
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "title": "Company",
+    "customers": "Customers"
+  },
+  "uk": {
+    "title": "Компанія",
+    "customers": "Клієнти"
+  },
+  "de": {
+    "title": "Unternehmen",
+    "customers": "Kunden"
+  },
+  "fr": {
+    "title": "Entreprise",
+    "customers": "Clients"
+  },
+  "it": {
+    "title": "Azienda",
+    "customers": "Clienti"
+  },
+  "pt": {
+    "title": "Empresa",
+    "customers": "Clientes"
+  }
+}

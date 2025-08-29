@@ -1,0 +1,170 @@
+[
+  {
+    "en": {
+      "title": "Your AI Drafting Toolkit",
+      "description": "Each agent is a specialized tool designed to handle a specific drafting task in one click. Instantly generate new clauses from templates, rephrase paragraphs for clarity, apply flawless formatting, or even translate sections—automating the manual work so you can focus on strategy.",
+      "linkText": "Try AI Agents",
+      "imageAlt": "Your AI Drafting Toolkit",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/your-ai-drafting-toolkit.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Ваш набір інструментів для створення документів",
+      "description": "Кожен агент — це спеціалізований інструмент для конкретного завдання. Миттєво генеруйте пункти, перефразовуйте абзаци, форматуйте або перекладайте текст, автоматизуючи ручну роботу, щоб ви могли зосередитися на стратегії.",
+      "linkText": "Спробувати ШІ-агентів",
+      "imageAlt": "Ваш набір інструментів для створення документів",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/vash-nabir-instrumentiv-dlya-stvorennya-dokumentiv.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Ihr KI-Entwurfs-Toolkit",
+      "description": "Jeder Agent ist ein spezialisiertes Werkzeug für eine bestimmte Entwurfsaufgabe. Generieren Sie sofort neue Klauseln, formulieren Sie Absätze um oder formatieren Sie Text – und automatisieren Sie die manuelle Arbeit, um sich auf die Strategie zu konzentrieren.",
+      "linkText": "KI-Agenten testen",
+      "imageAlt": "Ihr KI-Entwurfs-Toolkit",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/ihr-ki-entwurfs-toolkit.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Votre boîte à outils de rédaction IA",
+      "description": "Chaque agent est un outil spécialisé conçu pour gérer une tâche de rédaction spécifique en un clic. Générez instantanément de nouvelles clauses, reformulez des paragraphes, appliquez une mise en forme parfaite ou traduisez des sections, en automatisant le travail manuel.",
+      "linkText": "Essayer les agents IA",
+      "imageAlt": "Votre boîte à outils de rédaction IA",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/votre-boite-a-outils-de-redaction-ia.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Il tuo toolkit di redazione AI",
+      "description": "Ogni agente è uno strumento specializzato progettato per gestire un compito specifico di redazione con un clic. Genera istantaneamente nuove clausole, riformula paragrafi, applica formattazione impeccabile o traduci sezioni, automatizzando il lavoro manuale.",
+      "linkText": "Prova gli agenti AI",
+      "imageAlt": "Il tuo toolkit di redazione AI",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/il-tuo-toolkit-di-redazione-ai.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "O seu kit de ferramentas de redação com IA",
+      "description": "Cada agente é uma ferramenta especializada projetada para lidar com uma tarefa específica de redação em um clique. Gere instantaneamente novas cláusulas, reformule parágrafos, aplique formatação perfeita ou traduza seções, automatizando o trabalho manual.",
+      "linkText": "Experimente os agentes de IA",
+      "imageAlt": "O seu kit de ferramentas de redação com IA",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/o-seu-kit-de-ferramentas-de-redacao-com-ia.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "Collaborate in Real-Time",
+      "description": "Share your document with your team and work together in real-time. Track changes, add comments, and resolve issues collaboratively. Our AI assistant helps maintain consistency across all edits.",
+      "linkText": "Start Collaborating",
+      "imageAlt": "Collaborate in Real-Time",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/collaborate-in-real-time.webp",
+      "icon": "unicon-users-alt",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Співпрацюйте в реальному часі",
+      "description": "Поділіться документом з командою та працюйте разом у реальному часі. Відстежуйте зміни, додавайте коментарі та вирішуйте питання спільно. Наш ШІ-асистент допомагає підтримувати узгодженість усіх правок.",
+      "linkText": "Почати співпрацю",
+      "imageAlt": "Співпрацюйте в реальному часі",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/spivpratsiuite-v-realnomu-chasi.webp",
+      "icon": "unicon-users-alt",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Echtzeit-Zusammenarbeit",
+      "description": "Teilen Sie Ihr Dokument mit Ihrem Team und arbeiten Sie in Echtzeit zusammen. Verfolgen Sie Änderungen, fügen Sie Kommentare hinzu und lösen Sie Probleme gemeinsam. Unser KI-Assistent hilft, die Konsistenz aller Bearbeitungen zu gewährleisten.",
+      "linkText": "Zusammenarbeit starten",
+      "imageAlt": "Echtzeit-Zusammenarbeit",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/echtzeit-zusammenarbeit.webp",
+      "icon": "unicon-users-alt",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Collaborez en temps réel",
+      "description": "Partagez votre document avec votre équipe et travaillez ensemble en temps réel. Suivez les modifications, ajoutez des commentaires et résolvez les problèmes en collaboration. Notre assistant IA aide à maintenir la cohérence de toutes les modifications.",
+      "linkText": "Commencer la collaboration",
+      "imageAlt": "Collaborez en temps réel",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/collaborez-en-temps-reel.webp",
+      "icon": "unicon-users-alt",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Collabora in tempo reale",
+      "description": "Condividi il tuo documento con il team e lavorate insieme in tempo reale. Tieni traccia delle modifiche, aggiungi commenti e risolvi i problemi in modo collaborativo. Il nostro assistente AI aiuta a mantenere la coerenza tra tutte le modifiche.",
+      "linkText": "Inizia a collaborare",
+      "imageAlt": "Collabora in tempo reale",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/collabora-in-tempo-reale.webp",
+      "icon": "unicon-users-alt",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Colabore em tempo real",
+      "description": "Compartilhe seu documento com sua equipe e trabalhem juntos em tempo real. Acompanhe alterações, adicione comentários e resolva problemas de forma colaborativa. Nosso assistente de IA ajuda a manter a consistência em todas as edições.",
+      "linkText": "Começar a colaborar",
+      "imageAlt": "Colabore em tempo real",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/colabore-em-tempo-real.webp",
+      "icon": "unicon-users-alt",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "Track Changes and Version History",
+      "description": "Never lose track of document changes. Our version history feature lets you see who changed what and when, with the ability to revert to any previous version. Compare different versions side by side and merge changes with confidence.",
+      "linkText": "Learn More",
+      "imageAlt": "Track Changes and Version History",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/track-changes-and-version-history.webp",
+      "icon": "unicon-history",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Відстежуйте зміни та історію версій",
+      "description": "Ніколи не втрачайте контроль над змінами в документах. Наша функція історії версій дозволяє бачити, хто, що і коли змінив, з можливістю повернутися до будь-якої попередньої версії. Порівнюйте різні версії та об'єднуйте зміни з упевненістю.",
+      "linkText": "Дізнатися більше",
+      "imageAlt": "Відстежуйте зміни та історію версій",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/vidstezhuite-zminy-ta-istoriyu-versii.webp",
+      "icon": "unicon-history",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Änderungsverfolgung und Versionsverlauf",
+      "description": "Verlieren Sie nie den Überblick über Dokumentänderungen. Mit unserer Versionsverlauf-Funktion sehen Sie, wer was und wann geändert hat, mit der Möglichkeit, zu jeder früheren Version zurückzukehren. Vergleichen Sie verschiedene Versionen und führen Sie Änderungen sicher zusammen.",
+      "linkText": "Mehr erfahren",
+      "imageAlt": "Änderungsverfolgung und Versionsverlauf",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/anderungsverfolgung-und-versionsverlauf.webp",
+      "icon": "unicon-history",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Suivi des modifications et historique des versions",
+      "description": "Ne perdez jamais la trace des modifications de documents. Notre fonction d'historique des versions vous permet de voir qui a modifié quoi et quand, avec la possibilité de revenir à n'importe quelle version précédente. Comparez différentes versions et fusionnez les modifications en toute confiance.",
+      "linkText": "En savoir plus",
+      "imageAlt": "Suivi des modifications et historique des versions",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/suivi-des-modifications-et-historique-des-versions.webp",
+      "icon": "unicon-history",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Traccia modifiche e cronologia versioni",
+      "description": "Non perdere mai traccia delle modifiche ai documenti. La nostra funzione di cronologia versioni ti permette di vedere chi ha modificato cosa e quando, con la possibilità di tornare a qualsiasi versione precedente. Confronta diverse versioni e unisci le modifiche con sicurezza.",
+      "linkText": "Scopri di più",
+      "imageAlt": "Traccia modifiche e cronologia versioni",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/traccia-modifiche-e-cronologia-versioni.webp",
+      "icon": "unicon-history",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Controle de alterações e histórico de versões",
+      "description": "Nunca perca o controle das alterações nos documentos. Nossa função de histórico de versões permite ver quem mudou o quê e quando, com a capacidade de reverter para qualquer versão anterior. Compare diferentes versões e mescle alterações com confiança.",
+      "linkText": "Saiba mais",
+      "imageAlt": "Controle de alterações e histórico de versões",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/controle-de-alteracoes-e-historico-de-versoes.webp",
+      "icon": "unicon-history",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  }
+]

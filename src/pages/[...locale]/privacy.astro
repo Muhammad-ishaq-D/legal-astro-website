@@ -1,0 +1,150 @@
+---
+import Layout from "@layouts/Layout.astro";
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/privacy.json";
+import type { PrivacyTranslation } from "../../types/translations";
+
+export function getStaticPaths() {
+  // Define the non-default locales you want to support
+  return [undefined, "uk", "fr", "it", "de", "pt"].map((locale) => ({
+    params: { locale },
+  }));
+}
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+) as PrivacyTranslation;
+
+const meta = {
+  title: translation.title,
+  description:
+    "Privacy Policy for LegalWeave - AI-powered legal services platform",
+};
+
+const opengraph = {
+  title: translation.title,
+  description: meta.description,
+  type: "website",
+};
+
+const twitter = {
+  title: translation.title,
+  description: meta.description,
+  card: "summary_large_image",
+};
+---
+
+<Layout title={meta.title} description={meta.description}>
+  <main>
+    <!-- Header Section -->
+    <section
+      class="section panel py-10 lg:py-12"
+      style="padding-top: 4rem; padding-top: clamp(3rem, 8vw, 6rem);"
+    >
+      <div class="container max-w-4xl">
+        <div class="panel text-center">
+          <h1 class="h1 lg:display-6 mb-2">{translation.title}</h1>
+          <p class="fs-6 text-gray-600 dark:text-gray-400">
+            {translation.lastUpdated}
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="section panel pb-6 lg:pb-8">
+      <div class="container max-w-4xl">
+        <div class="panel prose prose-lg max-w-none dark:prose-invert">
+          <!-- Introduction -->
+          <div class="mb-6">
+            <p class="text-lg leading-relaxed">{translation.introduction}</p>
+          </div>
+
+          <!-- Information We Collect -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.informationWeCollect.title}</h2>
+
+            <div class="mb-6">
+              <h3 class="h5 mb-3">
+                {translation.informationWeCollect.personalInfo.title}
+              </h3>
+              <p class="leading-relaxed">
+                {translation.informationWeCollect.personalInfo.content}
+              </p>
+            </div>
+
+            <div class="mb-6">
+              <h3 class="h5 mb-3">
+                {translation.informationWeCollect.legalDocuments.title}
+              </h3>
+              <p class="leading-relaxed">
+                {translation.informationWeCollect.legalDocuments.content}
+              </p>
+            </div>
+
+            <div class="mb-6">
+              <h3 class="h5 mb-3">
+                {translation.informationWeCollect.usageData.title}
+              </h3>
+              <p class="leading-relaxed">
+                {translation.informationWeCollect.usageData.content}
+              </p>
+            </div>
+          </div>
+
+          <!-- How We Use Information -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.howWeUseInformation.title}</h2>
+            <p class="leading-relaxed">
+              {translation.howWeUseInformation.content}
+            </p>
+          </div>
+
+          <!-- Information Sharing -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.informationSharing.title}</h2>
+            <p class="leading-relaxed">
+              {translation.informationSharing.content}
+            </p>
+          </div>
+
+          <!-- Data Security -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.dataSecurity.title}</h2>
+            <p class="leading-relaxed">{translation.dataSecurity.content}</p>
+          </div>
+
+          <!-- Data Retention -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.dataRetention.title}</h2>
+            <p class="leading-relaxed">{translation.dataRetention.content}</p>
+          </div>
+
+          <!-- Your Rights -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.yourRights.title}</h2>
+            <p class="leading-relaxed">{translation.yourRights.content}</p>
+          </div>
+
+          <!-- Contact -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.contact.title}</h2>
+            <p class="leading-relaxed">{translation.contact.content}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .prose h2 {
+    @apply border-b border-gray-200 dark:border-gray-700 pb-2;
+  }
+
+  .prose h3 {
+    @apply text-primary dark:text-secondary;
+  }
+</style>

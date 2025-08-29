@@ -1,0 +1,32 @@
+{
+  "en": {
+    "label": "Customer Success Stories",
+    "title": "Leading Legal Teams: How They Innovate with LegalWeave",
+    "description": "Discover how forward-thinking law firms and in-house legal departments leverage our AI platform to transform their workflows, enhance efficiency, and drive impactful results."
+  },
+  "uk": {
+    "label": "Історії успіху клієнтів",
+    "title": "Провідні юридичні команди: інновації з LegalWeave",
+    "description": "Дізнайтеся, як прогресивні юридичні фірми та внутрішні юридичні відділи використовують нашу ШІ-платформу для трансформації робочих процесів, підвищення ефективності та досягнення вагомих результатів."
+  },
+  "de": {
+    "label": "Erfolgsgeschichten unserer Kunden",
+    "title": "Führende Rechtsteams: Innovation mit LegalWeave",
+    "description": "Entdecken Sie, wie zukunftsorientierte Kanzleien und Rechtsabteilungen unsere KI-Plattform nutzen, um ihre Arbeitsabläufe zu transformieren, die Effizienz zu steigern und beeindruckende Ergebnisse zu erzielen."
+  },
+  "fr": {
+    "label": "Histoires de réussite de nos clients",
+    "title": "Équipes juridiques de premier plan : comment elles innovent avec LegalWeave",
+    "description": "Découvrez comment des cabinets d'avocats et des services juridiques avant-gardistes exploitent notre plateforme d'IA pour transformer leurs flux de travail, améliorer leur efficacité et obtenir des résultats significatifs."
+  },
+  "it": {
+    "label": "Storie di successo dei clienti",
+    "title": "Team legali all'avanguardia: come innovano con LegalWeave",
+    "description": "Scopri come studi legali e dipartimenti legali interni innovativi sfruttano la nostra piattaforma AI per trasformare i flussi di lavoro, migliorare l'efficienza e ottenere risultati di grande impatto."
+  },
+  "pt": {
+    "label": "Histórias de sucesso de clientes",
+    "title": "Equipas jurídicas líderes: como inovam com a LegalWeave",
+    "description": "Descubra como escritórios de advocacia e departamentos jurídicos inovadores aproveitam a nossa plataforma de IA para transformar os seus fluxos de trabalho, aumentar a eficiência e alcançar resultados impactantes."
+  }
+}

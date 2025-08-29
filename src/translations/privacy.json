@@ -1,0 +1,266 @@
+{
+  "en": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: December 2024",
+    "introduction": "At LegalWeave, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our AI-powered legal services platform.",
+    "informationWeCollect": {
+      "title": "Information We Collect",
+      "personalInfo": {
+        "title": "Personal Information",
+        "content": "We collect information you provide directly to us, such as when you create an account, use our services, or contact us. This may include your name, email address, phone number, organization details, and billing information."
+      },
+      "legalDocuments": {
+        "title": "Legal Documents and Content",
+        "content": "When you upload documents or use our AI services, we may process and store your legal documents, contracts, and related content to provide our services. We treat all legal content with the highest level of confidentiality."
+      },
+      "usageData": {
+        "title": "Usage Data",
+        "content": "We automatically collect information about how you use our platform, including your interactions with our AI tools, feature usage patterns, and technical data such as IP addresses, browser types, and device information."
+      }
+    },
+    "howWeUseInformation": {
+      "title": "How We Use Your Information",
+      "content": "We use the information we collect to provide, maintain, and improve our services; process transactions; communicate with you; comply with legal obligations; and protect our users and platform security."
+    },
+    "informationSharing": {
+      "title": "Information Sharing and Disclosure",
+      "content": "We do not sell, trade, or rent your personal information to third parties. We may share information only as described in this policy, such as with your consent, to comply with laws, or to protect rights and safety."
+    },
+    "dataSecurity": {
+      "title": "Data Security",
+      "content": "We implement appropriate technical and organizational measures to protect your information against unauthorized access, alteration, disclosure, or destruction. This includes encryption, access controls, and regular security assessments."
+    },
+    "dataRetention": {
+      "title": "Data Retention",
+      "content": "We retain your information for as long as necessary to provide our services and fulfill the purposes outlined in this policy, unless a longer retention period is required by law."
+    },
+    "yourRights": {
+      "title": "Your Rights",
+      "content": "Depending on your location, you may have certain rights regarding your personal information, including the right to access, update, or delete your information. Contact us to exercise these rights."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "content": "If you have any questions about this Privacy Policy, please contact us at contact@legalweave.com or through our support channels."
+    }
+  },
+  "uk": {
+    "title": "Політика конфіденційності",
+    "lastUpdated": "Останнє оновлення: грудень 2024",
+    "introduction": "У LegalWeave ми прагнемо захистити вашу конфіденційність та забезпечити безпеку вашої особистої інформації. Ця Політика конфіденційності пояснює, як ми збираємо, використовуємо, розкриваємо та захищаємо вашу інформацію під час використання нашої платформи юридичних послуг на базі ШІ.",
+    "informationWeCollect": {
+      "title": "Інформація, яку ми збираємо",
+      "personalInfo": {
+        "title": "Особиста інформація",
+        "content": "Ми збираємо інформацію, яку ви надаєте нам безпосередньо, наприклад, коли створюєте акаунт, користуєтеся нашими послугами або зв'язуєтеся з нами. Це може включати ваше ім'я, електронну адресу, номер телефону, деталі організації та платіжну інформацію."
+      },
+      "legalDocuments": {
+        "title": "Юридичні документи та контент",
+        "content": "Коли ви завантажуєте документи або використовуєте наші ШІ-сервіси, ми можемо обробляти та зберігати ваші юридичні документи, контракти та пов'язаний контент для надання наших послуг. Ми ставимося до всього юридичного контенту з найвищим рівнем конфіденційності."
+      },
+      "usageData": {
+        "title": "Дані використання",
+        "content": "Ми автоматично збираємо інформацію про те, як ви використовуєте нашу платформу, включаючи ваші взаємодії з нашими ШІ-інструментами, шаблони використання функцій та технічні дані, такі як IP-адреси, типи браузерів та інформацію про пристрої."
+      }
+    },
+    "howWeUseInformation": {
+      "title": "Як ми використовуємо вашу інформацію",
+      "content": "Ми використовуємо зібрану інформацію для надання, підтримки та покращення наших послуг; обробки транзакцій; спілкування з вами; дотримання юридичних зобов'язань; та захисту наших користувачів і безпеки платформи."
+    },
+    "informationSharing": {
+      "title": "Обмін інформацією та розкриття",
+      "content": "Ми не продаємо, не обмінюємо та не здаємо в оренду вашу особисту інформацію третім сторонам. Ми можемо ділитися інформацією лише як описано в цій політиці, наприклад, за вашою згодою, для дотримання законів або для захисту прав і безпеки."
+    },
+    "dataSecurity": {
+      "title": "Безпека даних",
+      "content": "Ми впроваджуємо відповідні технічні та організаційні заходи для захисту вашої інформації від несанкціонованого доступу, зміни, розкриття чи знищення. Це включає шифрування, контроль доступу та регулярні оцінки безпеки."
+    },
+    "dataRetention": {
+      "title": "Зберігання даних",
+      "content": "Ми зберігаємо вашу інформацію стільки, скільки необхідно для надання наших послуг та виконання цілей, викладених у цій політиці, якщо тривалий період зберігання не вимагається законом."
+    },
+    "yourRights": {
+      "title": "Ваші права",
+      "content": "Залежно від вашого місцезнаходження, ви можете мати певні права щодо вашої особистої інформації, включаючи право на доступ, оновлення або видалення вашої інформації. Зв'яжіться з нами для реалізації цих прав."
+    },
+    "contact": {
+      "title": "Зв'яжіться з нами",
+      "content": "Якщо у вас є питання щодо цієї Політики конфіденційності, будь ласка, зв'яжіться з нами за адресою contact@legalweave.com або через наші канали підтримки."
+    }
+  },
+  "de": {
+    "title": "Datenschutzrichtlinie",
+    "lastUpdated": "Zuletzt aktualisiert: Dezember 2024",
+    "introduction": "Bei LegalWeave verpflichten wir uns, Ihre Privatsphäre zu schützen und die Sicherheit Ihrer persönlichen Daten zu gewährleisten. Diese Datenschutzrichtlinie erklärt, wie wir Ihre Informationen sammeln, verwenden, offenlegen und schützen, wenn Sie unsere KI-gestützte Rechtsdienstleistungsplattform nutzen.",
+    "informationWeCollect": {
+      "title": "Informationen, die wir sammeln",
+      "personalInfo": {
+        "title": "Persönliche Informationen",
+        "content": "Wir sammeln Informationen, die Sie uns direkt zur Verfügung stellen, beispielsweise wenn Sie ein Konto erstellen, unsere Dienste nutzen oder uns kontaktieren. Dies kann Ihren Namen, E-Mail-Adresse, Telefonnummer, Organisationsdetails und Rechnungsinformationen umfassen."
+      },
+      "legalDocuments": {
+        "title": "Rechtsdokumente und Inhalte",
+        "content": "Wenn Sie Dokumente hochladen oder unsere KI-Dienste nutzen, können wir Ihre Rechtsdokumente, Verträge und verwandte Inhalte verarbeiten und speichern, um unsere Dienste bereitzustellen. Wir behandeln alle rechtlichen Inhalte mit höchster Vertraulichkeit."
+      },
+      "usageData": {
+        "title": "Nutzungsdaten",
+        "content": "Wir sammeln automatisch Informationen darüber, wie Sie unsere Plattform nutzen, einschließlich Ihrer Interaktionen mit unseren KI-Tools, Nutzungsmustern von Funktionen und technischen Daten wie IP-Adressen, Browsertypen und Geräteinformationen."
+      }
+    },
+    "howWeUseInformation": {
+      "title": "Wie wir Ihre Informationen verwenden",
+      "content": "Wir verwenden die gesammelten Informationen, um unsere Dienste bereitzustellen, zu warten und zu verbessern; Transaktionen zu verarbeiten; mit Ihnen zu kommunizieren; rechtliche Verpflichtungen zu erfüllen; und unsere Nutzer und Plattformsicherheit zu schützen."
+    },
+    "informationSharing": {
+      "title": "Informationsaustausch und -offenlegung",
+      "content": "Wir verkaufen, tauschen oder vermieten Ihre persönlichen Informationen nicht an Dritte. Wir können Informationen nur wie in dieser Richtlinie beschrieben teilen, beispielsweise mit Ihrer Zustimmung, zur Einhaltung von Gesetzen oder zum Schutz von Rechten und Sicherheit."
+    },
+    "dataSecurity": {
+      "title": "Datensicherheit",
+      "content": "Wir implementieren angemessene technische und organisatorische Maßnahmen, um Ihre Informationen vor unbefugtem Zugriff, Änderung, Offenlegung oder Zerstörung zu schützen. Dies umfasst Verschlüsselung, Zugriffskontrollen und regelmäßige Sicherheitsbewertungen."
+    },
+    "dataRetention": {
+      "title": "Datenspeicherung",
+      "content": "Wir speichern Ihre Informationen so lange, wie es notwendig ist, um unsere Dienste bereitzustellen und die in dieser Richtlinie dargelegten Zwecke zu erfüllen, es sei denn, eine längere Aufbewahrungsfrist ist gesetzlich vorgeschrieben."
+    },
+    "yourRights": {
+      "title": "Ihre Rechte",
+      "content": "Je nach Ihrem Standort haben Sie möglicherweise bestimmte Rechte in Bezug auf Ihre persönlichen Informationen, einschließlich des Rechts auf Zugriff, Aktualisierung oder Löschung Ihrer Informationen. Kontaktieren Sie uns, um diese Rechte auszuüben."
+    },
+    "contact": {
+      "title": "Kontaktieren Sie uns",
+      "content": "Wenn Sie Fragen zu dieser Datenschutzrichtlinie haben, kontaktieren Sie uns bitte unter contact@legalweave.com oder über unsere Support-Kanäle."
+    }
+  },
+  "fr": {
+    "title": "Politique de confidentialité",
+    "lastUpdated": "Dernière mise à jour : décembre 2024",
+    "introduction": "Chez LegalWeave, nous nous engageons à protéger votre vie privée et à assurer la sécurité de vos informations personnelles. Cette Politique de confidentialité explique comment nous collectons, utilisons, divulguons et protégeons vos informations lorsque vous utilisez notre plateforme de services juridiques alimentée par l'IA.",
+    "informationWeCollect": {
+      "title": "Informations que nous collectons",
+      "personalInfo": {
+        "title": "Informations personnelles",
+        "content": "Nous collectons les informations que vous nous fournissez directement, par exemple lorsque vous créez un compte, utilisez nos services ou nous contactez. Cela peut inclure votre nom, adresse e-mail, numéro de téléphone, détails de l'organisation et informations de facturation."
+      },
+      "legalDocuments": {
+        "title": "Documents juridiques et contenu",
+        "content": "Lorsque vous téléchargez des documents ou utilisez nos services d'IA, nous pouvons traiter et stocker vos documents juridiques, contrats et contenu associé pour fournir nos services. Nous traitons tout contenu juridique avec le plus haut niveau de confidentialité."
+      },
+      "usageData": {
+        "title": "Données d'utilisation",
+        "content": "Nous collectons automatiquement des informations sur la façon dont vous utilisez notre plateforme, y compris vos interactions avec nos outils d'IA, les modèles d'utilisation des fonctionnalités et les données techniques telles que les adresses IP, les types de navigateurs et les informations sur les appareils."
+      }
+    },
+    "howWeUseInformation": {
+      "title": "Comment nous utilisons vos informations",
+      "content": "Nous utilisons les informations que nous collectons pour fournir, maintenir et améliorer nos services ; traiter les transactions ; communiquer avec vous ; respecter les obligations légales ; et protéger nos utilisateurs et la sécurité de la plateforme."
+    },
+    "informationSharing": {
+      "title": "Partage et divulgation d'informations",
+      "content": "Nous ne vendons, n'échangeons ni ne louons vos informations personnelles à des tiers. Nous ne pouvons partager des informations que comme décrit dans cette politique, par exemple avec votre consentement, pour se conformer aux lois ou pour protéger les droits et la sécurité."
+    },
+    "dataSecurity": {
+      "title": "Sécurité des données",
+      "content": "Nous mettons en place des mesures techniques et organisationnelles appropriées pour protéger vos informations contre l'accès non autorisé, la modification, la divulgation ou la destruction. Cela inclut le chiffrement, les contrôles d'accès et les évaluations de sécurité régulières."
+    },
+    "dataRetention": {
+      "title": "Conservation des données",
+      "content": "Nous conservons vos informations aussi longtemps que nécessaire pour fournir nos services et accomplir les objectifs décrits dans cette politique, sauf si une période de conservation plus longue est requise par la loi."
+    },
+    "yourRights": {
+      "title": "Vos droits",
+      "content": "Selon votre localisation, vous pouvez avoir certains droits concernant vos informations personnelles, y compris le droit d'accéder, de mettre à jour ou de supprimer vos informations. Contactez-nous pour exercer ces droits."
+    },
+    "contact": {
+      "title": "Nous contacter",
+      "content": "Si vous avez des questions concernant cette Politique de confidentialité, veuillez nous contacter à contact@legalweave.com ou via nos canaux de support."
+    }
+  },
+  "it": {
+    "title": "Informativa sulla privacy",
+    "lastUpdated": "Ultimo aggiornamento: dicembre 2024",
+    "introduction": "In LegalWeave, ci impegniamo a proteggere la vostra privacy e garantire la sicurezza delle vostre informazioni personali. Questa Informativa sulla privacy spiega come raccogliamo, utilizziamo, divulghiamo e proteggiamo le vostre informazioni quando utilizzate la nostra piattaforma di servizi legali alimentata dall'IA.",
+    "informationWeCollect": {
+      "title": "Informazioni che raccogliamo",
+      "personalInfo": {
+        "title": "Informazioni personali",
+        "content": "Raccogliamo le informazioni che ci fornite direttamente, ad esempio quando create un account, utilizzate i nostri servizi o ci contattate. Questo può includere il vostro nome, indirizzo email, numero di telefono, dettagli dell'organizzazione e informazioni di fatturazione."
+      },
+      "legalDocuments": {
+        "title": "Documenti legali e contenuti",
+        "content": "Quando caricate documenti o utilizzate i nostri servizi di IA, possiamo elaborare e memorizzare i vostri documenti legali, contratti e contenuti correlati per fornire i nostri servizi. Trattiamo tutti i contenuti legali con il massimo livello di riservatezza."
+      },
+      "usageData": {
+        "title": "Dati di utilizzo",
+        "content": "Raccogliamo automaticamente informazioni su come utilizzate la nostra piattaforma, incluse le vostre interazioni con i nostri strumenti di IA, i modelli di utilizzo delle funzionalità e dati tecnici come indirizzi IP, tipi di browser e informazioni sui dispositivi."
+      }
+    },
+    "howWeUseInformation": {
+      "title": "Come utilizziamo le vostre informazioni",
+      "content": "Utilizziamo le informazioni che raccogliamo per fornire, mantenere e migliorare i nostri servizi; elaborare transazioni; comunicare con voi; rispettare gli obblighi legali; e proteggere i nostri utenti e la sicurezza della piattaforma."
+    },
+    "informationSharing": {
+      "title": "Condivisione e divulgazione delle informazioni",
+      "content": "Non vendiamo, scambiamo o affittiamo le vostre informazioni personali a terze parti. Possiamo condividere informazioni solo come descritto in questa politica, ad esempio con il vostro consenso, per rispettare le leggi o per proteggere diritti e sicurezza."
+    },
+    "dataSecurity": {
+      "title": "Sicurezza dei dati",
+      "content": "Implementiamo misure tecniche e organizzative appropriate per proteggere le vostre informazioni da accesso non autorizzato, alterazione, divulgazione o distruzione. Questo include crittografia, controlli di accesso e valutazioni di sicurezza regolari."
+    },
+    "dataRetention": {
+      "title": "Conservazione dei dati",
+      "content": "Conserviamo le vostre informazioni per il tempo necessario a fornire i nostri servizi e raggiungere gli scopi delineati in questa politica, a meno che un periodo di conservazione più lungo non sia richiesto dalla legge."
+    },
+    "yourRights": {
+      "title": "I vostri diritti",
+      "content": "A seconda della vostra posizione, potreste avere certi diritti riguardo alle vostre informazioni personali, incluso il diritto di accedere, aggiornare o cancellare le vostre informazioni. Contattateci per esercitare questi diritti."
+    },
+    "contact": {
+      "title": "Contattateci",
+      "content": "Se avete domande su questa Informativa sulla privacy, contattateci a contact@legalweave.com o attraverso i nostri canali di supporto."
+    }
+  },
+  "pt": {
+    "title": "Política de Privacidade",
+    "lastUpdated": "Última atualização: dezembro de 2024",
+    "introduction": "Na LegalWeave, estamos comprometidos em proteger a sua privacidade e garantir a segurança das suas informações pessoais. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos as suas informações quando utiliza a nossa plataforma de serviços jurídicos alimentada por IA.",
+    "informationWeCollect": {
+      "title": "Informações que coletamos",
+      "personalInfo": {
+        "title": "Informações pessoais",
+        "content": "Coletamos informações que nos fornece diretamente, como quando cria uma conta, usa os nossos serviços ou entra em contato connosco. Isto pode incluir o seu nome, endereço de email, número de telefone, detalhes da organização e informações de faturação."
+      },
+      "legalDocuments": {
+        "title": "Documentos legais e conteúdo",
+        "content": "Quando carrega documentos ou usa os nossos serviços de IA, podemos processar e armazenar os seus documentos legais, contratos e conteúdo relacionado para fornecer os nossos serviços. Tratamos todo o conteúdo legal com o mais alto nível de confidencialidade."
+      },
+      "usageData": {
+        "title": "Dados de utilização",
+        "content": "Coletamos automaticamente informações sobre como utiliza a nossa plataforma, incluindo as suas interações com as nossas ferramentas de IA, padrões de uso de funcionalidades e dados técnicos como endereços IP, tipos de navegador e informações do dispositivo."
+      }
+    },
+    "howWeUseInformation": {
+      "title": "Como usamos as suas informações",
+      "content": "Usamos as informações que coletamos para fornecer, manter e melhorar os nossos serviços; processar transações; comunicar consigo; cumprir obrigações legais; e proteger os nossos utilizadores e a segurança da plataforma."
+    },
+    "informationSharing": {
+      "title": "Partilha e divulgação de informações",
+      "content": "Não vendemos, trocamos ou alugamos as suas informações pessoais a terceiros. Podemos partilhar informações apenas como descrito nesta política, como com o seu consentimento, para cumprir leis ou para proteger direitos e segurança."
+    },
+    "dataSecurity": {
+      "title": "Segurança de dados",
+      "content": "Implementamos medidas técnicas e organizacionais apropriadas para proteger as suas informações contra acesso não autorizado, alteração, divulgação ou destruição. Isto inclui encriptação, controlos de acesso e avaliações de segurança regulares."
+    },
+    "dataRetention": {
+      "title": "Retenção de dados",
+      "content": "Retemos as suas informações pelo tempo necessário para fornecer os nossos serviços e cumprir os propósitos delineados nesta política, a menos que um período de retenção mais longo seja exigido por lei."
+    },
+    "yourRights": {
+      "title": "Os seus direitos",
+      "content": "Dependendo da sua localização, pode ter certos direitos em relação às suas informações pessoais, incluindo o direito de aceder, atualizar ou eliminar as suas informações. Entre em contato connosco para exercer estes direitos."
+    },
+    "contact": {
+      "title": "Contacte-nos",
+      "content": "Se tem questões sobre esta Política de Privacidade, entre em contato connosco em contact@legalweave.com ou através dos nossos canais de suporte."
+    }
+  }
+}

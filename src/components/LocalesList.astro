@@ -1,0 +1,24 @@
+---
+import { getRelativeLocaleUrl } from "astro:i18n";
+---
+
+<ul class="nav-y gap-1 fw-medium items-end">
+  {
+    Astro.locals.locales.map((locale) => (
+      <li>
+        <a
+          href={getRelativeLocaleUrl(
+            locale.code,
+            Astro.url.pathname.slice(
+              Astro.currentLocale === Astro.locals.defaultLocale
+                ? 0
+                : Astro.currentLocale.length + 1
+            )
+          )}
+        >
+          {locale.name}
+        </a>
+      </li>
+    ))
+  }
+</ul>

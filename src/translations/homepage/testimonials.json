@@ -1,0 +1,242 @@
+[
+  {
+    "en": {
+      "quote": "I now bill for work that used to eat my evenings. LegalWeave saves me 10+ hours a week — and lets me charge like I'm working 60.",
+      "name": "Jordan Miller",
+      "position": "Managing Partner, Sterling Legal",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/brands/13.svg",
+        "alt": "Sterling Legal logo"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/avatars/1.webp",
+        "alt": "Jordan Miller"
+      }
+    },
+    "uk": {
+      "quote": "Тепер я виставляю рахунки за роботу, яка раніше забирала мої вечори. LegalWeave економить мені понад 10 годин на тиждень і дозволяє працювати ефективніше.",
+      "name": "Олександр Мельник",
+      "position": "Керуючий партнер, Veritas",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/brands/13.svg",
+        "alt": "Veritas logo"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/avatars/1.webp",
+        "alt": "Олександр Мельник"
+      }
+    },
+    "de": {
+      "quote": "Ich kann jetzt Arbeit in Rechnung stellen, die früher meine Abende in Anspruch nahm. LegalWeave spart mir mehr als 10 Stunden pro Woche — und lässt mich so abrechnen, als ob ich 60 arbeite.",
+      "name": "Lukas Schmidt",
+      "position": "Managing Partner, Bauer & Schmidt",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/brands/13.svg",
+        "alt": "Kanzlei Schmidt & Becker Logo"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/avatars/1.webp",
+        "alt": "Lukas Schmidt"
+      }
+    },
+    "fr": {
+      "quote": "Je facture maintenant du travail qui me prenait mes soirées. LegalWeave me fait gagner plus de 10 heures par semaine et me permet de facturer comme si j'en travaillais 60.",
+      "name": "Antoine Dubois",
+      "position": "Associé Gérant, Moreau Avocats",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/brands/13.svg",
+        "alt": "Logo Moreau Avocats"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/avatars/1.webp",
+        "alt": "Antoine Dubois"
+      }
+    },
+    "it": {
+      "quote": "Ora fatturo per il lavoro che prima mi occupava le serate. LegalWeave mi fa risparmiare più di 10 ore a settimana e mi permette di fatturare come se ne lavorassi 60.",
+      "name": "Marco Ferrari",
+      "position": "Managing Partner, Lex Romana",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/brands/13.svg",
+        "alt": "Logo Studio Legale Ferrari"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/avatars/1.webp",
+        "alt": "Marco Ferrari"
+      }
+    },
+    "pt": {
+      "quote": "Agora cobro por trabalho que antes consumia as minhas noites. A LegalWeave poupa-me mais de 10 horas por semana — e permite-me faturar como se estivesse a trabalhar 60.",
+      "name": "Tiago Santos",
+      "position": "Sócio-Gerente, Crux Advocacia",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/brands/13.svg",
+        "alt": "Logo Santos & Costa Advogados"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/avatars/1.webp",
+        "alt": "Tiago Santos"
+      }
+    }
+  },
+  {
+    "en": {
+      "quote": "Before LegalWeave, reviewing contracts felt like a time sink. Now I fly through them. What used to take me an afternoon now gets done over lunch.",
+      "name": "James Mitchell",
+      "position": "Associate Counsel, Apex Legal",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/brands/14.svg",
+        "alt": "Apex Legal logo"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/avatars/2.webp",
+        "alt": "James Mitchell"
+      }
+    },
+    "uk": {
+      "quote": "До LegalWeave перевірка договорів забирала купу часу. Тепер я роблю це миттєво. Те, на що раніше йшов цілий день, тепер я встигаю зробити за обід.",
+      "name": "Ігор Шевченко",
+      "position": "Юрисконсульт, Горизонт",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/brands/14.svg",
+        "alt": "Горизонт logo"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/avatars/2.webp",
+        "alt": "Ігор Шевченко"
+      }
+    },
+    "de": {
+      "quote": "Vor LegalWeave war die Vertragsprüfung ein Zeitfresser. Jetzt fliege ich da nur so durch. Was früher einen Nachmittag dauerte, erledige ich jetzt in der Mittagspause.",
+      "name": "Anna Wagner",
+      "position": "Syndikusanwältin, Mauerfest Anwälte",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/brands/14.svg",
+        "alt": "Wagner GmbH Logo"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/avatars/3.webp",
+        "alt": "Anna Wagner"
+      }
+    },
+    "fr": {
+      "quote": "Avant LegalWeave, la révision de contrats était une perte de temps. Maintenant, je les survole. Ce qui me prenait un après-midi se fait maintenant pendant le déjeuner.",
+      "name": "Sophie Lambert",
+      "position": "Conseillère Juridique, Axiome",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/brands/14.svg",
+        "alt": "Logo Axiome"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/avatars/2.webp",
+        "alt": "Sophie Lambert"
+      }
+    },
+    "it": {
+      "quote": "Prima di LegalWeave, revisionare i contratti era una perdita di tempo. Ora li scorro velocemente. Ciò che prima richiedeva un pomeriggio, ora lo faccio durante il pranzo.",
+      "name": "Giulia Conti",
+      "position": "Consulente Legale, Greco & Esposito",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/brands/14.svg",
+        "alt": "Logo Conti S.p.A."
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/avatars/3.webp",
+        "alt": "Giulia Conti"
+      }
+    },
+    "pt": {
+      "quote": "Antes da LegalWeave, rever contratos parecia um sorvedouro de tempo. Agora, passo por eles a voar. O que me levava uma tarde, agora faço durante o almoço.",
+      "name": "Miguel Costa",
+      "position": "Advogado Interno, Silva, Santos & Associados",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/brands/14.svg",
+        "alt": "Logo Costa & Filhos"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/avatars/2.webp",
+        "alt": "Miguel Costa"
+      }
+    }
+  },
+  {
+    "en": {
+      "quote": "It's like having a paralegal that never sleeps. I draft 70% faster, spot issues quicker, and still make it home for dinner. Total game changer.",
+      "name": "Marcus Reyes",
+      "position": "Partner, SCP",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/brands/15.svg",
+        "alt": "SCP logo"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/en/avatars/3.webp",
+        "alt": "Marcus Reyes"
+      }
+    },
+    "uk": {
+      "quote": "Це ніби мати помічника юриста, який ніколи не спить. Я готую документи на 70% швидше, раніше помічаю проблеми і все одно встигаю додому на вечерю. Це просто революція.",
+      "name": "Тарас Григоренко",
+      "position": "Партнер, СПА",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/brands/15.svg",
+        "alt": "СПА logo"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/uk/avatars/3.webp",
+        "alt": "Тарас Григоренко"
+      }
+    },
+    "de": {
+      "quote": "Es ist, als hätte man einen Rechtsanwaltsfachangestellten, der niemals schläft. Ich entwerfe 70% schneller, erkenne Probleme früher und schaffe es trotzdem zum Abendessen nach Hause. Absolut bahnbrechend.",
+      "name": "Thomas Bauer",
+      "position": "Partner, Giesenberg Steiner Krug",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/brands/15.svg",
+        "alt": "Bauer & Kollegen Logo"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/de/avatars/2.webp",
+        "alt": "Thomas Bauer"
+      }
+    },
+    "fr": {
+      "quote": "C'est comme avoir un assistant juridique qui ne dort jamais. Je rédige 70% plus vite, repère les problèmes plus tôt et rentre quand même à la maison pour dîner. Ça change tout.",
+      "name": "Luc Martin",
+      "position": "Associé, Rivière & Fils",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/brands/15.svg",
+        "alt": "Logo Rivière & Fils"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/fr/avatars/3.webp",
+        "alt": "Luc Martin"
+      }
+    },
+    "it": {
+      "quote": "È come avere un assistente legale che non dorme mai. Redigo il 70% più velocemente, individuo i problemi prima e riesco comunque a tornare a casa per cena. Una svolta totale.",
+      "name": "Alessandro Romano",
+      "position": "Partner, Conti & Partners",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/brands/15.svg",
+        "alt": "Logo Studio Legale Romano"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/it/avatars/2.webp",
+        "alt": "Alessandro Romano"
+      }
+    },
+    "pt": {
+      "quote": "É como ter um assistente jurídico que nunca dorme. Redijo 70% mais rápido, identifico problemas mais cedo e ainda chego a casa a tempo para o jantar. Uma mudança radical.",
+      "name": "Miguel Silva",
+      "position": "Sócio, Veritas Juris",
+      "brandImage": {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/brands/15.svg",
+        "alt": "Logo Silva & Advogados"
+      },
+      "avatar": {
+        "src": "https://siteimages.b-cdn.net/ai/images/pt/avatars/3.webp",
+        "alt": "Miguel Silva"
+      }
+    }
+  }
+]

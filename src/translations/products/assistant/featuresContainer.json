@@ -1,0 +1,32 @@
+{
+  "en": {
+    "sectionLabel": "The AI Legal Assistant",
+    "title": "The Intelligent Core of Your Workspace.",
+    "description": "The LegalWeave Assistant is a specialized AI designed for the unique demands of legal work. It combines the power of a large language model with a deep understanding of your entire workspace—from the documents in your Vault to your current drafting and review tasks—to deliver insights with unparalleled relevance."
+  },
+  "uk": {
+    "sectionLabel": "Юридичний ШІ-асистент",
+    "title": "Інтелектуальне ядро вашого робочого простору.",
+    "description": "Асистент LegalWeave — це спеціалізований ШІ, розроблений для унікальних потреб юридичної роботи. Він поєднує потужність великої мовної моделі з глибоким розумінням усього вашого робочого простору — від документів у Сховищі до поточних завдань — для надання висновків з неперевершеною релевантністю."
+  },
+  "de": {
+    "sectionLabel": "Der KI-Rechtsassistent",
+    "title": "Der intelligente Kern Ihres Arbeitsbereichs.",
+    "description": "Der LegalWeave Assistant ist eine spezialisierte KI, die für die besonderen Anforderungen juristischer Arbeit entwickelt wurde. Er kombiniert die Leistung eines großen Sprachmodells mit einem tiefen Verständnis Ihres gesamten Arbeitsbereichs – von den Dokumenten in Ihrem Vault bis zu Ihren aktuellen Entwurfs- und Prüfungsaufgaben."
+  },
+  "fr": {
+    "sectionLabel": "L'assistant juridique IA",
+    "title": "Le cœur intelligent de votre espace de travail.",
+    "description": "L'assistant LegalWeave est une IA spécialisée conçue pour les exigences uniques du travail juridique. Il combine la puissance d'un grand modèle linguistique avec une compréhension approfondie de votre espace de travail, des documents de votre coffre-fort à vos tâches de rédaction et de révision actuelles."
+  },
+  "it": {
+    "sectionLabel": "L'assistente legale AI",
+    "title": "Il nucleo intelligente del tuo spazio di lavoro.",
+    "description": "L'assistente LegalWeave è un'intelligenza artificiale specializzata, progettata per le esigenze uniche del lavoro legale. Combina la potenza di un grande modello linguistico con una profonda comprensione del tuo intero spazio di lavoro, dai documenti nel tuo Vault ai tuoi attuali compiti di redazione e revisione."
+  },
+  "pt": {
+    "sectionLabel": "O Assistente Jurídico de IA",
+    "title": "O núcleo inteligente do seu espaço de trabalho.",
+    "description": "O Assistente LegalWeave é uma IA especializada, projetada para as exigências únicas do trabalho jurídico. Combina o poder de um grande modelo de linguagem com um profundo entendimento de todo o seu espaço de trabalho — desde os documentos no seu Cofre até às suas atuais tarefas de redação e revisão."
+  }
+}

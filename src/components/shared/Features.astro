@@ -1,0 +1,81 @@
+---
+import getTranslation from "@utils/getTranslation";
+import type { FeatureTranslation } from "../../types/translations";
+
+const { features } = Astro.props;
+---
+
+<div
+  id="features"
+  class="row child-cols-12 g-10 md:g-15 xl:g-20"
+  data-uc-scrollspy="target: >*; delay: 500; cls: uc-animation-slide-bottom-medium"
+>
+  {
+    features.map((featureTranslations, i) => {
+      const feature = getTranslation(
+        featureTranslations,
+        Astro.currentLocale,
+        Astro.locals.defaultLocale
+      ) as FeatureTranslation;
+
+      return (
+        <div>
+          <div class="feature-item panel">
+            {/* Increased the gap for more space between columns */}
+            <div class="row child-cols items-center justify-between g-4 md:g-6">
+              <div class={`col-12 md:col-6 ${i % 2 != 0 ? "md:order-2" : ""}`}>
+                <div class="panel overflow-hidden rounded-1-5 lg:rounded-2">
+                  {/* The original figure and ratio classes are kept to ensure the image displays correctly */}
+                  <figure class="featured-image m-0 rounded ratio ratio-4x3 rounded-2 overflow-hidden">
+                    <img
+                      class="media-cover image"
+                      src={feature.imageSrc}
+                      alt={feature.imageAlt}
+                      loading="lazy"
+                    />
+                  </figure>
+                </div>
+              </div>
+              <div class={`col-12 md:col-6 ${i % 2 != 0 ? "md:order-1" : ""}`}>
+                <div class="panel">
+                  {/* Slightly increased padding for better spacing */}
+                  <div class="panel vstack justify-center gap-3 h-100 sm:p-2 lg:p-4">
+                    <div>
+                      <div class="panel vstack gap-2">
+                        <span class="cstack w-48px h-48px bg-primary text-secondary rounded-1-5 mb-2 d-none lg:d-inline-flex">
+                          <i class={`icon-1 ${feature.icon}`} />
+                        </span>
+                        <h3
+                          class="h4 sm:h3 xl:h2 m-0"
+                          set:html={feature.title}
+                        />
+                        <p
+                          class="fs-6 lg:fs-5 opacity-70 dark:opacity-80"
+                          set:html={feature.description}
+                        />
+                        <a
+                          href={
+                            feature.link.startsWith("https://")
+                              ? feature.link
+                              : Astro.currentLocale &&
+                                  Astro.currentLocale !== "en"
+                                ? `/${Astro.currentLocale}${feature.link}`
+                                : feature.link
+                          }
+                          class="uc-link dark:text-secondary fw-bold hstack gap-narrow sm:mt-1"
+                        >
+                          <span set:html={feature.linkText} />
+                          <i class="position-relative icon icon-1 unicon-arrow-right rtl:rotate-180 translate-y-px" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    })
+  }
+</div>

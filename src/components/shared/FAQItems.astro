@@ -1,0 +1,29 @@
+---
+import getTranslation from "@utils/getTranslation";
+import faqItemsTranslations from "@translations/shared/faqItems.json";
+---
+
+<ul class="gap-1" data-uc-accordion="targets: > li;">
+  {
+    faqItemsTranslations.map((faqItemTranslations) => {
+      const faqItem = getTranslation(
+        faqItemTranslations,
+        Astro.currentLocale,
+        Astro.locals.defaultLocale
+      );
+
+      return (
+        <li class="panel p-3 lg:p-4 rounded-1-5 lg:rounded-2 bg-secondary dark:bg-gray-800">
+          <a
+            class="uc-accordion-title fs-5 sm:fs-4"
+            href="#"
+            set:html={faqItem.question}
+          />
+          <div class="uc-accordion-content">
+            <p set:html={faqItem.answer} />
+          </div>
+        </li>
+      );
+    })
+  }
+</ul>

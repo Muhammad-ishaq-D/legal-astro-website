@@ -1,0 +1,32 @@
+{
+  "en": {
+    "sectionLabel": "Intelligent Document Vault",
+    "title": "Unlock the Intelligence in Every Document.",
+    "description": "Your documents hold your firm's most valuable asset: its collective knowledge. The LegalWeave Vault automatically analyzes and structures this information, turning a static archive into an active, intelligent resource that powers your entire legal workflow."
+  },
+  "uk": {
+    "sectionLabel": "Інтелектуальне сховище документів",
+    "title": "Розкрийте потенціал кожного документа.",
+    "description": "Ваші документи — це найцінніший актив вашої фірми: її колективні знання. Сховище LegalWeave автоматично аналізує та структурує цю інформацію, перетворюючи статичний архів на активний, інтелектуальний ресурс, що підсилює весь ваш юридичний робочий процес."
+  },
+  "de": {
+    "sectionLabel": "Intelligenter Dokumententresor",
+    "title": "Erschließen Sie die Intelligenz in jedem Dokument.",
+    "description": "Ihre Dokumente sind das wertvollste Gut Ihrer Kanzlei: ihr kollektives Wissen. Der LegalWeave Vault analysiert und strukturiert diese Informationen automatisch und verwandelt ein statisches Archiv in eine aktive, intelligente Ressource, die Ihren gesamten juristischen Workflow antreibt."
+  },
+  "fr": {
+    "sectionLabel": "Coffre-fort de documents intelligent",
+    "title": "Libérez l'intelligence de chaque document.",
+    "description": "Vos documents détiennent l'atout le plus précieux de votre cabinet : ses connaissances collectives. Le coffre-fort LegalWeave analyse et structure automatiquement ces informations, transformant une archive statique en une ressource active et intelligente qui alimente l'ensemble de votre flux de travail juridique."
+  },
+  "it": {
+    "sectionLabel": "Archivio documenti intelligente",
+    "title": "Sblocca l'intelligenza in ogni documento.",
+    "description": "I tuoi documenti contengono il bene più prezioso del tuo studio: la sua conoscenza collettiva. Il Vault di LegalWeave analizza e struttura automaticamente queste informazioni, trasformando un archivio statico in una risorsa attiva e intelligente che alimenta l'intero flusso di lavoro legale."
+  },
+  "pt": {
+    "sectionLabel": "Cofre de documentos inteligente",
+    "title": "Desbloqueie a inteligência em cada documento.",
+    "description": "Os seus documentos contêm o ativo mais valioso da sua firma: o seu conhecimento coletivo. O Vault da LegalWeave analisa e estrutura automaticamente esta informação, transformando um arquivo estático num recurso ativo e inteligente que alimenta todo o seu fluxo de trabalho jurídico."
+  }
+}

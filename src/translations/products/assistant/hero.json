@@ -1,0 +1,104 @@
+{
+  "en": {
+    "title": "The AI Assistant for Your Entire Legal Workflow",
+    "description": "Move beyond generic Q&A. Our Assistant is connected to every part of the LegalWeave platform. Use it to instantly query documents from your Vault, summarize findings during a Review, or get suggestions while Drafting—all from one consistent, intelligent interface that understands the full context of your work.",
+    "emailPlaceholder": "Your email..",
+    "buttonText": "Try it out for free",
+    "buttonTextMobile": "Sign up",
+    "privacyPolicy": "We care about your data in our <a href='/privacy' class='uc-link text-underline dark:text-secondary'>privacy policy</a>.",
+    "emailError": "Please enter a valid email address",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/template/the-ai-assistant-for-your-entire-legal-workflow.webp",
+      "alt": "AI Assistant Interface"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/en/template/hero-mockup-rtl.png",
+      "alt": "AI Assistant Interface RTL"
+    }
+  },
+  "uk": {
+    "title": "ШІ-асистент для всього вашого юридичного процесу",
+    "description": "Це більше, ніж просто Q&A. Наш асистент пов'язаний з кожною частиною платформи LegalWeave. Використовуйте його, щоб робити запити до документів у Сховищі, узагальнювати результати під час Аналізу або отримувати пропозиції під час Створення — все з єдиного інтерфейсу, що розуміє контекст вашої роботи.",
+    "emailPlaceholder": "Ваш email..",
+    "buttonText": "Спробувати безкоштовно",
+    "buttonTextMobile": "Реєстрація",
+    "privacyPolicy": "Ми дбаємо про ваші дані згідно з нашою <a href='/uk/privacy' class='uc-link text-underline dark:text-secondary'>політикою конфіденційності</a>.",
+    "emailError": "Будь ласка, введіть дійсну електронну адресу",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/uk/template/shi-asystent-dlya-vsoho-vashoho-yurydychnoho-protsesu.webp",
+      "alt": "Інтерфейс ШІ-асистента"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/uk/template/hero-mockup-rtl.png",
+      "alt": "Інтерфейс ШІ-асистента RTL"
+    }
+  },
+  "de": {
+    "title": "Der KI-Assistent für Ihren gesamten juristischen Workflow",
+    "description": "Mehr als nur allgemeine F&A. Unser Assistent ist mit jedem Teil der LegalWeave-Plattform verbunden. Nutzen Sie ihn, um Dokumente aus Ihrem Vault abzufragen, Ergebnisse während einer Prüfung zusammenzufassen oder Vorschläge beim Entwerfen zu erhalten – alles über eine einheitliche, intelligente Schnittstelle.",
+    "emailPlaceholder": "Ihre E-Mail..",
+    "buttonText": "Kostenlos ausprobieren",
+    "buttonTextMobile": "Anmelden",
+    "privacyPolicy": "Wir kümmern uns um Ihre Daten gemäß unserer <a href='/de/privacy' class='uc-link text-underline dark:text-secondary'>Datenschutzrichtlinie</a>.",
+    "emailError": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/de/template/der-ki-assistent-fur-ihren-gesamten-juristischen-workflow.webp",
+      "alt": "KI-Assistent Oberfläche"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/de/template/hero-mockup-rtl.png",
+      "alt": "KI-Assistent Oberfläche RTL"
+    }
+  },
+  "fr": {
+    "title": "L'assistant IA pour l'ensemble de votre flux de travail juridique",
+    "description": "Allez au-delà des questions-réponses génériques. Notre assistant est connecté à chaque partie de la plateforme LegalWeave. Utilisez-le pour interroger des documents de votre coffre-fort, résumer des conclusions lors d'une analyse ou obtenir des suggestions lors de la rédaction, le tout depuis une interface unique et intelligente.",
+    "emailPlaceholder": "Votre e-mail..",
+    "buttonText": "Essayez-le gratuitement",
+    "buttonTextMobile": "S'inscrire",
+    "privacyPolicy": "Nous protégeons vos données conformément à notre <a href='/fr/privacy' class='uc-link text-underline dark:text-secondary'>politique de confidentialité</a>.",
+    "emailError": "Veuillez entrer une adresse e-mail valide",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/fr/template/l-assistant-ia-pour-l-ensemble-de-votre-flux-de-travail-juridique.webp",
+      "alt": "Interface de l'assistant IA"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/fr/template/hero-mockup-rtl.png",
+      "alt": "Interface de l'assistant IA RTL"
+    }
+  },
+  "it": {
+    "title": "L'assistente AI per il tuo intero flusso di lavoro legale",
+    "description": "Vai oltre le generiche domande e risposte. Il nostro assistente è collegato a ogni parte della piattaforma LegalWeave. Usalo per interrogare documenti dal tuo archivio, riassumere i risultati durante una revisione o ottenere suggerimenti durante la redazione, tutto da un'unica interfaccia intelligente.",
+    "emailPlaceholder": "La tua email..",
+    "buttonText": "Provalo gratuitamente",
+    "buttonTextMobile": "Registrati",
+    "privacyPolicy": "Ci prendiamo cura dei tuoi dati secondo la nostra <a href='/it/privacy' class='uc-link text-underline dark:text-secondary'>informativa sulla privacy</a>.",
+    "emailError": "Inserisci un indirizzo email valido",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/it/template/l-assistente-ai-per-il-tuo-intero-flusso-di-lavoro-legale.webp",
+      "alt": "Interfaccia dell'assistente AI"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/it/template/hero-mockup-rtl.png",
+      "alt": "Interfaccia dell'assistente AI RTL"
+    }
+  },
+  "pt": {
+    "title": "O Assistente de IA para todo o seu fluxo de trabalho jurídico",
+    "description": "Vá além do Q&A genérico. O nosso Assistente está ligado a todas as partes da plataforma LegalWeave. Use-o para consultar documentos do seu Cofre, resumir conclusões durante uma Revisão ou obter sugestões ao Redigir — tudo a partir de uma interface única e inteligente.",
+    "emailPlaceholder": "O seu e-mail..",
+    "buttonText": "Experimente de graça",
+    "buttonTextMobile": "Inscrever-se",
+    "privacyPolicy": "Cuidamos dos seus dados na nossa <a href='/pt/privacy' class='uc-link text-underline dark:text-secondary'>política de privacidade</a>.",
+    "emailError": "Por favor, insira um endereço de e-mail válido",
+    "heroImage": {
+      "src": "https://siteimages.b-cdn.net/ai/images/pt/template/o-assistente-de-ia-para-todo-o-seu-fluxo-de-trabalho-juridico.webp",
+      "alt": "Interface do Assistente de IA"
+    },
+    "heroImageRtl": {
+      "src": "https://siteimages.b-cdn.net/ai/images/pt/template/hero-mockup-rtl.png",
+      "alt": "Interface do Assistente de IA RTL"
+    }
+  }
+}

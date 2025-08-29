@@ -1,0 +1,50 @@
+{
+  "en": {
+    "title": "Elevate Your Legal Practice<br /><span class='text-primary dark:text-secondary'>with Our Smart AI Assistant</span>.",
+    "description": "Our AI legal assistant is designed to enhance your capabilities, automating repetitive tasks, providing sharp analysis, and freeing you to concentrate on strategic legal challenges.",
+    "emailPlaceholder": "Your email..",
+    "buttonText": "Try it out for free",
+    "buttonTextMobile": "Sign up",
+    "privacyPolicy": "We care about your data in our <a href='page-privacy.html' class='uc-link text-underline dark:text-secondary'>privacy policy</a>."
+  },
+  "uk": {
+    "title": "Піднесіть Свою Юридичну Практику<br /><span class='text-primary dark:text-secondary'>з Нашим Розумним Асистентом ШІ</span>.",
+    "description": "Наш юридичний асистент ШІ розроблений для розширення ваших можливостей, автоматизуючи рутинні завдання, надаючи точний аналіз та звільняючи вас для концентрації на стратегічних юридичних викликах.",
+    "emailPlaceholder": "Ваш e-mail..",
+    "buttonText": "Спробуйте безкоштовно",
+    "buttonTextMobile": "Зареєструватися",
+    "privacyPolicy": "Ми дбаємо про ваші дані згідно з нашою <a href='page-privacy.html' class='uc-link text-underline dark:text-secondary'>політикою конфіденційності</a>."
+  },
+  "fr": {
+    "title": "Optimisez Votre Pratique Juridique<br /><span class='text-primary dark:text-secondary'>avec Notre Assistant IA Intelligent</span>.",
+    "description": "Notre assistant juridique IA est conçu pour améliorer vos capacités, automatiser les tâches répétitives, fournir des analyses précises et vous libérer pour vous concentrer sur les défis juridiques stratégiques.",
+    "emailPlaceholder": "Votre e-mail..",
+    "buttonText": "Essayez gratuitement",
+    "buttonTextMobile": "S'inscrire",
+    "privacyPolicy": "Nous nous soucions de vos données conformément à notre <a href='page-privacy.html' class='uc-link text-underline dark:text-secondary'>politique de confidentialité</a>."
+  },
+  "it": {
+    "title": "Migliora la Tua Pratica Legale<br /><span class='text-primary dark:text-secondary'>con il Nostro Assistente AI Intelligente</span>.",
+    "description": "Il nostro assistente legale AI è progettato per potenziare le tue capacità, automatizzando attività ripetitive, fornendo analisi accurate e liberandoti per concentrarti sulle sfide legali strategiche.",
+    "emailPlaceholder": "La tua email..",
+    "buttonText": "Provalo gratuitamente",
+    "buttonTextMobile": "Registrati",
+    "privacyPolicy": "Abbiamo a cuore i tuoi dati come indicato nella nostra <a href='page-privacy.html' class='uc-link text-underline dark:text-secondary'>informativa sulla privacy</a>."
+  },
+  "de": {
+    "title": "Verbessern Sie Ihre Rechtspraxis<br /><span class='text-primary dark:text-secondary'>mit Unserem Intelligenten KI-Assistenten</span>.",
+    "description": "Unser KI-Rechtsassistent wurde entwickelt, um Ihre Fähigkeiten zu erweitern, indem er repetitive Aufgaben automatisiert, präzise Analysen liefert und Ihnen ermöglicht, sich auf strategische rechtliche Herausforderungen zu konzentrieren.",
+    "emailPlaceholder": "Ihre E-Mail..",
+    "buttonText": "Kostenlos ausprobieren",
+    "buttonTextMobile": "Registrieren",
+    "privacyPolicy": "Wir kümmern uns um Ihre Daten gemäß unserer <a href='page-privacy.html' class='uc-link text-underline dark:text-secondary'>Datenschutzrichtlinie</a>."
+  },
+  "pt": {
+    "title": "Eleve Sua Prática Jurídica<br /><span class='text-primary dark:text-secondary'>com Nosso Assistente de IA Inteligente</span>.",
+    "description": "Nosso assistente jurídico de IA foi projetado para aprimorar suas capacidades, automatizando tarefas repetitivas, fornecendo análises precisas e liberando você para se concentrar em desafios jurídicos estratégicos.",
+    "emailPlaceholder": "Seu e-mail..",
+    "buttonText": "Experimente gratuitamente",
+    "buttonTextMobile": "Inscreva-se",
+    "privacyPolicy": "Nós nos preocupamos com seus dados em nossa <a href='page-privacy.html' class='uc-link text-underline dark:text-secondary'>política de privacidade</a>."
+  }
+}

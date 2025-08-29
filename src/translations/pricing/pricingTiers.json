@@ -1,0 +1,350 @@
+[
+  {
+    "en": {
+      "name": "Professional plan",
+      "description": "For individual lawyers and small teams getting started with legal AI.",
+      "monthlyPrice": "$49",
+      "yearlyPrice": "$39",
+      "priceNote": "Per user/month.",
+      "buttonText": "Get started",
+      "buttonSubtext": "No credit card required",
+      "featuresHeader": "Features:",
+      "features": [
+        "Core AI Drafting & Review",
+        "AI Legal Assistant",
+        "Microsoft Word Plugin",
+        "Bulk Document Review",
+        "Personal Knowledge Library (50 GB storage)",
+        "Standard Playbook Access",
+        "Up to 3 users"
+      ]
+    },
+    "uk": {
+      "name": "Тариф Professional",
+      "description": "Для індивідуальних юристів та невеликих команд, що починають працювати з ШІ.",
+      "monthlyPrice": "1499 ₴",
+      "yearlyPrice": "999 ₴",
+      "priceNote": "За користувача/місяць.",
+      "buttonText": "Почати",
+      "buttonSubtext": "Кредитна картка не потрібна",
+      "featuresHeader": "Функції:",
+      "features": [
+        "Базове створення та аналіз документів",
+        "Юридичний ШІ-асистент",
+        "Плагін для Microsoft Word",
+        "Груповий аналіз",
+        "Особиста база знань (50 ГБ)",
+        "Стандартний доступ до плейбуків",
+        "До 3 користувачів"
+      ]
+    },
+    "de": {
+      "name": "Professional-Paket",
+      "description": "Für Einzelanwälte und kleine Teams, die mit juristischer KI beginnen.",
+      "monthlyPrice": "€49",
+      "yearlyPrice": "€39",
+      "priceNote": "Pro Benutzer/Monat.",
+      "buttonText": "Jetzt starten",
+      "buttonSubtext": "Keine Kreditkarte erforderlich",
+      "featuresHeader": "Funktionen:",
+      "features": [
+        "KI-Entwurf & Überprüfung",
+        "KI-Rechtsassistent",
+        "Microsoft Word Plugin",
+        "Massenprüfung",
+        "Persönliche Wissensbibliothek (50 GB)",
+        "Standard-Playbook-Zugang",
+        "Bis zu 3 Benutzer"
+      ]
+    },
+    "fr": {
+      "name": "Plan Professionnel",
+      "description": "Pour les avocats indépendants et les petites équipes qui débutent avec l'IA juridique.",
+      "monthlyPrice": "€49",
+      "yearlyPrice": "€39",
+      "priceNote": "Par utilisateur/mois.",
+      "buttonText": "Commencer",
+      "buttonSubtext": "Aucune carte de crédit requise",
+      "featuresHeader": "Fonctionnalités :",
+      "features": [
+        "Rédaction et analyse IA de base",
+        "Assistant juridique IA",
+        "Plugin Microsoft Word",
+        "Analyse en masse",
+        "Bibliothèque personnelle (50 Go)",
+        "Accès aux playbooks standards",
+        "Jusqu'à 3 utilisateurs"
+      ]
+    },
+    "it": {
+      "name": "Piano Professional",
+      "description": "Per singoli avvocati e piccoli team che iniziano a usare l'AI legale.",
+      "monthlyPrice": "€49",
+      "yearlyPrice": "€39",
+      "priceNote": "Per utente/mese.",
+      "buttonText": "Inizia ora",
+      "buttonSubtext": "Nessuna carta di credito richiesta",
+      "featuresHeader": "Caratteristiche:",
+      "features": [
+        "Redazione e revisione AI di base",
+        "Assistente legale AI",
+        "Plugin per Microsoft Word",
+        "Revisione massiva",
+        "Libreria personale (50 GB)",
+        "Accesso ai playbook standard",
+        "Fino a 3 utenti"
+      ]
+    },
+    "pt": {
+      "name": "Plano Profissional",
+      "description": "Para advogados individuais e pequenas equipas a começar com IA jurídica.",
+      "monthlyPrice": "R$249",
+      "yearlyPrice": "R$199",
+      "priceNote": "Por utilizador/mês.",
+      "buttonText": "Começar",
+      "buttonSubtext": "Não é necessário cartão de crédito",
+      "featuresHeader": "Funcionalidades:",
+      "features": [
+        "Redação e revisão essenciais com IA",
+        "Assistente Jurídico de IA",
+        "Plugin para Microsoft Word",
+        "Revisão em massa",
+        "Biblioteca de conhecimento pessoal (50 GB)",
+        "Acesso a playbooks padrão",
+        "Até 3 utilizadores"
+      ]
+    }
+  },
+  {
+    "en": {
+      "name": "Team",
+      "description": "For growing teams that need powerful collaboration and shared tools.",
+      "monthlyPrice": "$79",
+      "yearlyPrice": "$65",
+      "priceNote": "Per user/month.",
+      "buttonText": "Start Free Trial",
+      "buttonSubtext": "No credit card required",
+      "featuresHeader": "Everything in Professional, plus:",
+      "isPopular": true,
+      "popularLabel": "Popular",
+      "features": [
+        "Real-time Co-editing & Collaboration",
+        "Shared Team Workspaces & Playbooks",
+        "Unlimited Bulk Document Review",
+        "Shared Knowledge Library",
+        "Priority Email & Chat Support",
+        "Up to 10 users"
+      ]
+    },
+    "uk": {
+      "name": "Тариф Team",
+      "description": "Для зростаючих команд, яким потрібна ефективна співпраця та спільні інструменти.",
+      "monthlyPrice": "2299 ₴",
+      "yearlyPrice": "1499 ₴",
+      "priceNote": "За користувача/місяць.",
+      "buttonText": "Почати безкоштовну версію",
+      "buttonSubtext": "Кредитна картка не потрібна",
+      "featuresHeader": "Все з тарифу Professional, плюс:",
+      "isPopular": true,
+      "popularLabel": "Популярний",
+      "features": [
+        "Спільне редагування в реальному часі",
+        "Спільні робочі простори та плейбуки",
+        "Безлімітний груповий аналіз",
+        "Спільна база знань (200 ГБ)",
+        "Пріоритетна підтримка",
+        "До 10 користувачів"
+      ]
+    },
+    "de": {
+      "name": "Team-Paket",
+      "description": "Für wachsende Teams, die leistungsstarke Kollaboration und geteilte Tools benötigen.",
+      "monthlyPrice": "€79",
+      "yearlyPrice": "€65",
+      "priceNote": "Pro Benutzer/Monat.",
+      "buttonText": "Kostenlos testen",
+      "buttonSubtext": "Keine Kreditkarte erforderlich",
+      "featuresHeader": "Alles aus Professional, plus:",
+      "isPopular": true,
+      "popularLabel": "Beliebt",
+      "features": [
+        "Echtzeit-Bearbeitung & Kollaboration",
+        "Geteilte Team-Workspaces & Playbooks",
+        "Unbegrenzte Massenprüfung",
+        "Geteilte Wissensbibliothek (200 GB)",
+        "Priorisierter Support",
+        "Bis zu 10 Benutzer"
+      ]
+    },
+    "fr": {
+      "name": "Plan Équipe",
+      "description": "Pour les équipes en croissance qui ont besoin d'une collaboration puissante et d'outils partagés.",
+      "monthlyPrice": "€79",
+      "yearlyPrice": "€65",
+      "priceNote": "Par utilisateur/mois.",
+      "buttonText": "Commencer l'essai gratuit",
+      "buttonSubtext": "Aucune carte de crédit requise",
+      "featuresHeader": "Tout du plan Professionnel, plus :",
+      "isPopular": true,
+      "popularLabel": "Populaire",
+      "features": [
+        "Co-édition et collaboration en temps réel",
+        "Espaces de travail et playbooks partagés",
+        "Analyse en masse illimitée",
+        "Bibliothèque partagée (200 Go)",
+        "Support prioritaire",
+        "Jusqu'à 10 utilisateurs"
+      ]
+    },
+    "it": {
+      "name": "Piano Team",
+      "description": "Per team in crescita che necessitano di collaborazione potente e strumenti condivisi.",
+      "monthlyPrice": "€79",
+      "yearlyPrice": "€65",
+      "priceNote": "Per utente/mese.",
+      "buttonText": "Inizia la prova gratuita",
+      "buttonSubtext": "Nessuna carta di credito richiesta",
+      "featuresHeader": "Tutto del piano Professional, più:",
+      "isPopular": true,
+      "popularLabel": "Popolare",
+      "features": [
+        "Co-editing e collaborazione in tempo reale",
+        "Aree di lavoro e playbook condivisi",
+        "Revisione massiva illimitata",
+        "Libreria condivisa (200 GB)",
+        "Supporto prioritario",
+        "Fino a 10 utenti"
+      ]
+    },
+    "pt": {
+      "name": "Plano de Equipa",
+      "description": "Para equipas em crescimento que precisam de colaboração poderosa e ferramentas partilhadas.",
+      "monthlyPrice": "R$399",
+      "yearlyPrice": "R$299",
+      "priceNote": "Por utilizador/mês.",
+      "buttonText": "Iniciar teste grátis",
+      "buttonSubtext": "Não é necessário cartão de crédito",
+      "featuresHeader": "Tudo do plano Profissional, e mais:",
+      "isPopular": true,
+      "popularLabel": "Popular",
+      "features": [
+        "Coedição e colaboração em tempo real",
+        "Playbooks e espaços de trabalho de equipa",
+        "Revisão em massa ilimitada",
+        "Biblioteca partilhada (200 GB)",
+        "Suporte prioritário",
+        "Até 10 utilizadores"
+      ]
+    }
+  },
+  {
+    "en": {
+      "name": "Enterprise",
+      "description": "For organizations requiring advanced security, scale, and dedicated support.",
+      "monthlyPrice": "Custom",
+      "yearlyPrice": "Custom",
+      "priceNote": "Tailored to your organization's needs.",
+      "buttonText": "Book a Demo",
+      "buttonSubtext": "Get a personalized consultation.",
+      "featuresHeader": "Everything in Team, plus:",
+      "features": [
+        "SSO & Advanced User Roles",
+        "Full Audit Logs & Compliance Reporting",
+        "Unlimited Storage & Usage",
+        "Dedicated Account Manager & Onboarding",
+        "Custom Integrations & API Access",
+        "Unlimited users"
+      ]
+    },
+    "uk": {
+      "name": "Тариф Enterprise",
+      "description": "Для організацій, що потребують підвищеної безпеки, масштабованості та персональної підтримки.",
+      "monthlyPrice": "Індивідуально",
+      "yearlyPrice": "Індивідуально",
+      "priceNote": "Пристосовано до потреб вашої організації.",
+      "buttonText": "Замовити демо",
+      "buttonSubtext": "Отримайте персональну консультацію.",
+      "featuresHeader": "Все з тарифу Team, плюс:",
+      "features": [
+        "SSO та розширені ролі користувачів",
+        "Повні журнали аудиту та звіти",
+        "Безлімітне сховище",
+        "Персональний менеджер та онбординг",
+        "Кастомні інтеграції та API",
+        "Безліміт користувачів"
+      ]
+    },
+    "de": {
+      "name": "Enterprise-Paket",
+      "description": "Für Organisationen, die erweiterte Sicherheit, Skalierbarkeit und dedizierten Support benötigen.",
+      "monthlyPrice": "Individuell",
+      "yearlyPrice": "Individuell",
+      "priceNote": "Zugeschnitten auf die Bedürfnisse Ihrer Organisation.",
+      "buttonText": "Demo buchen",
+      "buttonSubtext": "Erhalten Sie eine persönliche Beratung.",
+      "featuresHeader": "Alles aus Team, plus:",
+      "features": [
+        "SSO & erweiterte Benutzerrollen",
+        "Vollständige Audit-Protokolle",
+        "Unbegrenzter Speicher",
+        "Dedizierter Account Manager & Onboarding",
+        "Benutzerdefinierte Integrationen & API-Zugang",
+        "Unbegrenzte Benutzer"
+      ]
+    },
+    "fr": {
+      "name": "Plan Entreprise",
+      "description": "Pour les organisations nécessitant une sécurité avancée, de l'évolutivité et un support dédié.",
+      "monthlyPrice": "Personnalisé",
+      "yearlyPrice": "Personnalisé",
+      "priceNote": "Adapté aux besoins de votre organisation.",
+      "buttonText": "Réserver une démo",
+      "buttonSubtext": "Obtenez une consultation personnalisée.",
+      "featuresHeader": "Tout du plan Équipe, plus :",
+      "features": [
+        "SSO et rôles utilisateurs avancés",
+        "Journaux d'audit complets",
+        "Stockage et utilisation illimités",
+        "Gestionnaire de compte dédié et onboarding",
+        "Intégrations personnalisées et accès API",
+        "Utilisateurs illimités"
+      ]
+    },
+    "it": {
+      "name": "Piano Enterprise",
+      "description": "Per organizzazioni che richiedono sicurezza avanzata, scalabilità e supporto dedicato.",
+      "monthlyPrice": "Personalizzato",
+      "yearlyPrice": "Personalizzato",
+      "priceNote": "Su misura per le esigenze della tua organizzazione.",
+      "buttonText": "Prenota una demo",
+      "buttonSubtext": "Ottieni una consulenza personalizzata.",
+      "featuresHeader": "Tutto del piano Team, più:",
+      "features": [
+        "SSO e ruoli utente avanzati",
+        "Log di audit completi",
+        "Archiviazione e utilizzo illimitati",
+        "Account manager dedicato e onboarding",
+        "Integrazioni personalizzate e accesso API",
+        "Utenti illimitati"
+      ]
+    },
+    "pt": {
+      "name": "Plano Empresarial",
+      "description": "Para organizações que exigem segurança avançada, escalabilidade e suporte dedicado.",
+      "monthlyPrice": "Personalizado",
+      "yearlyPrice": "Personalizado",
+      "priceNote": "Adaptado às necessidades da sua organização.",
+      "buttonText": "Agendar uma demonstração",
+      "buttonSubtext": "Obtenha uma consulta personalizada.",
+      "featuresHeader": "Tudo do plano de Equipa, e mais:",
+      "features": [
+        "SSO e funções de utilizador avançadas",
+        "Registos de auditoria completos",
+        "Armazenamento e uso ilimitados",
+        "Gestor de conta dedicado e onboarding",
+        "Integrações personalizadas e acesso à API",
+        "Utilizadores ilimitados"
+      ]
+    }
+  }
+]

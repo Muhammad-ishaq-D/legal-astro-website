@@ -1,0 +1,161 @@
+[
+  {
+    "en": {
+      "name": "Basic plan",
+      "price": "$49",
+      "period": "/ mo",
+      "billing": "Billed annually.",
+      "icon": "unicon-sub-volume",
+      "buttonText": "Get started",
+      "buttonLink": "sign-up.html",
+      "isPopular": false,
+      "features": [
+        "Up to 10 individual users",
+        "Basic reporting and analytics",
+        "Project Management",
+        "20GB individual data each user",
+        "Basic chat and email support"
+      ]
+    },
+    "ar": {
+      "name": "الخطة الأساسية",
+      "price": "$49",
+      "period": "/ شهر",
+      "billing": "يتم الدفع سنوياً.",
+      "icon": "unicon-sub-volume",
+      "buttonText": "ابدأ الآن",
+      "buttonLink": "sign-up.html",
+      "isPopular": false,
+      "features": [
+        "يصل إلى 10 مستخدمين فرديين",
+        "تقارير وتحليلات أساسية",
+        "إدارة المشاريع",
+        "20 جيجابايت من البيانات الفردية لكل مستخدم",
+        "دعم الدردشة والبريد الإلكتروني الأساسي"
+      ]
+    },
+    "zh": {
+      "name": "基础计划",
+      "price": "$49",
+      "period": "/ 月",
+      "billing": "按年计费。",
+      "icon": "unicon-sub-volume",
+      "buttonText": "开始使用",
+      "buttonLink": "sign-up.html",
+      "isPopular": false,
+      "features": [
+        "最多10个个人用户",
+        "基础报告和分析",
+        "项目管理",
+        "每个用户20GB个人数据",
+        "基础聊天和邮件支持"
+      ]
+    }
+  },
+  {
+    "en": {
+      "name": "Business plan",
+      "price": "$79",
+      "period": "/ mo",
+      "billing": "Billed annually.",
+      "icon": "unicon-course",
+      "buttonText": "Start a free trial",
+      "buttonLink": "sign-up.html",
+      "isPopular": true,
+      "features": [
+        "Access to all <b>Basic</b> features",
+        "200+ integrations",
+        "Unlimited team workspaces",
+        "Approval workflows",
+        "Salesforce integration*"
+      ]
+    },
+    "ar": {
+      "name": "خطة الأعمال",
+      "price": "$79",
+      "period": "/ شهر",
+      "billing": "يتم الدفع سنوياً.",
+      "icon": "unicon-course",
+      "buttonText": "ابدأ نسخة تجريبية مجانية",
+      "buttonLink": "sign-up.html",
+      "isPopular": true,
+      "features": [
+        "الوصول إلى جميع ميزات <b>الأساسية</b>",
+        "200+ تكامل",
+        "مساحات عمل فريق غير محدودة",
+        "سير عمل الموافقات",
+        "تكامل Salesforce*"
+      ]
+    },
+    "zh": {
+      "name": "商业计划",
+      "price": "$79",
+      "period": "/ 月",
+      "billing": "按年计费。",
+      "icon": "unicon-course",
+      "buttonText": "开始免费试用",
+      "buttonLink": "sign-up.html",
+      "isPopular": true,
+      "features": [
+        "访问所有<b>基础</b>功能",
+        "200+集成",
+        "无限团队工作空间",
+        "审批工作流",
+        "Salesforce集成*"
+      ]
+    }
+  },
+  {
+    "en": {
+      "name": "Enterprise plan",
+      "price": "$199",
+      "period": "/ mo",
+      "billing": "Billed annually.",
+      "icon": "unicon-building",
+      "buttonText": "Book a demo",
+      "buttonLink": "sign-up.html",
+      "isPopular": false,
+      "features": [
+        "Access to all <b>Business</b> features",
+        "Unlimited files uploads",
+        "Real-time team collaboration",
+        "SSO support and custom user roles",
+        "Bulk send & Forms"
+      ]
+    },
+    "ar": {
+      "name": "خطة المؤسسة",
+      "price": "$199",
+      "period": "/ شهر",
+      "billing": "يتم الدفع سنوياً.",
+      "icon": "unicon-building",
+      "buttonText": "احجز عرضاً توضيحياً",
+      "buttonLink": "sign-up.html",
+      "isPopular": false,
+      "features": [
+        "الوصول إلى جميع ميزات <b>الأعمال</b>",
+        "تحميل ملفات غير محدود",
+        "تعاون الفريق في الوقت الفعلي",
+        "دعم SSO وأدوار المستخدم المخصصة",
+        "الإرسال المجمع والنماذج"
+      ]
+    },
+    "zh": {
+      "name": "企业计划",
+      "price": "$199",
+      "period": "/ 月",
+      "billing": "按年计费。",
+      "icon": "unicon-building",
+      "buttonText": "预订演示",
+      "buttonLink": "sign-up.html",
+      "isPopular": false,
+      "features": [
+        "访问所有<b>商业</b>功能",
+        "无限文件上传",
+        "实时团队协作",
+        "SSO支持和自定义用户角色",
+        "批量发送和表单"
+      ]
+    }
+  }
+]

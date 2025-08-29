@@ -1,0 +1,161 @@
+---
+import Layout from "@layouts/Layout.astro";
+import getTranslation from "@utils/getTranslation";
+import translations from "@translations/terms.json";
+import type { TermsTranslation } from "../../types/translations";
+
+export function getStaticPaths() {
+  // Define the non-default locales you want to support
+  return [undefined, "uk", "fr", "it", "de", "pt"].map((locale) => ({
+    params: { locale },
+  }));
+}
+
+const translation = getTranslation(
+  translations,
+  Astro.currentLocale,
+  Astro.locals.defaultLocale
+) as TermsTranslation;
+
+const meta = {
+  title: translation.title,
+  description:
+    "Terms of Service for LegalWeave - AI-powered legal services platform",
+};
+
+const opengraph = {
+  title: translation.title,
+  description: meta.description,
+  type: "website",
+};
+
+const twitter = {
+  title: translation.title,
+  description: meta.description,
+  card: "summary_large_image",
+};
+---
+
+<Layout
+  title={meta.title}
+  description={meta.description}
+  opengraph={opengraph}
+  twitter={twitter}
+>
+  <main>
+    <!-- Header Section -->
+    <section
+      class="section panel py-10 lg:py-12"
+      style="padding-top: 4rem; padding-top: clamp(3rem, 8vw, 6rem);"
+    >
+      <div class="container max-w-4xl">
+        <div class="panel text-center">
+          <h1 class="h1 lg:display-6 mb-2">{translation.title}</h1>
+          <p class="fs-6 text-gray-600 dark:text-gray-400">
+            {translation.lastUpdated}
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="section panel pb-6 lg:pb-8">
+      <div class="container max-w-4xl">
+        <div class="panel prose prose-lg max-w-none dark:prose-invert">
+          <!-- Introduction -->
+          <div class="mb-6">
+            <p class="text-lg leading-relaxed">{translation.introduction}</p>
+          </div>
+
+          <!-- Acceptance of Terms -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.acceptance.title}</h2>
+            <p class="leading-relaxed">{translation.acceptance.content}</p>
+          </div>
+
+          <!-- Service Description -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.serviceDescription.title}</h2>
+            <p class="leading-relaxed">
+              {translation.serviceDescription.content}
+            </p>
+          </div>
+
+          <!-- User Accounts -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.userAccounts.title}</h2>
+            <p class="leading-relaxed">{translation.userAccounts.content}</p>
+          </div>
+
+          <!-- Acceptable Use -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.acceptableUse.title}</h2>
+            <p class="leading-relaxed">{translation.acceptableUse.content}</p>
+          </div>
+
+          <!-- Intellectual Property -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.intellectualProperty.title}</h2>
+            <p class="leading-relaxed">
+              {translation.intellectualProperty.content}
+            </p>
+          </div>
+
+          <!-- Data and Privacy -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.dataAndPrivacy.title}</h2>
+            <p class="leading-relaxed">{translation.dataAndPrivacy.content}</p>
+          </div>
+
+          <!-- Payment Terms -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.paymentTerms.title}</h2>
+            <p class="leading-relaxed">{translation.paymentTerms.content}</p>
+          </div>
+
+          <!-- Termination -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.termination.title}</h2>
+            <p class="leading-relaxed">{translation.termination.content}</p>
+          </div>
+
+          <!-- Disclaimers -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.disclaimers.title}</h2>
+            <p class="leading-relaxed">{translation.disclaimers.content}</p>
+          </div>
+
+          <!-- Limitation of Liability -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.limitationOfLiability.title}</h2>
+            <p class="leading-relaxed">
+              {translation.limitationOfLiability.content}
+            </p>
+          </div>
+
+          <!-- Governing Law -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.governingLaw.title}</h2>
+            <p class="leading-relaxed">{translation.governingLaw.content}</p>
+          </div>
+
+          <!-- Contact -->
+          <div class="mb-8">
+            <h2 class="h3 mb-4">{translation.contact.title}</h2>
+            <p class="leading-relaxed">{translation.contact.content}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .prose h2 {
+    @apply border-b border-gray-200 dark:border-gray-700 pb-2;
+  }
+
+  .prose h3 {
+    @apply text-primary dark:text-secondary;
+  }
+</style>

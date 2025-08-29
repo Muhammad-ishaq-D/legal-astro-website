@@ -1,0 +1,170 @@
+[
+  {
+    "en": {
+      "title": "Go from Chat to Action in One Click",
+      "description": "Our Assistant is more than a chat box—it's an action engine. It's pre-loaded with a full suite of common legal commands, allowing you to instantly summarize, analyze risks, translate, or draft clauses without typing a complex query. It's the fastest way to get actionable results.",
+      "linkText": "Try an Action",
+      "imageAlt": "Go from Chat to Action in One Click",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/go-from-chat-to-action-in-one-click.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Від чату до дії в один клік",
+      "description": "Наш асистент — це більше, ніж чат; це механізм дій. Він містить набір готових юридичних команд, що дозволяє миттєво узагальнювати, аналізувати ризики, перекладати або створювати пункти без складних запитів. Це найшвидший спосіб отримати результат.",
+      "linkText": "Спробувати дію",
+      "imageAlt": "Від чату до дії в один клік",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/vid-chatu-do-dii-v-odyn-klik.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Vom Chat zur Aktion mit einem Klick",
+      "description": "Unser Assistent ist mehr als eine Chatbox – er ist eine Aktions-Engine. Er ist mit einer ganzen Reihe gängiger Rechtsbefehle vorinstalliert, mit denen Sie sofort zusammenfassen, Risiken analysieren oder Klauseln entwerfen können, ohne eine komplexe Anfrage tippen zu müssen.",
+      "linkText": "Eine Aktion testen",
+      "imageAlt": "Vom Chat zur Aktion mit einem Klick",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/vom-chat-zur-aktion-mit-einem-klick.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Passez du chat à l'action en un clic",
+      "description": "Notre assistant est plus qu'une simple boîte de dialogue, c'est un moteur d'action. Il est préchargé avec une suite complète de commandes juridiques courantes, vous permettant de résumer, d'analyser les risques ou de rédiger des clauses instantanément.",
+      "linkText": "Essayer une action",
+      "imageAlt": "Passez du chat à l'action en un clic",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/passez-du-chat-a-l-action-en-un-clic.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Dalla chat all'azione in un clic",
+      "description": "Il nostro assistente è più di una chat: è un motore di azioni. È precaricato con una suite completa di comandi legali comuni, che ti consente di riassumere, analizzare rischi o redigere clausole istantaneamente, senza digitare query complesse.",
+      "linkText": "Prova un'azione",
+      "imageAlt": "Dalla chat all'azione in un clic",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/dalla-chat-all-azione-in-un-clic.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Do chat à ação num só clique",
+      "description": "O nosso Assistente é mais do que uma caixa de chat — é um motor de ações. Vem pré-carregado com um conjunto completo de comandos jurídicos comuns, permitindo-lhe resumir, analisar riscos ou redigir cláusulas instantaneamente.",
+      "linkText": "Experimentar uma ação",
+      "imageAlt": "Do chat à ação num só clique",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/do-chat-a-acao-num-so-clique.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "Build Your Team's Command Playbook",
+      "description": "Create and share a centralized library of your team's most effective AI commands and queries. Now, every team member can execute complex tasks with a single click, using the same proven language. It's the simplest way to guarantee consistent, high-quality results across your entire organization.",
+      "linkText": "Create a Prompt",
+      "imageAlt": "Build Your Team's Command Playbook",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/build-your-teams-command-playbook.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Створіть командний плейбук команд",
+      "description": "Створюйте та діліться централізованою бібліотекою найефективніших команд та запитів для ШІ. Тепер кожен член команди може виконувати складні завдання в один клік, використовуючи ту саму перевірену мову. Це найпростіший спосіб гарантувати стабільні та якісні результати.",
+      "linkText": "Створити запит",
+      "imageAlt": "Створіть командний плейбук команд",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/stvorit-komandnyi-pleibuk-komand.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Erstellen Sie das Befehls-Playbook Ihres Teams",
+      "description": "Erstellen und teilen Sie eine zentrale Bibliothek der effektivsten KI-Befehle Ihres Teams. Jetzt kann jedes Teammitglied komplexe Aufgaben mit einem Klick ausführen und dabei dieselbe bewährte Sprache verwenden. Dies garantiert konsistente, hochwertige Ergebnisse.",
+      "linkText": "Prompt erstellen",
+      "imageAlt": "Erstellen Sie das Befehls-Playbook Ihres Teams",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/erstellen-sie-das-befehls-playbook-ihres-teams.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Créez le playbook de commandes de votre équipe",
+      "description": "Créez et partagez une bibliothèque centralisée des commandes et requêtes IA les plus efficaces de votre équipe. Chaque membre peut désormais exécuter des tâches complexes en un clic, en utilisant le même langage éprouvé. C'est le moyen le plus simple de garantir des résultats cohérents et de haute qualité.",
+      "linkText": "Créer un prompt",
+      "imageAlt": "Créez le playbook de commandes de votre équipe",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/creez-le-playbook-de-commandes-de-votre-equipe.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Crea il playbook di comandi del tuo team",
+      "description": "Crea e condividi una libreria centralizzata dei comandi e delle query AI più efficaci del tuo team. Ora, ogni membro del team può eseguire compiti complessi con un solo clic, utilizzando lo stesso linguaggio collaudato. È il modo più semplice per garantire risultati coerenti e di alta qualità.",
+      "linkText": "Crea un prompt",
+      "imageAlt": "Crea il playbook di comandi del tuo team",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/crea-il-playbook-di-comandi-del-tuo-team.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "Construa o playbook de comandos da sua equipa",
+      "description": "Crie e partilhe uma biblioteca centralizada dos comandos e consultas de IA mais eficazes da sua equipa. Agora, cada membro da equipa pode executar tarefas complexas com um único clique, usando a mesma linguagem comprovada. É a forma mais simples de garantir resultados consistentes e de alta qualità.",
+      "linkText": "Criar um prompt",
+      "imageAlt": "Construa o playbook de comandos da sua equipa",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/construa-o-playbook-de-comandos-da-sua-equipa.webp",
+      "icon": "unicon-cloud-download",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  },
+  {
+    "en": {
+      "title": "Your AI Assistant, Inside Microsoft Word",
+      "description": "Access the full intelligence of the LegalWeave Assistant without ever leaving your document. Ask complex questions, summarize sections, or get suggestions grounded in the context of your firm's knowledge base—all from a convenient sidebar.",
+      "linkText": "Try the Word Plugin",
+      "imageAlt": "Your AI Assistant, Inside Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/en/template/work-faster-right-inside-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/en/signup"
+    },
+    "uk": {
+      "title": "Ваш ШІ-асистент всередині Microsoft Word",
+      "description": "Отримайте доступ до повного функціоналу асистента LegalWeave, не залишаючи документа. Ставте складні запитання, узагальнюйте розділи або отримуйте пропозиції, засновані на базі знань вашої фірми — все це у зручній бічній панелі.",
+      "linkText": "Спробувати плагін для Word",
+      "imageAlt": "Ваш ШІ-асистент всередині Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/uk/template/vash-shi-asystent-vseredyni-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/uk/signup"
+    },
+    "de": {
+      "title": "Ihr KI-Assistent, direkt in Microsoft Word",
+      "description": "Greifen Sie auf die volle Intelligenz des LegalWeave Assistant zu, ohne Ihr Dokument zu verlassen. Stellen Sie komplexe Fragen, fassen Sie Abschnitte zusammen oder erhalten Sie Vorschläge, die auf der Wissensdatenbank Ihrer Kanzlei basieren – alles über eine praktische Seitenleiste.",
+      "linkText": "Das Word-Plugin testen",
+      "imageAlt": "Ihr KI-Assistent, direkt in Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/de/template/ihr-ki-assistent-direkt-in-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/de/signup"
+    },
+    "fr": {
+      "title": "Votre assistant IA, à l'intérieur de Microsoft Word",
+      "description": "Accédez à toute l'intelligence de l'assistant LegalWeave sans jamais quitter votre document. Posez des questions complexes, résumez des sections ou obtenez des suggestions basées sur la base de connaissances de votre cabinet, le tout depuis une barre latérale pratique.",
+      "linkText": "Essayer le plugin Word",
+      "imageAlt": "Votre assistant IA, à l'intérieur de Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/fr/template/votre-assistant-ia-a-l-interieur-de-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/fr/signup"
+    },
+    "it": {
+      "title": "Il tuo assistente AI, dentro Microsoft Word",
+      "description": "Accedi a tutta l'intelligenza dell'assistente LegalWeave senza mai lasciare il tuo documento. Poni domande complesse, riassumi sezioni o ottieni suggerimenti basati sulla base di conoscenza del tuo studio, tutto da una comoda barra laterale.",
+      "linkText": "Prova il plugin per Word",
+      "imageAlt": "Il tuo assistente AI, dentro Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/it/template/il-tuo-assistente-ai-dentro-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/it/signup"
+    },
+    "pt": {
+      "title": "O seu Assistente de IA, dentro do Microsoft Word",
+      "description": "Aceda a toda a inteligência do Assistente LegalWeave sem sair do seu documento. Faça perguntas complexas, resuma secções ou obtenha sugestões baseadas na base de conhecimento da sua firma — tudo a partir de uma barra lateral conveniente.",
+      "linkText": "Experimentar o plugin do Word",
+      "imageAlt": "O seu Assistente de IA, dentro do Microsoft Word",
+      "imageSrc": "https://siteimages.b-cdn.net/ai/images/pt/template/o-seu-assistente-de-ia-dentro-do-microsoft-word.webp",
+      "icon": "unicon-course",
+      "link": "https://app.legalweave.com/pt/signup"
+    }
+  }
+]
